@@ -7845,61 +7845,61 @@ translate ukrainian akane_gal3_b1805c96:
 translate ukrainian akane_H_rep_bb876fb7:
 
     # ak "{size=-10}{i}I still find it hard to look him in the face..."
-    ak "{size=-10}{i}I still find it hard to look him in the face..."
+    ak "{size=-10}{i}Мені досі важко дивитися йому в обличчя..."
 
 # game/game/akane_events.rpy:2440
 translate ukrainian akane_H_rep_027755a8:
 
     # t "What's up with that reaction...?"
-    t "What's up with that reaction...?"
+    t "Що це за реакція...?"
 
 # game/game/akane_events.rpy:2441
 translate ukrainian akane_H_rep_082e87a8:
 
     # mc "Hey, are you heading home?"
-    mc "Hey, are you heading home?"
+    mc "Привіт. Йдеш додому?"
 
 # game/game/akane_events.rpy:2442
 translate ukrainian akane_H_rep_4c94d39d:
 
     # mc "I'm alone again... {w}hungry... {w}and lonely..."
-    mc "I'm alone again... {w}hungry... {w}and lonely..."
+    mc "У мене знову нікого... {w}Я голодний... {w}і самотній..."
 
 # game/game/akane_events.rpy:2444
 translate ukrainian akane_H_rep_d8e179be:
 
     # ak "{size=-6}{i}Sigh~"
-    ak "{size=-6}{i}Sigh~"
+    ak "{size=-6}{i}*Хааах*~"
 
 # game/game/akane_events.rpy:2445
 translate ukrainian akane_H_rep_2e4fce98:
 
     # ak "Ok, but we'll only eat, understood?"
-    ak "Ok, but we'll only eat, understood?"
+    ak "Гаразд, але їжа й не більше, зрозуміло?"
 
 # game/game/akane_events.rpy:2446
 translate ukrainian akane_H_rep_1ea01ce5:
 
     # mc "Hmm... {w}What do you mean?"
-    mc "Hmm... {w}What do you mean?"
+    mc "Гмм... {w}Про що ти?"
 
 # game/game/akane_events.rpy:2448
 translate ukrainian akane_H_rep_7795078d:
 
     # ak "{size=-6}You know what I mean...!"
-    ak "{size=-6}You know what I mean...!" with vpunch
+    ak "{size=-6}Ти прекрасно знаєш про що я...!" with vpunch
 
 # game/game/akane_events.rpy:2453
 translate ukrainian akane_H_rep_68645e29:
 
     # mc "Come on! I'm starving."
-    mc "Come on! I'm starving."
+    mc "Ну ж бо! Я просто вмираю з голоду."
 
 # game/game/akane_events.rpy:2454
 translate ukrainian akane_H_rep_3ee54101:
 
     # ak "Let me get things ready..."
-    ak "Let me get things ready..."
+    ak "Зараз усе приготую..."
 
 # game/game/akane_events.rpy:2456
 translate ukrainian akane_H_rep_46b79df3:
@@ -7911,7 +7911,7 @@ translate ukrainian akane_H_rep_46b79df3:
 translate ukrainian akane_H_rep_3f871f46:
 
     # mc "Hmm?"
-    mc "Hmm?"
+    mc "Гмм?"
 
 # game/game/akane_events.rpy:2459
 translate ukrainian akane_H_rep_46b79df3_1:
@@ -7923,493 +7923,493 @@ translate ukrainian akane_H_rep_46b79df3_1:
 translate ukrainian akane_H_rep_6b5adb1a:
 
     # mc "Is something wrong? Do you need another knife?"
-    mc "Is something wrong? Do you need another knife?"
+    mc "Щось не те? Тобі дати іншого ножа?"
 
 # game/game/akane_events.rpy:2462
 translate ukrainian akane_H_rep_a60fac4e:
 
     # mc "W-Why are you looking at me like that?..."
-    mc "W-Why are you looking at me like that?..."
+    mc "Ч-Чого ти так не мене дивишся?..."
 
 # game/game/akane_events.rpy:2463
 translate ukrainian akane_H_rep_59f67197:
 
     # mc "Akane...?"
-    mc "Akane...?"
+    mc "Акане...?"
 
 # game/game/akane_events.rpy:2468
 translate ukrainian akane_H_rep_bdc5e8b3:
 
     # ak "Aaah~ {w}Look what you did..."
-    ak "Aaah~ {w}Look what you did..."
+    ak "Ааах~ {w}Поглянь, що ти накоїв..."
 
 # game/game/akane_events.rpy:2471
 translate ukrainian akane_H_rep_cfa2111b:
 
     # ak "You made it slip."
-    ak "You made it slip."
+    ak "Через тебе він вислизнув."
 
 # game/game/akane_events.rpy:2472
 translate ukrainian akane_H_rep_48621c1d:
 
     # mc "I-?"
-    mc "I-?"
+    mc "Через ме-?"
 
 # game/game/akane_events.rpy:2474
 translate ukrainian akane_H_rep_b1a7f9d7:
 
     # ak "I have to punish you!"
-    ak "I have to punish you!"
+    ak "Треба тебе покарати!"
 
 # game/game/akane_events.rpy:2477
 translate ukrainian akane_H_rep_20f2c589:
 
     # mc "You know that it isn't necessary-"
-    mc "You know that it isn't necessary-"
+    mc "Ти ж знаєш, що необов'язково так-"
 
 # game/game/akane_events.rpy:2478
 translate ukrainian akane_H_rep_8df5e749:
 
     # ak "Silence!"
-    ak "Silence!"
+    ak "Мовчати!"
 
 # game/game/akane_events.rpy:2479
 translate ukrainian akane_H_rep_2c2f518a:
 
     # ak "And don't look!"
-    ak "And don't look!"
+    ak "І не смій підглядати!"
 
 # game/game/akane_events.rpy:2480
 translate ukrainian akane_H_rep_299bff05:
 
     # mc "What a cute ass."
-    mc "What a cute ass."
+    mc "Яка мила дупця."
 
 # game/game/akane_events.rpy:2481
 translate ukrainian akane_H_rep_421edf97:
 
     # ak "Pervert!"
-    ak "Pervert!" with hpunch
+    ak "Збоченець!" with hpunch
 
 # game/game/akane_events.rpy:2483
 translate ukrainian akane_H_rep_8fea2db2:
 
     # mc "Hmm..."
-    mc "Hmm..."
+    mc "Гмм..."
 
 # game/game/akane_events.rpy:2484
 translate ukrainian akane_H_rep_a8e1a13e:
 
     # mc "It looks like we will be eating late again today."
-    mc "It looks like we will be eating late again today."
+    mc "Здається, сьогодні ми також будемо пізно обідати."
 
 # game/game/akane_events.rpy:2486
 translate ukrainian akane_H_rep_7c92739c:
 
     # ak "I don't see you too worried about that."
-    ak "I don't see you too worried about that."
+    ak "Не схоже, щоб ти був надто стурбований цим."
 
 # game/game/akane_events.rpy:2487
 translate ukrainian akane_H_rep_cce9ee0e:
 
     # mc "I'm more worried about what will happen next..."
-    mc "I'm more worried about what will happen next..."
+    mc "Мене більше турбує те, що на мене чекає зараз..."
 
 # game/game/akane_events.rpy:2488
 translate ukrainian akane_H_rep_b1384465:
 
     # ak "You are very talkative for someone who waits anxiously for me on the floor."
-    ak "You are very talkative for someone who waits anxiously for me on the floor."
+    ak "А ти надто говіркий як для того, хто з нетерпінням чекає на мене, сидячі на підлозі."
 
 # game/game/akane_events.rpy:2490
 translate ukrainian akane_H_rep_cab9920d:
 
     # ak "I'll have to shut you up somehow~{image=corazon}"
-    ak "I'll have to shut you up somehow~{image=corazon}"
+    ak "Треба вигадати, як змусити тебе замовкнути~{image=corazon}"
 
 # game/game/akane_events.rpy:2491
 translate ukrainian akane_H_rep_9500fc98:
 
     # mc "{sc=2}{outlinecolor=#000000}Gulp*{/sc} {w}I get an idea of how you will do it..."
-    mc "{sc=2}{outlinecolor=#000000}Gulp*{/sc} {w}I get an idea of how you will do it..."
+    mc "{sc=2}{outlinecolor=#000000}{i}*Ковть*{/i}{/sc} {w}Я можу уявити, як ти це зробиш..."
 
 # game/game/akane_events.rpy:2493
 translate ukrainian akane_H_rep_1c573fb5:
 
     # ak "{i}Sigh~ {w}I can see you drooling..."
-    ak "{i}Sigh~ {w}I can see you drooling..."
+    ak "{i}*Хааах*~ {w}У тебе вже слина стікає..."
 
 # game/game/akane_events.rpy:2494
 translate ukrainian akane_H_rep_2127e308:
 
     # ak "You are a hopeless pervert."
-    ak "You are a hopeless pervert."
+    ak "Ти повністю безнадійний збоченець."
 
 # game/game/akane_events.rpy:2496
 translate ukrainian akane_H_rep_56db7995:
 
     # mc "If I am, why are you..."
-    mc "If I am, why are you..."
+    mc "Якщо і так, тоді чому ти..."
 
 # game/game/akane_events.rpy:2500
 translate ukrainian akane_H_rep_214216c1:
 
     # mc "...so wet?"
-    mc "...so wet?"
+    mc "...така мокра?"
 
 # game/game/akane_events.rpy:2501
 translate ukrainian akane_H_rep_0ee81933:
 
     # ak "Haa? Don't think my body reacts like this because of-"
-    ak "Haa? Don't think my body reacts like this because of-"
+    ak "Гаа? Не думай, що моє тіло так реагує через-"
 
 # game/game/akane_events.rpy:2503
 translate ukrainian akane_H_rep_4f05896c:
 
     # ak "{sc=2}{outlinecolor=#000000}Y-You!~{image=corazon}"
-    ak "{sc=2}{outlinecolor=#000000}Y-You!~{image=corazon}" with cumflash
+    ak "{sc=2}{outlinecolor=#000000}Т-Тебе!~{image=corazon}" with cumflash
 
 # game/game/akane_events.rpy:2504
 translate ukrainian akane_H_rep_42eeb121:
 
     # ak "Don't interrupt me... {w}HaaANnm~{image=corazon}{image=corazon} {w}w-while I'm talking!~{image=corazon}"
-    ak "Don't interrupt me... {w}HaaANnm~{image=corazon}{image=corazon} {w}w-while I'm talking!~{image=corazon}"
+    ak "Не перебивай мене... {w}{i}ХааАНнм~{/i}{image=corazon}{image=corazon} {w}к-коли я щось кажу!~{image=corazon}"
 
 # game/game/akane_events.rpy:2505
 translate ukrainian akane_H_rep_a572527b:
 
     # mc "I thought you wanted me to eat quietly."
-    mc "I thought you wanted me to eat quietly."
+    mc "Гадав, що ти хочеш, аби я їв мовчки."
 
 # game/game/akane_events.rpy:2506
 translate ukrainian akane_H_rep_bfe7eea9:
 
     # ak "Don't you think... {w}you're enjoying yourself too much? {w}NHhmnm~{image=corazon}{image=corazon}"
-    ak "Don't you think... {w}you're enjoying yourself too much? {w}NHhmnm~{image=corazon}{image=corazon}"
+    ak "Тобі не здається... {w}що ти аж занадто насолоджуєшся цим? {w}{i}НХхмнм~{/i}{image=corazon}{image=corazon}"
 
 # game/game/akane_events.rpy:2507
 translate ukrainian akane_H_rep_3552bde1:
 
     # ak "AaAaHnm~{image=corazon}{image=corazon} {w}Licking every corner of my pussy..."
-    ak "AaAaHnm~{image=corazon}{image=corazon} {w}Licking every corner of my pussy..."
+    ak "{i}АаАаХнм~{/i}{image=corazon}{image=corazon} {w}Облизуєш кожен куточок моєї кицьки..."
 
 # game/game/akane_events.rpy:2508
 translate ukrainian akane_H_rep_00024710:
 
     # mc "It is delicious, so soft and warm..."
-    mc "It is delicious, so soft and warm..."
+    mc "Вона така смачна, м'яка та тепла..."
 
 # game/game/akane_events.rpy:2509
 translate ukrainian akane_H_rep_1941a3b2:
 
     # ak "I didn't ask you!"
-    ak "I didn't ask you!" with cumflash
+    ak "Я тебе не питала!" with cumflash
 
 # game/game/akane_events.rpy:2510
 translate ukrainian akane_H_rep_7d12fa9a:
 
     # mc "All these juices... so sweet..."
-    mc "All these juices... so sweet..."
+    mc "Усі ці соки... такі солодкі..."
 
 # game/game/akane_events.rpy:2511
 translate ukrainian akane_H_rep_d6c90c26:
 
     # ak "Haanm~{image=corazon}{image=corazon} {w}NNmnm~{image=corazon} {w}Pervert..."
-    ak "Haanm~{image=corazon}{image=corazon} {w}NNmnm~{image=corazon} {w}Pervert..."
+    ak "{i}Хаанм~{/i}{image=corazon}{image=corazon} {w}{i}ННмнм~{/i}{image=corazon} {w}Збоченець..."
 
 # game/game/akane_events.rpy:2513
 translate ukrainian akane_H_rep_1cf8539a:
 
     # ak "AAaahh~!{image=corazon}{image=corazon} {w}Don't press your tongue so hard, you're going to stick it in..."
-    ak "AAaahh~!{image=corazon}{image=corazon} {w}Don't press your tongue so hard, you're going to stick it in..."
+    ak "{i}ААаахх~!{/i}{image=corazon}{image=corazon} {w}Не притискай так сильно свого язика, він може залізти..."
 
 # game/game/akane_events.rpy:2514
 translate ukrainian akane_H_rep_2777c218:
 
     # mc "Would you like that...?"
-    mc "Would you like that...?"
+    mc "А ти б хотіла...?"
 
 # game/game/akane_events.rpy:2516
 translate ukrainian akane_H_rep_bd9d5f1c:
 
     # ak "S-Shut up! {w}Ghnmg~{image=corazon}{image=corazon} {w}Aahnmn~{image=corazon}"
-    ak "S-Shut up! {w}Ghnmg~{image=corazon}{image=corazon} {w}Aahnmn~{image=corazon}" with vpunch
+    ak "З-Замовкни! {w}{i}Гхнмг~{/i}{image=corazon}{image=corazon} {w}{i}Аахмн~{/i}{image=corazon}" with vpunch
 
 # game/game/akane_events.rpy:2517
 translate ukrainian akane_H_rep_123bd3bb:
 
     # t "Despite all the things she says to me, she leaves her pussy exposed for me to lick as I wish..."
-    t "Despite all the things she says to me, she leaves her pussy exposed for me to lick as I wish..."
+    t "Попри все, що вона мені каже, вона досі залишає свою кицьку переді мною, аби я лизав її, як схочу..."
 
 # game/game/akane_events.rpy:2518
 translate ukrainian akane_H_rep_fe601a4e:
 
     # t "She just makes slight movements with her hips and enjoys the sensation."
-    t "She just makes slight movements with her hips and enjoys the sensation."
+    t "Вона лише трішки рухає стегнами й насолоджується відчуттями."
 
 # game/game/akane_events.rpy:2519
 translate ukrainian akane_H_rep_a4fb0989:
 
     # ak "You are so quiet... {w}GNhmnm~{image=corazon} {w}totally focused on eating my pussy..."
-    ak "You are so quiet... {w}GNhmnm~{image=corazon} {w}totally focused on eating my pussy..."
+    ak "Ти такий тихий... {w}{i}ГНхмнм~{/i}{image=corazon} {w}цілком зосереджений на смакуванні моєї кицьки..."
 
 # game/game/akane_events.rpy:2520
 translate ukrainian akane_H_rep_cb086bc3:
 
     # ak "What else would I expect from a pervert~{image=corazon}{image=corazon}"
-    ak "What else would I expect from a pervert~{image=corazon}{image=corazon}"
+    ak "Чого ще я очікувала від збоченця~{image=corazon}{image=corazon}"
 
 # game/game/akane_events.rpy:2521
 translate ukrainian akane_H_rep_62dff112:
 
     # ak "And this thing down here gives away how much you enjoy this."
-    ak "And this thing down here gives away how much you enjoy this."
+    ak "І ця штукенція знизу повністю видає те, як сильно тобі це подобається."
 
 # game/game/akane_events.rpy:2522
 translate ukrainian akane_H_rep_e98394d5:
 
     # mc "It would be impossible not to get hard by licking such a nice pussy..."
-    mc "It would be impossible not to get hard by licking such a nice pussy..."
+    mc "Такого не може бути, щоб він не встав, коли я облизую таку гарну кицьку..."
 
 # game/game/akane_events.rpy:2523
 translate ukrainian akane_H_rep_76730941:
 
     # ak "Just because I let you lick me there, doesn't mean you have the right to say whatever you want."
-    ak "Just because I let you lick me there, doesn't mean you have the right to say whatever you want."
+    ak "Хоч я тобі й дозволила мене там облизувати, але це ще не означає, що ти маєш право казати все, що збреде в голову."
 
 # game/game/akane_events.rpy:2525
 translate ukrainian akane_H_rep_93deaf69:
 
     # mc "Ah..."
-    mc "Ah..."
+    mc "Ах..."
 
 # game/game/akane_events.rpy:2526
 translate ukrainian akane_H_rep_ec7917f6:
 
     # ak "I'll show you by giving your pathetic penis a lesson."
-    ak "I'll show you by giving your pathetic penis a lesson."
+    ak "Я тебе провчу, давши твоєму члену гарний урок."
 
 # game/game/akane_events.rpy:2528
 translate ukrainian akane_H_rep_f2e925d4:
 
     # ak "{sc=3}{outlinecolor=#000000}Haa..."
-    ak "{sc=3}{outlinecolor=#000000}Haa..."
+    ak "{sc=3}{outlinecolor=#000000}Гаа..."
 
 # game/game/akane_events.rpy:2529
 translate ukrainian akane_H_rep_1d523bb2:
 
     # ak "Always so hard, control yourself!"
-    ak "Always so hard, control yourself!"
+    ak "Постійно такий твердий, тримай себе в руках!"
 
 # game/game/akane_events.rpy:2530
 translate ukrainian akane_H_rep_292178f6:
 
     # mc "Even if you tell me that..."
-    mc "Even if you tell me that..."
+    mc "Хоч ти це й кажеш..."
 
 # game/game/akane_events.rpy:2533
 translate ukrainian akane_H_rep_c579aa56:
 
     # mc "{size=-8}Hhm..."
-    mc "{size=-8}Hhm..." (multiple=2)
+    mc "{size=-8}Ххм..." (multiple=2)
 
 # game/game/akane_events.rpy:2534
 translate ukrainian akane_H_rep_2e55d272:
 
     # ak "{sc=3}{outlinecolor=#000000}Aaah!~{image=corazon}"
-    ak "{sc=3}{outlinecolor=#000000}Aaah!~{image=corazon}" (multiple=2)
+    ak "{sc=3}{outlinecolor=#000000}Ааах!~{image=corazon}" (multiple=2)
 
 # game/game/akane_events.rpy:2535
 translate ukrainian akane_H_rep_f8245367:
 
     # ak "Interrupting me again!"
-    ak "Interrupting me again!"
+    ak "Знову мене перебиваєш!"
 
 # game/game/akane_events.rpy:2536
 translate ukrainian akane_H_rep_48246537:
 
     # mc "Heh-"
-    mc "Heh-"
+    mc "Хех-"
 
 # game/game/akane_events.rpy:2539
 translate ukrainian akane_H_rep_dd3df26a:
 
     # ak "{sc=3}{outlinecolor=#000000}HGNhmp!~~{image=corazon}{image=corazon}"
-    ak "{sc=3}{outlinecolor=#000000}HGNhmp!~~{image=corazon}{image=corazon}" (multiple=2)
+    ak "{sc=3}{outlinecolor=#000000}ХГНхмф!~~{image=corazon}{image=corazon}" (multiple=2)
 
 # game/game/akane_events.rpy:2540
 translate ukrainian akane_H_rep_65004f83:
 
     # mc "Ghn!"
-    mc "Ghn!" (multiple=2)
+    mc "{i}Гхн!{/i}" (multiple=2)
 
 # game/game/akane_events.rpy:2541
 translate ukrainian akane_H_rep_56c2acf5:
 
     # ak "Ghngm~{image=corazon}{image=corazon} {w}Slurrp~{image=corazon} {w}Aaghnmm~{image=corazon}{image=corazon}"
-    ak "Ghngm~{image=corazon}{image=corazon} {w}Slurrp~{image=corazon} {w}Aaghnmm~{image=corazon}{image=corazon}" with vpunch
+    ak "{i}Гхнгм~{/i}{image=corazon}{image=corazon} {w}{i}Сьоорб~{/i}{image=corazon} {w}{i}Аагхнмм~{/i}{image=corazon}{image=corazon}" with vpunch
 
 # game/game/akane_events.rpy:2542
 translate ukrainian akane_H_rep_cec65d34:
 
     # ak "You act so smart when this is... {w}HnhmgnNm~{image=corazon}{image=corazon} {w}all I need to do to make you cum."
-    ak "You act so smart when this is... {w}HnhmgnNm~{image=corazon}{image=corazon} {w}all I need to do to make you cum."
+    ak "Поводиш себе так, ніби все знаєш, а насправді це... {w}ХнхмгнНм~{image=corazon}{image=corazon} {w}все, що мені треба зробити, аби ти кінчив."
 
 # game/game/akane_events.rpy:2543
 translate ukrainian akane_H_rep_4b9badd5:
 
     # mc "Y-You don't have to d-do it so fast."
-    mc "Y-You don't have to d-do it so fast." with cumflash
+    mc "Н-Не варто так п-поспішати." with cumflash
 
 # game/game/akane_events.rpy:2544
 translate ukrainian akane_H_rep_42020953:
 
     # ak "Sluurp~{image=corazon} {w}HGMnhm~{image=corazon}{image=corazon} {w}Now you don't look so confident, huh."
-    ak "Sluurp~{image=corazon} {w}HGMnhm~{image=corazon}{image=corazon} {w}Now you don't look so confident, huh."
+    ak "{i}Сьоорб~{/i}{image=corazon} {w}{i}ХГМнхм~{/i}{image=corazon}{image=corazon} {w}Тепер уже не такий упевнений, га?"
 
 # game/game/akane_events.rpy:2545
 translate ukrainian akane_H_rep_3b33df1a:
 
     # t "Akane's mouth... she's sucking me so hard."
-    t "Akane's mouth... she's sucking me so hard."
+    t "Рот Акане... вона так сильно мене смокче."
 
 # game/game/akane_events.rpy:2546
 translate ukrainian akane_H_rep_c5fadb58:
 
     # t "The more I teases her, the more intense she gets."
-    t "The more I teases her, the more intense she gets."
+    t "Чим більше я її дражню, тим інтенсивніше вона це робить."
 
 # game/game/akane_events.rpy:2548
 translate ukrainian akane_H_rep_f99d4741:
 
     # ak "{sc=3}{outlinecolor=#000000}HanmHN!~{image=corazon} {w}{i}{size=-6}S-Sticking your perverted t-tongue in again....{/i}{/size} Aaaahn~{image=corazon}"
-    ak "{sc=3}{outlinecolor=#000000}HanmHN!~{image=corazon} {w}{i}{size=-6}S-Sticking your perverted t-tongue in again....{/i}{/size} Aaaahn~{image=corazon}" with vpunch
+    ak "{sc=3}{outlinecolor=#000000}{i}ХанмХН!~{/i}{image=corazon} {w}{i}{size=-6}З-Знову вставляєш свій збочений язичок...{/i}{/size} {i}Аааахн~{/i}{image=corazon}" with vpunch
 
 # game/game/akane_events.rpy:2549
 translate ukrainian akane_H_rep_ab1e359e:
 
     # ak "{sc=3}{outlinecolor=#000000}Aaahnm!~{/sc}{image=corazon}{image=corazon}{image=corazon}"
-    ak "{sc=3}{outlinecolor=#000000}Aaahnm!~{/sc}{image=corazon}{image=corazon}{image=corazon}" with cumflash
+    ak "{sc=3}{outlinecolor=#000000}{i}Ааахнм!~{/i}{/sc}{image=corazon}{image=corazon}{image=corazon}" with cumflash
 
 # game/game/akane_events.rpy:2550
 translate ukrainian akane_H_rep_77e9f244:
 
     # ak "{i}{size=-6}He tries to attack my weak points as soon as he notices he is losing!"
-    ak "{i}{size=-6}He tries to attack my weak points as soon as he notices he is losing!" with vpunch
+    ak "{i}{size=-6}Він одразу цілить у мої слабкі місця, щойно розуміє, що програє!" with vpunch
 
 # game/game/akane_events.rpy:2551
 translate ukrainian akane_H_rep_3e1a424d:
 
     # ak "L-Learn who you are dealing with!"
-    ak "L-Learn who you are dealing with!"
+    ak "З-Зарубай собі на носі, з ким ти маєш справу!"
 
 # game/game/akane_events.rpy:2552
 translate ukrainian akane_H_rep_ac32b859:
 
     # mc "{sc=3}{outlinecolor=#000000}Gnh!"
-    mc "{sc=3}{outlinecolor=#000000}Gnh!" with cumflash
+    mc "{sc=3}{outlinecolor=#000000}Гнх!" with cumflash
 
 # game/game/akane_events.rpy:2553
 translate ukrainian akane_H_rep_240fb4ae:
 
     # ak "{sc=3}{outlinecolor=#000000}TsuuhGnmn~{image=corazon}{image=corazon} {w}Mhngmg~{image=corazon}{image=corazon} {w}Sluurrrp~~{image=corazon}"
-    ak "{sc=3}{outlinecolor=#000000}TsuuhGnmn~{image=corazon}{image=corazon} {w}Mhngmg~{image=corazon}{image=corazon} {w}Sluurrrp~~{image=corazon}"
+    ak "{sc=3}{outlinecolor=#000000}{i}ТсуухГнмн~{/i}{image=corazon}{image=corazon} {w}{i}Мхнгмг~{/i}{image=corazon}{image=corazon} {w}{i}Сьооррбб~~{/i}{image=corazon}"
 
 # game/game/akane_events.rpy:2554
 translate ukrainian akane_H_rep_a6866c11:
 
     # mc "A-Akane!"
-    mc "A-Akane!"
+    mc "А-Акане!"
 
 # game/game/akane_events.rpy:2555
 translate ukrainian akane_H_rep_45e07280:
 
     # mc "I-I'm going to c-!"
-    mc "I-I'm going to c-!" with hpunch
+    mc "Я-Я зараз кі-!" with hpunch
 
 # game/game/akane_events.rpy:2559
 translate ukrainian akane_H_rep_1016b23b:
 
     # mc "{size=-6}E-Eeh...?"
-    mc "{size=-6}E-Eeh...?"
+    mc "{size=-6}Е-Еех...?"
 
 # game/game/akane_events.rpy:2560
 translate ukrainian akane_H_rep_27b4261f:
 
     # mc "A-Again...?"
-    mc "A-Again...?"
+    mc "З-Знову...?"
 
 # game/game/akane_events.rpy:2562
 translate ukrainian akane_H_rep_95b0629c:
 
     # ak "Another victory for me."
-    ak "Another victory for me."
+    ak "Ще одна перемога за мною."
 
 # game/game/akane_events.rpy:2563
 translate ukrainian akane_H_rep_037ab95d:
 
     # ak "The loser has no right to cum in my magnificent mouth."
-    ak "The loser has no right to cum in my magnificent mouth."
+    ak "Переможений не має права кінчати в мій витончений рот."
 
 # game/game/akane_events.rpy:2565
 translate ukrainian akane_H_rep_c1dff962:
 
     # mc "Oh..."
-    mc "Oh..."
+    mc "Ох..."
 
 # game/game/akane_events.rpy:2566
 translate ukrainian akane_H_rep_216fc125:
 
     # ak "What are you waiting for? {w}Your clothes are just in the way."
-    ak "What are you waiting for? {w}Your clothes are just in the way."
+    ak "Чого чекаєш? {w}Твої речі лише заважають."
 
 # game/game/akane_events.rpy:2567
 translate ukrainian akane_H_rep_23b3a667:
 
     # mc "Ah, right..."
-    mc "Ah, right..."
+    mc "А, так..."
 
 # game/game/akane_events.rpy:2569
 translate ukrainian akane_H_rep_89938dbb:
 
     # ak "{sc=3}{outlinecolor=#000000}{size=-6}{i}Haa..."
-    ak "{sc=3}{outlinecolor=#000000}{size=-6}{i}Haa..."
+    ak "{sc=3}{outlinecolor=#000000}{size=-6}{i}Хаа..."
 
 # game/game/akane_events.rpy:2570
 translate ukrainian akane_H_rep_11a8dfe6:
 
     # ak "{size=-6}I'm still not used to the.. {w}Haa... {w}size of your stupid thing."
-    ak "{size=-6}I'm still not used to the.. {w}Haa... {w}size of your stupid thing."
+    ak "{size=-6}Я досі не звикла до... {w}{i}Хаа...{/i} {w}розмірів твоєї дурної штукенції."
 
 # game/game/akane_events.rpy:2571
 translate ukrainian akane_H_rep_6f93399e:
 
     # mc "{sc=3}{outlinecolor=#000000}{size=-8}{i}Gulp*"
-    mc "{sc=3}{outlinecolor=#000000}{size=-8}{i}Gulp*"
+    mc "{sc=3}{outlinecolor=#000000}{size=-8}{i}*Ковть*"
 
 # game/game/akane_events.rpy:2572
 translate ukrainian akane_H_rep_2bc818be:
 
     # t "She's putting it in slowly... I can feel my penis working its way inside that soft pussy..."
-    t "She's putting it in slowly... I can feel my penis working its way inside that soft pussy..."
+    t "Вона повільно його вставляє... Я відчуваю, як мій член поступово просувається всередині цієї м'якої кицьки..."
 
 # game/game/akane_events.rpy:2574
 translate ukrainian akane_H_rep_4e930515:
 
     # ak "Finally~{image=corazon}{image=corazon}"
-    ak "Finally~{image=corazon}{image=corazon}"
+    ak "Нарешті~{image=corazon}{image=corazon}"
 
 # game/game/akane_events.rpy:2575
 translate ukrainian akane_H_rep_5693dee9:
 
     # ak "Look how easy it is for me... {w=0.5}{size=-6}Ghnmn~{/size}{image=corazon} {w=0.5}to control your huge penis.... "
-    ak "Look how easy it is for me... {w=0.5}{size=-6}Ghnmn~{/size}{image=corazon} {w=0.5}to control your huge penis.... "
+    ak "Лише поглянь, як легко мені... {w=0.5}{size=-6}{i}Гхнмн~{/i}{/size}{image=corazon}\n{w=0.5}впоратися з твоїм величезним членом..."
 
 # game/game/akane_events.rpy:2576
 translate ukrainian akane_H_rep_0f27eaf7:
 
     # mc "Are you sure? {w}Your face tells me you're going through a difficult-"
-    mc "Are you sure? {w}Your face tells me you're going through a difficult-"
+    mc "Упевнена? {w}Судячи з обличчя, тобі таки було важк-"
 
 # game/game/akane_events.rpy:2579
 translate ukrainian akane_H_rep_7a49325d:
@@ -8421,163 +8421,163 @@ translate ukrainian akane_H_rep_7a49325d:
 translate ukrainian akane_H_rep_a7a14cee:
 
     # ak "What would you know? {w=0.5}You better not cum so fast~{image=corazon}{image=corazon}"
-    ak "What would you know? {w=0.5}You better not cum so fast~{image=corazon}{image=corazon}"
+    ak "Такий розумний? {w=0.5}Дивися, не кінчи за мить~{image=corazon}{image=corazon}"
 
 # game/game/akane_events.rpy:2582
 translate ukrainian akane_H_rep_33c624c3:
 
     # ak "Hngmn~{image=corazon}{image=corazon} {w}Aaahnm~{image=corazon} {w}MnHNnm~{image=corazon}{image=corazon}"
-    ak "Hngmn~{image=corazon}{image=corazon} {w}Aaahnm~{image=corazon} {w}MnHNnm~{image=corazon}{image=corazon}"
+    ak "{i}Хнгмн~{/i}{image=corazon}{image=corazon} {w}{i}Ааахнм~{/i}{image=corazon} {w}{i}МнХНмн~{/i}{image=corazon}{image=corazon}"
 
 # game/game/akane_events.rpy:2583
 translate ukrainian akane_H_rep_c3ba6df8:
 
     # mc "It's going to drive me crazy how good it feels..."
-    mc "It's going to drive me crazy how good it feels..."
+    mc "Я збожеволію від цих відчуттів..."
 
 # game/game/akane_events.rpy:2584
 translate ukrainian akane_H_rep_aaa0054c:
 
     # ak "I think it goes deeper today... {w}GNhnm~{image=corazon}{image=corazon} {w}than at other times..."
-    ak "I think it goes deeper today... {w}GNhnm~{image=corazon}{image=corazon} {w}than at other times..."
+    ak "Здається, сьогодні він заходить значно глибше... {w}{i}ГНхнм~{/i}{image=corazon}{image=corazon} {w}ніж минулі рази..."
 
 # game/game/akane_events.rpy:2585
 translate ukrainian akane_H_rep_44379402:
 
     # ak "Are you seeing how the pussy you just ate is now using your stupid penis?"
-    ak "Are you seeing how the pussy you just ate is now using your stupid penis?"
+    ak "Бачиш, як кицька, яку ти щойно смакував, тепер користується твоїм дурним членом?"
 
 # game/game/akane_events.rpy:2586
 translate ukrainian akane_H_rep_91b46135:
 
     # mc "If I don't concentrate... {w}I'm g-going to cum..."
-    mc "If I don't concentrate... {w}I'm g-going to cum..." with cumflash
+    mc "Якщо не зосереджуся... {w}я з-зараз кінчу..." with cumflash
 
 # game/game/akane_events.rpy:2587
 translate ukrainian akane_H_rep_36afe159:
 
     # ak "Ha ha ha, it was to be expected~ {image=corazon}"
-    ak "Ha ha ha, it was to be expected~ {image=corazon}"
+    ak "Ха-ха-ха, цього й слід було очікувати~ {image=corazon}"
 
 # game/game/akane_events.rpy:2588
 translate ukrainian akane_H_rep_71ed6750:
 
     # ak "Ghnmn~{image=corazon}{image=corazon} {w}Y-You can do nothing but watch~{image=corazon}"
-    ak "Ghnmn~{image=corazon}{image=corazon} {w}Y-You can do nothing but watch~{image=corazon}" with cumflash
+    ak "{i}Гхнмн~{/i}{image=corazon}{image=corazon} {w}Т-Ти нічого не можеш, окрім того, як дивитися~{image=corazon}" with cumflash
 
 # game/game/akane_events.rpy:2589
 translate ukrainian akane_H_rep_2784493a:
 
     # ak "Come on~{image=corazon}{image=corazon} {w}come on~{image=corazon} {w}is there any honor in this man?~{image=corazon}"
-    ak "Come on~{image=corazon}{image=corazon} {w}come on~{image=corazon} {w}is there any honor in this man?~{image=corazon}"
+    ak "Ну~{image=corazon}{image=corazon} {w}ну~{image=corazon} {w}Невже не залишилося жодної чоловічої гідності?~{image=corazon}"
 
 # game/game/akane_events.rpy:2590
 translate ukrainian akane_H_rep_d6e657cd:
 
     # mc "Gnhmg!"
-    mc "Gnhmg!" with cumflash
+    mc "{i}Гнхмг!{/i}" with cumflash
 
 # game/game/akane_events.rpy:2593
 translate ukrainian akane_H_rep_e5c346f6:
 
     # mc "{sc=2}{outlinecolor=#000000}A-Akane!"
-    mc "{sc=2}{outlinecolor=#000000}A-Akane!" with cumflash
+    mc "{sc=2}{outlinecolor=#000000}А-Акане!" with cumflash
 
 # game/game/akane_events.rpy:2594
 translate ukrainian akane_H_rep_57798c54:
 
     # ak "What? You thought I'd let you get used to the speed?~"
-    ak "What? You thought I'd let you get used to the speed?~"
+    ak "Що? Гадав, я дозволю тобі звикнути до темпу?~"
 
 # game/game/akane_events.rpy:2595
 translate ukrainian akane_H_rep_9cfd0714:
 
     # t "I-It's not like the first time, now Akane makes more confident moves."
-    t "I-It's not like the first time, now Akane makes more confident moves."
+    t "Ц-Це зовсім не схоже на перший раз: тепер рухи Акане стали значно впевненішими."
 
 # game/game/akane_events.rpy:2596
 translate ukrainian akane_H_rep_a7ff7116:
 
     # mc "Y-You... {w}you haven't even put it all in..."
-    mc "Y-You... {w}you haven't even put it all in..."
+    mc "Т-Ти... {w}ти навіть ще не засунула його цілком..."
 
 # game/game/akane_events.rpy:2597
 translate ukrainian akane_H_rep_b5cf122e:
 
     # ak "Haaa? {w}Hhngm~{image=corazon}{image=corazon} {w}NHm~{image=corazon}"
-    ak "Haaa? {w}Hhngm~{image=corazon}{image=corazon} {w}NHm~{image=corazon}"
+    ak "Гааа? {w}{i}Ххнгм~{/i}{image=corazon}{image=corazon} {w}{i}НХм~{/i}{image=corazon}"
 
 # game/game/akane_events.rpy:2598
 translate ukrainian akane_H_rep_d6bcc85e:
 
     # mc "You haven't put all my penis in yet, are you afraid of cumming first?"
-    mc "You haven't put all my penis in yet, are you afraid of cumming first?"
+    mc "Ти ще не засунула мій член цілком. Боїшся, що кінчиш першою?"
 
 # game/game/akane_events.rpy:2599
 translate ukrainian akane_H_rep_9aa5d10b:
 
     # t "If I talk to her, I w-will be able to hold on longer."
-    t "If I talk to her, I w-will be able to hold on longer."
+    t "Якщо розмовлятиму з нею, то з-зможу протриматися довше."
 
 # game/game/akane_events.rpy:2600
 translate ukrainian akane_H_rep_a43dcce4:
 
     # ak "What do you think you are talking to me like that?"
-    ak "What do you think you are talking to me like that?"
+    ak "Ким ти себе уявив, що так говориш зі мною?"
 
 # game/game/akane_events.rpy:2601
 translate ukrainian akane_H_rep_7a5045d1:
 
     # ak "{sc=2}{outlinecolor=#000000}Haanmg~{image=corazon} {w}Uhnmgn~{image=corazon} {w}Gghgnm~{image=corazon}{image=corazon}"
-    ak "{sc=2}{outlinecolor=#000000}Haanmg~{image=corazon} {w}Uhnmgn~{image=corazon} {w}Gghgnm~{image=corazon}{image=corazon}"
+    ak "{sc=2}{outlinecolor=#000000}{i}Гаанмг{/i}~{image=corazon} {w}{i}Ухнмгн~{/i}{image=corazon} {w}{i}Ггхгнм~{/i}{image=corazon}{image=corazon}"
 
 # game/game/akane_events.rpy:2602
 translate ukrainian akane_H_rep_439767de:
 
     # ak "It's obvious that... {w}Aaahnm~{image=corazon}{image=corazon} {w}I didn't do it just to give you a chance..."
-    ak "It's obvious that... {w}Aaahnm~{image=corazon}{image=corazon} {w}I didn't do it just to give you a chance..."
+    ak "Очевидно, що... {w}{i}Ааахнм~{/i}{image=corazon}{image=corazon} {w}я цього не зробила, аби в тебе був хоч якийсь шанс..."
 
 # game/game/akane_events.rpy:2603
 translate ukrainian akane_H_rep_7d3da6d7:
 
     # mc "Are you s-"
-    mc "Are you s-"
+    mc "Упевне-"
 
 # game/game/akane_events.rpy:2606
 translate ukrainian akane_H_rep_7c9bd57d:
 
     # ak "{sc=2}{outlinecolor=#000000}{size=-6}NHmhhnngh!~{image=corazon}{image=corazon}"
-    ak "{sc=2}{outlinecolor=#000000}{size=-6}NHmhhnngh!~{image=corazon}{image=corazon}" (multiple=2)
+    ak "{sc=2}{outlinecolor=#000000}{size=-6}{i}НХмххннгх!~{/i}{image=corazon}{image=corazon}" (multiple=2)
 
 # game/game/akane_events.rpy:2607
 translate ukrainian akane_H_rep_a71751c6:
 
     # mc "{sc=2}{outlinecolor=#000000}Ghnmn!"
-    mc "{sc=2}{outlinecolor=#000000}Ghnmn!" (multiple=2)
+    mc "{sc=2}{outlinecolor=#000000}{i}Гхнмн!{/i}" (multiple=2)
 
 # game/game/akane_events.rpy:2608
 translate ukrainian akane_H_rep_af11f963:
 
     # ak "{size=-6}{i}Haaa~{image=corazon} {w}Haanm~{image=corazon}{image=corazon}"
-    ak "{size=-6}{i}Haaa~{image=corazon} {w}Haanm~{image=corazon}{image=corazon}"
+    ak "{size=-6}{i}Хааа~{image=corazon} {w}Хаанм~{image=corazon}{image=corazon}"
 
 # game/game/akane_events.rpy:2609
 translate ukrainian akane_H_rep_f2121907:
 
     # mc "Did you just..."
-    mc "Did you just..."
+    mc "Ти щойно..."
 
 # game/game/akane_events.rpy:2610
 translate ukrainian akane_H_rep_407db3ee:
 
     # ak "No! {w}HNgmnh~{image=corazon}{image=corazon}"
-    ak "No! {w}HNgmnh~{image=corazon}{image=corazon}" with vpunch
+    ak "Ні! {w}{i}ХНгмнх~{/i}{image=corazon}{image=corazon}" with vpunch
 
 # game/game/akane_events.rpy:2611
 translate ukrainian akane_H_rep_321d0b09:
 
     # ak "I j-just... {w}I a-almost slipped..."
-    ak "I j-just... {w}I a-almost slipped..."
+    ak "Я п-просто... {w}я л-ледь не впала..."
 
 # game/game/akane_events.rpy:2613
 translate ukrainian akane_H_rep_7a49325d_1:
@@ -8589,121 +8589,121 @@ translate ukrainian akane_H_rep_7a49325d_1:
 translate ukrainian akane_H_rep_f11e6c73:
 
     # ak "Look! {w}Hnhmnn~{image=corazon}{image=corazon} {w}This is what you wanted?!..."
-    ak "Look! {w}Hnhmnn~{image=corazon}{image=corazon} {w}This is what you wanted?!..." with vpunch
+    ak "Дивись! {w}{i}Хнгнмм~{/i}{image=corazon}{image=corazon} {w}Цього ти хотів?!..." with vpunch
 
 # game/game/akane_events.rpy:2615
 translate ukrainian akane_H_rep_b7fcb4a3:
 
     # ak "Hghmnm~{image=corazon}{image=corazon} {w}You are nothing but a pervert~{image=corazon} {w}GNhnmh~{image=corazon}"
-    ak "Hghmnm~{image=corazon}{image=corazon} {w}You are nothing but a pervert~{image=corazon} {w}GNhnmh~{image=corazon}" with cumflash
+    ak "{i}Хгхмнм~{/i}{image=corazon}{image=corazon} {w}Ти просто звичайний збоченець~{image=corazon} {w}{i}ГНхнмх~{/i}{image=corazon}" with cumflash
 
 # game/game/akane_events.rpy:2616
 translate ukrainian akane_H_rep_980af4e9:
 
     # mc "I'm-!"
-    mc "I'm-!"
+    mc "Я-!"
 
 # game/game/akane_events.rpy:2617
 translate ukrainian akane_H_rep_e13d7904:
 
     # ak "You are at your limit, right? {w}Hmnggnh~ {image=corazon}{image=corazon}{w}Of course you are."
-    ak "You are at your limit, right? {w}Hmnggnh~ {image=corazon}{image=corazon}{w}Of course you are."
+    ak "Уже на межі, так? {w}{i}Хмнггнх~{/i} {image=corazon}{image=corazon}{w}Звісно ж, що так."
 
 # game/game/akane_events.rpy:2618
 translate ukrainian akane_H_rep_ebbab085:
 
     # ak "You were asking so much for me to put it all in... {w}NHhgmn~{image=corazon}{image=corazon} {w}h-here you have your wish fulfilled~{image=corazon}"
-    ak "You were asking so much for me to put it all in... {w}NHhgmn~{image=corazon}{image=corazon} {w}h-here you have your wish fulfilled~{image=corazon}" with cumflash
+    ak "Ти так сильно просив мене, щоб я його повністю вставила... {w}{i}НХхгмн~{/i}{image=corazon}{image=corazon} {w}о-ось, бажання виконано~{image=corazon}" with cumflash
 
 # game/game/akane_events.rpy:2619
 translate ukrainian akane_H_rep_d531df20:
 
     # ak "Aaah! {w}GNMhmn~{image=corazon} {w}W-What are you doing?"
-    ak "Aaah! {w}GNMhmn~{image=corazon} {w}W-What are you doing?"
+    ak "Ааах! {w}{i}ГНМхмн~{/i}{image=corazon} {w}Щ-Що ти робиш?"
 
 # game/game/akane_events.rpy:2620
 translate ukrainian akane_H_rep_3496532a:
 
     # ak "Don't lift your hips, I didn't give my permission."
-    ak "Don't lift your hips, I didn't give my permission."
+    ak "Не смій підіймати мої стегна, я тобі не дозволяла."
 
 # game/game/akane_events.rpy:2621
 translate ukrainian akane_H_rep_e2f25f79:
 
     # mc "I can't take it anymore!"
-    mc "I can't take it anymore!"
+    mc "Я більше не витримаю!"
 
 # game/game/akane_events.rpy:2622
 translate ukrainian akane_H_rep_2f985f32:
 
     # ak "{sc=2}{outlinecolor=#000000}Nhmhnm~{image=corazon} {w}Oghghnm~{image=corazon} {w}Aaahnm~{image=corazon}{image=corazon}"
-    ak "{sc=2}{outlinecolor=#000000}Nhmhnm~{image=corazon} {w}Oghghnm~{image=corazon} {w}Aaahnm~{image=corazon}{image=corazon}"
+    ak "{sc=2}{outlinecolor=#000000}{i}Нхмхнм~{/i}{image=corazon} {w}{i}Огхгхнм~{/i}{image=corazon} {w}{i}Ааахнм~{/i}{image=corazon}{image=corazon}"
 
 # game/game/akane_events.rpy:2623
 translate ukrainian akane_H_rep_d056500d:
 
     # mc "A-Akane!"
-    mc "A-Akane!" with vpunch
+    mc "А-Акане!" with vpunch
 
 # game/game/akane_events.rpy:2627
 translate ukrainian akane_H_rep_0e8f2a3a:
 
     # ak "{sc=3}{outlinecolor=#000000}{size=-8}Hgnghnmgn!{image=corazon}{image=corazon}{w=0.5}{nw}"
-    ak "{sc=3}{outlinecolor=#000000}{size=-8}Hgnghnmgn!{image=corazon}{image=corazon}{w=0.5}{nw}"
+    ak "{sc=3}{outlinecolor=#000000}{size=-8}{i}Хгнгхнмгн!{/i}{image=corazon}{image=corazon}{w=0.5}{nw}"
 
 # game/game/akane_events.rpy:2630
 translate ukrainian akane_H_rep_e7980f5f:
 
     # mc "Gnhm!{w=0.5}{nw}"
-    mc "Gnhm!{w=0.5}{nw}" with hpunch
+    mc "{i}Гнхм!{/i}{w=0.5}{nw}" with hpunch
 
 # game/game/akane_events.rpy:2633
 translate ukrainian akane_H_rep_f77e6799:
 
     # ak "{sc=3}{outlinecolor=#000000}{i}Uuuogghngmnm~{image=corazon}{image=corazon}{image=corazon}"
-    ak "{sc=3}{outlinecolor=#000000}{i}Uuuogghngmnm~{image=corazon}{image=corazon}{image=corazon}" (multiple=2)
+    ak "{sc=3}{outlinecolor=#000000}{i}Уууоггхнгмнм~{image=corazon}{image=corazon}{image=corazon}" (multiple=2)
 
 # game/game/akane_events.rpy:2634
 translate ukrainian akane_H_rep_c9bdeded:
 
     # mc "{sc=3}{outlinecolor=#000000}Gnhnm!"
-    mc "{sc=3}{outlinecolor=#000000}Gnhnm!" (multiple=2)
+    mc "{sc=3}{outlinecolor=#000000}{i}Гнхнм!{/i}" (multiple=2)
 
 # game/game/akane_events.rpy:2637
 translate ukrainian akane_H_rep_e5d8f5ae:
 
     # ak "{size=-6}How can you cum so much..."
-    ak "{size=-6}How can you cum so much..."
+    ak "{size=-6}Як ти тільки так багато кінчаєш..."
 
 # game/game/akane_events.rpy:2638
 translate ukrainian akane_H_rep_2868dd84:
 
     # ak "{sc=2}{outlinecolor=#000000}HaaAaa~{image=corazon} {w}HaAaa~{image=corazon}"
-    ak "{sc=2}{outlinecolor=#000000}HaaAaa~{image=corazon} {w}HaAaa~{image=corazon}"
+    ak "{sc=2}{outlinecolor=#000000}{i}ХааАаа~{/i}{image=corazon} {w}{i}ХаАаа~{/i}{image=corazon}"
 
 # game/game/akane_events.rpy:2639
 translate ukrainian akane_H_rep_36b0215c:
 
     # mc "{size=-6}You are the one who causes it..."
-    mc "{size=-6}You are the one who causes it..."
+    mc "{size=-6}Це ти сама спричинила..."
 
 # game/game/akane_events.rpy:2640
 translate ukrainian akane_H_rep_6573975f:
 
     # mc "Acting so erotic..."
-    mc "Acting so erotic..."
+    mc "Коли поводишся так еротично..."
 
 # game/game/akane_events.rpy:2642
 translate ukrainian akane_H_rep_b16d5bf9:
 
     # ak "S-Silence! {w}Don't make me throw away the food again..."
-    ak "S-Silence! {w}Don't make me throw away the food again..." with vpunch
+    ak "М-Мовчи! {w}Не змушуй мене знову викидувати всю їжу..." with vpunch
 
 # game/game/akane_events.rpy:2643
 translate ukrainian akane_H_rep_ad38e27d:
 
     # mc "I will try..."
-    mc "I will try..."
+    mc "Я постараюся..."
 
 # game/game/akane_events.rpy:2648
 translate ukrainian akane_H_rep_b1805c96:
@@ -29255,7 +29255,7 @@ translate ukrainian strings:
 
     # game/akane_events.rpy:1727
     old "Akane's food{image=/bg/icons/tenshi_text.png}"
-    new "Akane's food{image=/bg/icons/tenshi_text.png}"
+    new "Страви Акане{image=/bg/icons/tenshi_text.png}"
 
     # game/akane_events.rpy:1727
     old "Kitchen{image=/bg/icons/tenshi_text.png}"
