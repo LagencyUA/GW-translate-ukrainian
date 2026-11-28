@@ -15021,253 +15021,253 @@ translate ukrainian hana_gal5_7725dbd8:
 translate ukrainian hana_favor_15_c753ecca:
 
     # h "Oh my...~"
-    h "Oh my...~"
+    h "Ой-йой...~"
 
 # game/game/hana_events.rpy:4606
 translate ukrainian hana_favor_15_9b2a960d:
 
     # h "Where do you get all that libido?~{image=corazon}"
-    h "Where do you get all that libido?~{image=corazon}"
+    h "Звідки в тебе стільки лібідо?~{image=corazon}"
 
 # game/game/hana_events.rpy:4608
 translate ukrainian hana_favor_15_a4ac7fdf:
 
     # h "Come here~{image=corazon}"
-    h "Come here~{image=corazon}"
+    h "Ходи сюди~{image=corazon}"
 
 # game/game/hana_events.rpy:4609
 translate ukrainian hana_favor_15_84d9991b:
 
     # mc "Yes..."
-    mc "Yes..."
+    mc "Так..."
 
 # game/game/hana_events.rpy:4611
 translate ukrainian hana_favor_15_25167b5e:
 
     # h "To be honest, I was hoping you'd come see me today."
-    h "To be honest, I was hoping you'd come see me today."
+    h "Щоправда, я сподівалася, що ти сьогодні зайдеш до мене."
 
 # game/game/hana_events.rpy:4613
 translate ukrainian hana_favor_15_fe6fddd4:
 
     # h "So let's not waste any time~{image=corazon}"
-    h "So let's not waste any time~{image=corazon}"
+    h "Тож не будемо гаяти час~{image=corazon}"
 
 # game/game/hana_events.rpy:4614
 translate ukrainian hana_favor_15_1a187ae9:
 
     # h "I need to take care of my man..."
-    h "I need to take care of my man..."
+    h "Мені треба подбати про свого коханого..."
 
 # game/game/hana_events.rpy:4616
 translate ukrainian hana_favor_15_9007b7c5:
 
     # h "And my man has to take care of his woman..."
-    h "And my man has to take care of his woman..."
+    h "А він має подбати про свою кохану..."
 
 # game/game/hana_events.rpy:4617
 translate ukrainian hana_favor_15_26e430a4:
 
     # mc "Hana..."
-    mc "Hana..."
+    mc "Хано..."
 
 # game/game/hana_events.rpy:4619
 translate ukrainian hana_favor_15_fc730dc6:
 
     # h "Oh my~"
-    h "Oh my~"
+    h "Божечки~"
 
 # game/game/hana_events.rpy:4621
 translate ukrainian hana_favor_15_66c9f1f2:
 
     # h "That looks so hard... You woke up full of energy today..."
-    h "That looks so hard... You woke up full of energy today..."
+    h "Він такий твердий... Прокинувся цілком сповнений енергії..."
 
 # game/game/hana_events.rpy:4622
 translate ukrainian hana_favor_15_25a25145:
 
     # mc "I'm going to put it in..."
-    mc "I'm going to put it in..."
+    mc "Я збираюся вставити..."
 
 # game/game/hana_events.rpy:4623
 translate ukrainian hana_favor_15_6b580709:
 
     # h "Whenever you like~{image=corazon}"
-    h "Whenever you like~{image=corazon}"
+    h "Коли тобі завгодно~{image=corazon}"
 
 # game/game/hana_events.rpy:4626
 translate ukrainian hana_favor_15_afbb1e50:
 
     # h "{sc=1}{outlinecolor=#000000}{size=-7}Ahnm~{image=corazon} {w}NHgm~{image=corazon}{image=corazon} {w}[mc]~{image=corazon}"
-    h "{sc=1}{outlinecolor=#000000}{size=-7}Ahnm~{image=corazon} {w}NHgm~{image=corazon}{image=corazon} {w}[mc]~{image=corazon}"
+    h "{sc=1}{outlinecolor=#000000}{size=-7}{i}Ахнм~{/i}{image=corazon} {w}{i}НХгм~{/i}{image=corazon}{image=corazon} {w}[name_form('voc')]~{image=corazon}"
 
 # game/game/hana_events.rpy:4627
 translate ukrainian hana_favor_15_031629d1:
 
     # h "So intense right from the start~{image=corazon}{image=corazon}"
-    h "So intense right from the start~{image=corazon}{image=corazon}"
+    h "Такий наполегливий аж з самого початку~{image=corazon}{image=corazon}"
 
 # game/game/hana_events.rpy:4628
 translate ukrainian hana_favor_15_6b3906da:
 
     # h "Were you really that eager to fuck your doctor?~"
-    h "Were you really that eager to fuck your doctor?~"
+    h "Невже в тебе справді таке нестерпне бажання трахнути свою лікарку?~"
 
 # game/game/hana_events.rpy:4629
 translate ukrainian hana_favor_15_236c0ca6:
 
     # mc "A-As soon as I felt how wet you were, I couldn't control myself."
-    mc "A-As soon as I felt how wet you were, I couldn't control myself."
+    mc "Щ-Щойно відчув яка ти мокра, я одразу втратив контроль."
 
 # game/game/hana_events.rpy:4630
 translate ukrainian hana_favor_15_4c1a4e8f:
 
     # h "NHmh~{image=corazon}{image=corazon} {w}Ahnm~{image=corazon} {w}Fucking this early in the morning~"
-    h "NHmh~{image=corazon}{image=corazon} {w}Ahnm~{image=corazon} {w}Fucking this early in the morning~" with cumflash
+    h "{i}ХНмх~{/i}{image=corazon}{image=corazon} {w}{i}Ахнм~{/i}{image=corazon} {w}Трахатися в таку рань~" with cumflash
 
 # game/game/hana_events.rpy:4631
 translate ukrainian hana_favor_15_9145c37f:
 
     # h "W-What am I going to do if this becomes a habit? I don't think I can handle it..."
-    h "W-What am I going to do if this becomes a habit? I don't think I can handle it..."
+    h "І щ-що ж мені робити, якщо це ввійде у звичку? Не думаю, що зможу..."
 
 # game/game/hana_events.rpy:4632
 translate ukrainian hana_favor_15_38d1fdcb:
 
     # mc "What do y-you mean by that?"
-    mc "What do y-you mean by that?"
+    mc "Про щ-що ти?"
 
 # game/game/hana_events.rpy:4633
 translate ukrainian hana_favor_15_55014459:
 
     # h "{sc=1}{outlinecolor=#000000}{size=-7}Nhm~{image=corazon} {w}AnAahm~{image=corazon}{image=corazon}"
-    h "{sc=1}{outlinecolor=#000000}{size=-7}Nhm~{image=corazon} {w}AnAahm~{image=corazon}{image=corazon}" with cumflash
+    h "{sc=1}{outlinecolor=#000000}{size=-7}{i}Нхм~{/i}{image=corazon} {w}{i}АнАахм~{/i}{image=corazon}{image=corazon}" with cumflash
 
 # game/game/hana_events.rpy:4634
 translate ukrainian hana_favor_15_560c32f8:
 
     # h "I won't be able to wait for you to come over."
-    h "I won't be able to wait for you to come over."
+    h "Я не зможу чекати, аби ти знову прийшов до мене."
 
 # game/game/hana_events.rpy:4635
 translate ukrainian hana_favor_15_a1d0d809:
 
     # h "I'll end up coming to your house, and there won't be anything you can do to stop me~{image=corazon}"
-    h "I'll end up coming to your house, and there won't be anything you can do to stop me~{image=corazon}"
+    h "Натомість прийду до твого дому, і ти вже не зможеш мене зупинити~{image=corazon}"
 
 # game/game/hana_events.rpy:4636
 translate ukrainian hana_favor_15_aa0f561b:
 
     # mc "I a-accept the consequences..."
-    mc "I a-accept the consequences..."
+    mc "Я п-прийму всі наслідки..."
 
 # game/game/hana_events.rpy:4637
 translate ukrainian hana_favor_15_6db3f958:
 
     # h "I'll hold you to that later~"
-    h "I'll hold you to that later~"
+    h "Ну чекай, ловлю на слові~"
 
 # game/game/hana_events.rpy:4640
 translate ukrainian hana_favor_15_2c51f728:
 
     # h "{sc=1}{outlinecolor=#000000}{size=-7}Aahnm~{image=corazon} {w}[mc]~{image=corazon} {w}S-Stronger~{image=corazon}{image=corazon}"
-    h "{sc=1}{outlinecolor=#000000}{size=-7}Aahnm~{image=corazon} {w}[mc]~{image=corazon} {w}S-Stronger~{image=corazon}{image=corazon}" with cumflash
+    h "{sc=1}{outlinecolor=#000000}{size=-7}{i}Аахнм~{/i}{image=corazon} {w}[name_form('voc')]~{image=corazon} {w}С-Сильніше~{image=corazon}{image=corazon}" with cumflash
 
 # game/game/hana_events.rpy:4641
 translate ukrainian hana_favor_15_eef4380f:
 
     # h "{sc=1}{outlinecolor=#000000}{size=-7}D-Do you like hitting my womb?"
-    h "{sc=1}{outlinecolor=#000000}{size=-7}D-Do you like hitting my womb?"
+    h "{sc=1}{outlinecolor=#000000}{size=-7}П-Подобається діставати аж до матки?"
 
 # game/game/hana_events.rpy:4642
 translate ukrainian hana_favor_15_ffaa9dd6:
 
     # mc "I l-love it!"
-    mc "I l-love it!" with cumflash
+    mc "О-Обожнюю!" with cumflash
 
 # game/game/hana_events.rpy:4643
 translate ukrainian hana_favor_15_8ddbe3a7:
 
     # mc "I d-don't think I can take it anymore."
-    mc "I d-don't think I can take it anymore."
+    mc "Н-Не думаю, що зможу ще протриматися."
 
 # game/game/hana_events.rpy:4644
 translate ukrainian hana_favor_15_d97c1400:
 
     # h "M-Me neither... {w}NHgm~{image=corazon}{image=corazon} {w}I-I want to come while you let all your cum spill inside me~{image=corazon}"
-    h "M-Me neither... {w}NHgm~{image=corazon}{image=corazon} {w}I-I want to come while you let all your cum spill inside me~{image=corazon}"
+    h "Я т-теж... {w}{i}НХгм~{/i}{image=corazon}{image=corazon} {w}Я-Я хочу кінчити, коли ти заповнюватимеш мене спермою~{image=corazon}"
 
 # game/game/hana_events.rpy:4645
 translate ukrainian hana_favor_15_9ce0248c:
 
     # h "{sc=1}{outlinecolor=#000000}{size=-7}D-Don't stop... {w}Aahm~{image=corazon}{image=corazon} {w}Keep going~{image=corazon}"
-    h "{sc=1}{outlinecolor=#000000}{size=-7}D-Don't stop... {w}Aahm~{image=corazon}{image=corazon} {w}Keep going~{image=corazon}"
+    h "{sc=1}{outlinecolor=#000000}{size=-7}П-Продовжуй... {w}{i}Аахм~{/i}{image=corazon}{image=corazon} {w}Не зупиняйся~{image=corazon}"
 
 # game/game/hana_events.rpy:4646
 translate ukrainian hana_favor_15_f83d3365:
 
     # h "{sc=1}{outlinecolor=#000000}{size=-7}Harder~{image=corazon} {w}HNgm~{image=corazon}{image=corazon} {w}F-Faster~{image=corazon}"
-    h "{sc=1}{outlinecolor=#000000}{size=-7}Harder~{image=corazon} {w}HNgm~{image=corazon}{image=corazon} {w}F-Faster~{image=corazon}"
+    h "{sc=1}{outlinecolor=#000000}{size=-7}Жорсткіше~{image=corazon} {w}{i}ХНгм~{/i}{image=corazon}{image=corazon} {w}Ш-Швидше~{image=corazon}"
 
 # game/game/hana_events.rpy:4647
 translate ukrainian hana_favor_15_e5c45529:
 
     # mc "Hana!"
-    mc "Hana!" with cumflash
+    mc "Хано!" with cumflash
 
 # game/game/hana_events.rpy:4648
 translate ukrainian hana_favor_15_799b5a89:
 
     # h "{sc=1}{outlinecolor=#000000}{size=-7}Yees~{image=corazon}{image=corazon}{image=corazon}"
-    h "{sc=1}{outlinecolor=#000000}{size=-7}Yees~{image=corazon}{image=corazon}{image=corazon}"
+    h "{sc=1}{outlinecolor=#000000}{size=-7}Таак~{image=corazon}{image=corazon}{image=corazon}"
 
 # game/game/hana_events.rpy:4653
 translate ukrainian hana_favor_15_61613b79:
 
     # h "{sc=1}{outlinecolor=#000000}{size=-7}Uooghnm~{image=corazon}{image=corazon}{image=corazon}"
-    h "{sc=1}{outlinecolor=#000000}{size=-7}Uooghnm~{image=corazon}{image=corazon}{image=corazon}" with cumflash
+    h "{sc=1}{outlinecolor=#000000}{size=-7}{i}Уоогхнм~{/i}{image=corazon}{image=corazon}{image=corazon}" with cumflash
 
 # game/game/hana_events.rpy:4658
 translate ukrainian hana_favor_15_f8c84224:
 
     # mc "{sc=1}{outlinecolor=#000000}{size=-7}GNhm!"
-    mc "{sc=1}{outlinecolor=#000000}{size=-7}GNhm!" (multiple=2)
+    mc "{sc=1}{outlinecolor=#000000}{size=-7}{i}ГНхм!{/i}" (multiple=2)
 
 # game/game/hana_events.rpy:4659
 translate ukrainian hana_favor_15_5e1df73b:
 
     # h "{sc=1}{outlinecolor=#000000}{size=-7}AaaahnmnNHnm~{image=corazon}{image=corazon}{image=corazon}"
-    h "{sc=1}{outlinecolor=#000000}{size=-7}AaaahnmnNHnm~{image=corazon}{image=corazon}{image=corazon}" (multiple=2)
+    h "{sc=1}{outlinecolor=#000000}{size=-7}{i}АааахнмнНХнм~{/i}{image=corazon}{image=corazon}{image=corazon}" (multiple=2)
 
 # game/game/hana_events.rpy:4661
 translate ukrainian hana_favor_15_30d6ac0f:
 
     # h "{sc=1}{outlinecolor=#000000}{size=-7}Hnghmg~{image=corazon}{image=corazon}"
-    h "{sc=1}{outlinecolor=#000000}{size=-7}Hnghmg~{image=corazon}{image=corazon}"
+    h "{sc=1}{outlinecolor=#000000}{size=-7}{i}Хнгхмг~{/i}{image=corazon}{image=corazon}"
 
 # game/game/hana_events.rpy:4665
 translate ukrainian hana_favor_15_4e14bb5b:
 
     # h "{sc=1}{outlinecolor=#000000}{size=-7}NHmgnhm~{image=corazon}{image=corazon}{image=corazon}"
-    h "{sc=1}{outlinecolor=#000000}{size=-7}NHmgnhm~{image=corazon}{image=corazon}{image=corazon}"
+    h "{sc=1}{outlinecolor=#000000}{size=-7}{i}НХмгнхм~{/i}{image=corazon}{image=corazon}{image=corazon}"
 
 # game/game/hana_events.rpy:4666
 translate ukrainian hana_favor_15_000d2c87:
 
     # mc "Woah..."
-    mc "Woah..."
+    mc "Овва..."
 
 # game/game/hana_events.rpy:4668
 translate ukrainian hana_favor_15_030fb7c5:
 
     # h "I-I need to clean this up before Shika comes in..."
-    h "I-I need to clean this up before Shika comes in..."
+    h "Т-Треба мені прибрати тут все, поки Шика не зайшла..."
 
 # game/game/hana_events.rpy:4669
 translate ukrainian hana_favor_15_47ab5704:
 
     # mc "I'll help you..."
-    mc "I'll help you..."
+    mc "Я тобі допоможу..."
 
 # game/game/hana_events.rpy:4672
 translate ukrainian hana_favor_15_7725dbd8:
