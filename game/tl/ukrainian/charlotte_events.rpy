@@ -6123,7 +6123,7 @@ translate ukrainian char_sex_rep1_2b35b6fe:
 translate ukrainian char_sex_rep1_fcac0088:
 
     # mc "Char-.."
-    mc "Char-.."
+    mc "Шар-..."
 
 # game/game/charlotte_events.rpy:1928
 translate ukrainian char_sex_rep1_d19f855d:
@@ -6135,7 +6135,7 @@ translate ukrainian char_sex_rep1_d19f855d:
 translate ukrainian char_sex_rep1_a8c5f219:
 
     # c "You are here."
-    c "You are here."
+    c "Ти прийшов."
 
 # game/game/charlotte_events.rpy:1933
 translate ukrainian char_sex_rep1_2b35b6fe_1:
@@ -6147,67 +6147,67 @@ translate ukrainian char_sex_rep1_2b35b6fe_1:
 translate ukrainian char_sex_rep1_b579bb69:
 
     # c "Do you want to sit on the sofa?"
-    c "Do you want to sit on the sofa?"
+    c "Хочеш посидіти на дивані?"
 
 # game/game/charlotte_events.rpy:1937
 translate ukrainian char_sex_rep1_5d2b0b01:
 
     # mc "I would love to..."
-    mc "I would love to..."
+    mc "Буду радий..."
 
 # game/game/charlotte_events.rpy:1940
 translate ukrainian char_sex_rep1_b6f1a873:
 
     # c "So..."
-    c "So..."
+    c "Ну..."
 
 # game/game/charlotte_events.rpy:1945
 translate ukrainian char_sex_rep1_dbbddc5d:
 
     # mc "What a strange way to sit..."
-    mc "What a strange way to sit..."
+    mc "Який незвичний спосіб сидіти..."
 
 # game/game/charlotte_events.rpy:1947
 translate ukrainian char_sex_rep1_3079022a:
 
     # c "You think so?"
-    c "You think so?"
+    c "Ти так гадаєш?"
 
 # game/game/charlotte_events.rpy:1948
 translate ukrainian char_sex_rep1_f93a018f:
 
     # mc "Yes, but I don't mind."
-    mc "Yes, but I don't mind."
+    mc "Ага, але я не проти."
 
 # game/game/charlotte_events.rpy:1950
 translate ukrainian char_sex_rep1_3326a8ef:
 
     # c "What are you waiting for?"
-    c "What are you waiting for?"
+    c "То чого ти чекаєш?"
 
 # game/game/charlotte_events.rpy:1951
 translate ukrainian char_sex_rep1_11d725af:
 
     # mc "Just enjoying the view..."
-    mc "Just enjoying the view..."
+    mc "Просто насолоджуюся картиною..."
 
 # game/game/charlotte_events.rpy:1953
 translate ukrainian char_sex_rep1_5af9ca2b:
 
     # c "You always do the same thing.."
-    c "You always do the same thing.."
+    c "Постійно робиш одне й те саме..."
 
 # game/game/charlotte_events.rpy:1954
 translate ukrainian char_sex_rep1_d659b607:
 
     # mc "It's not my fault..."
-    mc "It's not my fault..."
+    mc "Я в цьому не винний..."
 
 # game/game/charlotte_events.rpy:1956
 translate ukrainian char_sex_rep1_f85c4720:
 
     # mc "I love the way your ass looks against my dick.."
-    mc "I love the way your ass looks against my dick.."
+    mc "Мені подобається як твоя дупця виглядає поруч з моїм членом..."
 
 # game/game/charlotte_events.rpy:1957
 translate ukrainian char_sex_rep1_386402af:
@@ -6219,7 +6219,7 @@ translate ukrainian char_sex_rep1_386402af:
 translate ukrainian char_sex_rep1_e8bb676b:
 
     # mc "Were you expecting me?"
-    mc "Were you expecting me?"
+    mc "Ти чекала на мене?"
 
 # game/game/charlotte_events.rpy:1959
 translate ukrainian char_sex_rep1_d19f855d_1:
@@ -6231,7 +6231,7 @@ translate ukrainian char_sex_rep1_d19f855d_1:
 translate ukrainian char_sex_rep1_4d85aa75:
 
     # c "{size=-10}No..."
-    c "{size=-10}No..."
+    c "{size=-10}Ні..."
 
 # game/game/charlotte_events.rpy:1962
 translate ukrainian char_sex_rep1_2b35b6fe_2:
@@ -6243,7 +6243,7 @@ translate ukrainian char_sex_rep1_2b35b6fe_2:
 translate ukrainian char_sex_rep1_0c826047:
 
     # mc "Are you provoking me?"
-    mc "Are you provoking me?"
+    mc "Намагаєшся мене спровокувати?"
 
 # game/game/charlotte_events.rpy:1965
 translate ukrainian char_sex_rep1_d19f855d_2:
@@ -6255,13 +6255,13 @@ translate ukrainian char_sex_rep1_d19f855d_2:
 translate ukrainian char_sex_rep1_3bcba68e:
 
     # c "W-Why would I-I do that..."
-    c "W-Why would I-I do that..."
+    c "Ч-Чому ти т-так вирішив..."
 
 # game/game/charlotte_events.rpy:1968
 translate ukrainian char_sex_rep1_c0cfc20c:
 
     # mc "Can I put it in?"
-    mc "Can I put it in?"
+    mc "Я можу вставити?"
 
 # game/game/charlotte_events.rpy:1969
 translate ukrainian char_sex_rep1_d19f855d_3:
@@ -6273,283 +6273,283 @@ translate ukrainian char_sex_rep1_d19f855d_3:
 translate ukrainian char_sex_rep1_b8fc880c:
 
     # c "No, {w}let me do it..."
-    c "No, {w}let me do it..."
+    c "Ні, {w}дозволь мені..."
 
 # game/game/charlotte_events.rpy:1973
 translate ukrainian char_sex_rep1_938e2ecf:
 
     # mc "You are already so wet."
-    mc "You are already so wet."
+    mc "Ти вже така мокра."
 
 # game/game/charlotte_events.rpy:1975
 translate ukrainian char_sex_rep1_2ef929dc:
 
     # c "S-Silence H-Human."
-    c "S-Silence H-Human."
+    c "М-Мовчи, Л-Людино."
 
 # game/game/charlotte_events.rpy:1979
 translate ukrainian char_sex_rep1_c063b04c:
 
     # c "Haa~{image=/bg/icons/heart_text.png}"
-    c "Haa~{image=/bg/icons/heart_text.png}"
+    c "Хаа~{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:1982
 translate ukrainian char_sex_rep1_3ad55f8d:
 
     # c "AaaaaAaah~{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}"
-    c "AaaaaAaah~{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}"
+    c "{i}АааааАаах~{/i}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:1983
 translate ukrainian char_sex_rep1_f613b9d6:
 
     # mc "Y-You just got tighter..."
-    mc "Y-You just got tighter..."
+    mc "Т-Ти щойно звузилася..."
 
 # game/game/charlotte_events.rpy:1986
 translate ukrainian char_sex_rep1_52ec7656:
 
     # c "Human..~{image=/bg/icons/heart_text.png}"
-    c "Human..~{image=/bg/icons/heart_text.png}"
+    c "Людино...~{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:1988
 translate ukrainian char_sex_rep1_0bb4bdb0:
 
     # c "I'm going to start moving~{image=/bg/icons/heart_text.png}"
-    c "I'm going to start moving~{image=/bg/icons/heart_text.png}"
+    c "Я почну рухатися~{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:1989
 translate ukrainian char_sex_rep1_a04e7b68:
 
     # mc "O-Ok..."
-    mc "O-Ok..."
+    mc "Т-Так..."
 
 # game/game/charlotte_events.rpy:1991
 translate ukrainian char_sex_rep1_cfe2f85f:
 
     # c "Haa~{image=/bg/icons/heart_text.png}{w}Huumm~{image=/bg/icons/heart_text.png}{w} MMmn~{image=/bg/icons/heart_text.png}"
-    c "Haa~{image=/bg/icons/heart_text.png}{w}Huumm~{image=/bg/icons/heart_text.png}{w} MMmn~{image=/bg/icons/heart_text.png}"
+    c "Хаа~{image=/bg/icons/heart_text.png}{w}{i}Хуумм~{/i}{image=/bg/icons/heart_text.png}{w} {i}ММмн~{/i}{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:1992
 translate ukrainian char_sex_rep1_df71e877:
 
     # mc "Y-You are sucking me in..."
-    mc "Y-You are sucking me in..."
+    mc "Т-Ти мене засмоктуєш..."
 
 # game/game/charlotte_events.rpy:1993
 translate ukrainian char_sex_rep1_fd44f6fd:
 
     # c "You are very big, Human...~ {image=/bg/icons/heart_text.png}"
-    c "You are very big, Human...~ {image=/bg/icons/heart_text.png}"
+    c "Він дуже великий, Людино...~ {image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:1994
 translate ukrainian char_sex_rep1_6ba92273:
 
     # mc "I feel like I'm going to melt inside of you..."
-    mc "I feel like I'm going to melt inside of you..."
+    mc "Я відчуваю, ніби зараз розтану всередині тебе..."
 
 # game/game/charlotte_events.rpy:1995
 translate ukrainian char_sex_rep1_14dcf846:
 
     # c "MHmmh~{image=/bg/icons/heart_text.png}{w}MMnnh~{image=/bg/icons/heart_text.png}"
-    c "MHmmh~{image=/bg/icons/heart_text.png}{w}MMnnh~{image=/bg/icons/heart_text.png}"
+    c "{i}МХммх~{/i}{image=/bg/icons/heart_text.png}{w}{i}ММннх~{/i}{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:1997
 translate ukrainian char_sex_rep1_284e058d:
 
     # c "AAaahhm~{image=/bg/icons/heart_text.png}{w}Y-Yoummmh~{image=/bg/icons/heart_text.png}"
-    c "AAaahhm~{image=/bg/icons/heart_text.png}{w}Y-Yoummmh~{image=/bg/icons/heart_text.png}"
+    c "{i}ААааххм~{/i}{image=/bg/icons/heart_text.png}{w}Т-Ти{i}мммх~{/i}{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:1998
 translate ukrainian char_sex_rep1_a2ef8507:
 
     # mc "You have a pretty erotic ass.."
-    mc "You have a pretty erotic ass.."
+    mc "У тебе дуже приваблива дупця..."
 
 # game/game/charlotte_events.rpy:1999
 translate ukrainian char_sex_rep1_34d51030:
 
     # c "I-I feel your{w} Mhmm~{image=/bg/icons/heart_text.png}{w} penis hit the deepest part of{w} AAhmmh~{image=/bg/icons/heart_text.png}{w} me..."
-    c "I-I feel your{w} Mhmm~{image=/bg/icons/heart_text.png}{w} penis hit the deepest part of{w} AAhmmh~{image=/bg/icons/heart_text.png}{w} me..."
+    c "Я-Я відчуваю, як твій{w} {i}Мхмм~{/i}{image=/bg/icons/heart_text.png}{w} член дістає найглибші частини{w} {i}ААхммх~{/i}{image=/bg/icons/heart_text.png}{w} мене..."
 
 # game/game/charlotte_events.rpy:2000
 translate ukrainian char_sex_rep1_b002a941:
 
     # c "I-I'm already losing my mind-"
-    c "I-I'm already losing my mind-"
+    c "Я-Я вже втрачаю свідомість-"
 
 # game/game/charlotte_events.rpy:2001
 translate ukrainian char_sex_rep1_60ed9f82:
 
     # c "Haahmnm~{image=/bg/icons/heart_text.png}{w} Hu..maann~~{image=/bg/icons/heart_text.png}"
-    c "Haahmnm~{image=/bg/icons/heart_text.png}{w} Hu..maann~~{image=/bg/icons/heart_text.png}"
+    c "{i}Хаахмнм~{/i}{image=/bg/icons/heart_text.png}{w} Лю...диинооо~~{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:2003
 translate ukrainian char_sex_rep1_869c76bd:
 
     # c "aAAHH~{image=/bg/icons/heart_text.png}{w}hAAAHnmhm{image=/bg/icons/heart_text.png}{w}ÑÑnnm~{image=/bg/icons/heart_text.png}{w}"
-    c "aAAHH~{image=/bg/icons/heart_text.png}{w}hAAAHnmhm{image=/bg/icons/heart_text.png}{w}ÑÑnnm~{image=/bg/icons/heart_text.png}{w}"
+    c "{i}аААХХ~{/i}{image=/bg/icons/heart_text.png}{w}{i}хАААХнмхм{/i}{image=/bg/icons/heart_text.png}{w}{i}ННьннм~{/i}{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:2004
 translate ukrainian char_sex_rep1_01819844:
 
     # mc "C-Charlotte, {w}if you squeeze more..."
-    mc "C-Charlotte, {w}if you squeeze more..."
+    mc "Ш-Шарлотто, {w}якщо стискатимеш ще більше..."
 
 # game/game/charlotte_events.rpy:2005
 translate ukrainian char_sex_rep1_bcb5f241:
 
     # mc "I won't last long."
-    mc "I won't last long."
+    mc "Я довго не протримаюся."
 
 # game/game/charlotte_events.rpy:2006
 translate ukrainian char_sex_rep1_8d5c3637:
 
     # c "I-If you{w} Ahmmn~{image=/bg/icons/heart_text.png}{w}grab me by the waist...{w} Hmmnnhmn~{image=/bg/icons/heart_text.png}{w}"
-    c "I-If you{w} Ahmmn~{image=/bg/icons/heart_text.png}{w}grab me by the waist...{w} Hmmnnhmn~{image=/bg/icons/heart_text.png}{w}"
+    c "Я-Якщо ти{w} {i}Ахммн~{/i}{image=/bg/icons/heart_text.png}{w}триматимеш мене за талію...{w} {i}Хммннхмн~{/i}{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:2007
 translate ukrainian char_sex_rep1_f1774098:
 
     # c "Hu-Human..~{image=/bg/icons/heart_text.png}{w}"
-    c "Hu-Human..~{image=/bg/icons/heart_text.png}{w}"
+    c "Ль-Людино...~{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:2009
 translate ukrainian char_sex_rep1_628bf4a3:
 
     # mc "Fuck."
-    mc "Fuck."
+    mc "Їбать."
 
 # game/game/charlotte_events.rpy:2010
 translate ukrainian char_sex_rep1_d52afad9:
 
     # mc "I'm already at my limit."
-    mc "I'm already at my limit."
+    mc "Я вже на межі."
 
 # game/game/charlotte_events.rpy:2011
 translate ukrainian char_sex_rep1_21d8b4f7:
 
     # c "HaaaAah~{image=/bg/icons/heart_text.png}{w} Haahnm~{image=/bg/icons/heart_text.png}{w}Mmhhm~{image=/bg/icons/heart_text.png}"
-    c "HaaaAah~{image=/bg/icons/heart_text.png}{w} Haahnm~{image=/bg/icons/heart_text.png}{w}Mmhhm~{image=/bg/icons/heart_text.png}"
+    c "{i}ХаааАах~{/i}{image=/bg/icons/heart_text.png}{w} {i}Хаахнм~{/i}{image=/bg/icons/heart_text.png}{w}{i}Ммххм~{/i}{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:2012
 translate ukrainian char_sex_rep1_f327b980:
 
     # c "Y-You know it won't go in a-anymore..{image=/bg/icons/heart_text.png}{w} you just hit the deepest part of me."
-    c "Y-You know it won't go in a-anymore..{image=/bg/icons/heart_text.png}{w} you just hit the deepest part of me."
+    c "Т-Ти ж розумієш, що він д-далі не влізе...{image=/bg/icons/heart_text.png}{w} ти вже дістаєш найглибші частини мене."
 
 # game/game/charlotte_events.rpy:2013
 translate ukrainian char_sex_rep1_9dec7650:
 
     # c "Aaamhh~{image=/bg/icons/heart_text.png}"
-    c "Aaamhh~{image=/bg/icons/heart_text.png}"
+    c "{i}Ааамхх~{/i}{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:2014
 translate ukrainian char_sex_rep1_63c3f4c9:
 
     # mc "I-!"
-    mc "I-!"
+    mc "Я-!"
 
 # game/game/charlotte_events.rpy:2016
 translate ukrainian char_sex_rep1_bfcfae97:
 
     # c "Ñooomn~{image=/bg/icons/heart_text.png}{w} I can't..-! {w} Hmmmnh~ {image=/bg/icons/heart_text.png}{w}"
-    c "Ñooomn~{image=/bg/icons/heart_text.png}{w} I can't..-! {w} Hmmmnh~ {image=/bg/icons/heart_text.png}{w}"
+    c "{i}Нііімн~{/i}{image=/bg/icons/heart_text.png}{w} Я не...! {w} {i}Хмммнх~{/i} {image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:2017
 translate ukrainian char_sex_rep1_c0406c2d:
 
     # mc "It's coming!"
-    mc "It's coming!"
+    mc "Уже майже!"
 
 # game/game/charlotte_events.rpy:2018
 translate ukrainian char_sex_rep1_bfa26dce:
 
     # mc "Charlotte!"
-    mc "Charlotte!"
+    mc "Шарлотто!"
 
 # game/game/charlotte_events.rpy:2019
 translate ukrainian char_sex_rep1_dc31e704:
 
     # c "I feel it throbbing!~~{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}"
-    c "I feel it throbbing!~~{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}"
+    c "Я відчуваю, як він пульсує!~~{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:2020
 translate ukrainian char_sex_rep1_19a3ca1c:
 
     # c "Haahnamm~{image=/bg/icons/heart_text.png}{w} Ñññnnmmh~{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}{w}"
-    c "Haahnamm~{image=/bg/icons/heart_text.png}{w} Ñññnnmmh~{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}{w}"
+    c "{i}Хаахнамм~{/i}{image=/bg/icons/heart_text.png}{w} {i}Ннньннммх~{/i}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:2022
 translate ukrainian char_sex_rep1_ef698276:
 
     # c "AAAaAaaaaaaaaahhhmmm~{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}"
-    c "AAAaAaaaaaaaaahhhmmm~{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}"
+    c "{i}АААаАааааааааахххммм~{/i}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:2027
 translate ukrainian char_sex_rep1_1c2a0247:
 
     # c "hUUuuiiiaaaaAAaaamm~~{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}"
-    c "hUUuuiiiaaaaAAaaamm~~{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}"
+    c "{i}хУУууіііааааААааамм~~{/i}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:2030
 translate ukrainian char_sex_rep1_578f9c9d:
 
     # c "AAAaaAaaaaammmhhhmm~~{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}"
-    c "AAAaaAaaaaammmhhhmm~~{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}"
+    c "{i}АААааАааааамммхххмм~~{/i}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:2033
 translate ukrainian char_sex_rep1_44ca2dc4:
 
     # c "{size=-10}Haaa~{image=/bg/icons/heart_text.png}{w}Haa~~{image=/bg/icons/heart_text.png}"
-    c "{size=-10}Haaa~{image=/bg/icons/heart_text.png}{w}Haa~~{image=/bg/icons/heart_text.png}"
+    c "{size=-10}Хааа~{image=/bg/icons/heart_text.png}{w}Хаа~~{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:2034
 translate ukrainian char_sex_rep1_670ccfa7:
 
     # c "You... {w}let it all out...~{image=/bg/icons/heart_text.png}"
-    c "You... {w}let it all out...~{image=/bg/icons/heart_text.png}"
+    c "Ти... {w}не стримувався...~{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:2035
 translate ukrainian char_sex_rep1_c9d0312f:
 
     # c "I feel {w}all warm inside...~~{image=/bg/icons/heart_text.png}"
-    c "I feel {w}all warm inside...~~{image=/bg/icons/heart_text.png}"
+    c "Усередині все {w}таке тепле...~~{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:2039
 translate ukrainian char_sex_rep1_4a34feb3:
 
     # c "HAanmnmn~{image=/bg/icons/heart_text.png}"
-    c "HAanmnmn~{image=/bg/icons/heart_text.png}"
+    c "{i}ХАанмнмн~{/i}{image=/bg/icons/heart_text.png}"
 
 # game/game/charlotte_events.rpy:2041
 translate ukrainian char_sex_rep1_4562d074:
 
     # mc "I'm still catching my breath..."
-    mc "I'm still catching my breath..."
+    mc "Мені досі треба перехопити подих..."
 
 # game/game/charlotte_events.rpy:2043
 translate ukrainian char_sex_rep1_3d11027e:
 
     # c "You let out a lot..."
-    c "You let out a lot..."
+    c "Багацько ти випустив..."
 
 # game/game/charlotte_events.rpy:2045
 translate ukrainian char_sex_rep1_4d133e8e:
 
     # c "I don't think I can move for a while..."
-    c "I don't think I can move for a while..."
+    c "Не думаю, що ще зможу поворухнутися..."
 
 # game/game/charlotte_events.rpy:2047
 translate ukrainian char_sex_rep1_e6fa8b1c:
 
     # mc "Let me help you."
-    mc "Let me help you."
+    mc "Дозволь, я допоможу."
 
 # game/game/charlotte_events.rpy:2049
 translate ukrainian char_sex_rep1_c68f71f3:
 
     # c "Uhm.."
-    c "Uhm.."
+    c "Угу..."
 
 # game/game/charlotte_events.rpy:2055
 translate ukrainian char_sex_rep1_9246c750:
@@ -19883,7 +19883,7 @@ translate ukrainian strings:
 
     # game/charlotte_events.rpy:1653
     old "More than company{image=/bg/icons/tenshi_text.png}"
-    new "More than company{image=/bg/icons/tenshi_text.png}"
+    new "Не тільки посидіти{image=/bg/icons/tenshi_text.png}"
 
     # game/charlotte_events.rpy:1653
     old "Approach{image=/bg/icons/heart_text.png}"
