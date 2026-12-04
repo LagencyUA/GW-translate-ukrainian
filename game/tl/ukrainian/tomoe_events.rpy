@@ -4185,199 +4185,199 @@ translate ukrainian hall_on_35f483c6:
 translate ukrainian tomoe_eventcinco_22900605:
 
     # to "Hey, what's up? Is it my turn now?"
-    to "Hey, what's up? Is it my turn now?"
+    to "Привіт. Як справи? Невже настала моя черга?"
 
 # game/game/tomoe_events.rpy:1740
 translate ukrainian tomoe_eventcinco_8f152e53:
 
     # mc "Mmm? What are you talking about?"
-    mc "Mmm? What are you talking about?"
+    mc "Ммм? Про що ти?"
 
 # game/game/tomoe_events.rpy:1742
 translate ukrainian tomoe_eventcinco_a8f1a5f2:
 
     # to "Nothing nothing~"
-    to "Nothing nothing~"
+    to "Нічого-нічого~"
 
 # game/game/tomoe_events.rpy:1743
 translate ukrainian tomoe_eventcinco_8744ed13:
 
     # to "Welcome, how can I help you?"
-    to "Welcome, how can I help you?"
+    to "Вітаю, чим я можу допомогти?"
 
 # game/game/tomoe_events.rpy:1744
 translate ukrainian tomoe_eventcinco_1417255b:
 
     # mc "I'm looking to have a quiet conversation with the girl who runs this place."
-    mc "I'm looking to have a quiet conversation with the girl who runs this place."
+    mc "Я шукаю тихої розмови з дівчиною, яка керує цим місцем."
 
 # game/game/tomoe_events.rpy:1746
 translate ukrainian tomoe_eventcinco_a68e8344:
 
     # to "I just ran out of those."
-    to "I just ran out of those."
+    to "На жаль, вона у нас щойно закінчилася."
 
 # game/game/tomoe_events.rpy:1747
 translate ukrainian tomoe_eventcinco_243498a8:
 
     # to "Better come back another day."
-    to "Better come back another day."
+    to "Варто вам завітати іншим разом."
 
 # game/game/tomoe_events.rpy:1748
 translate ukrainian tomoe_eventcinco_11941507:
 
     # mc "Really? {w}Precisely now?"
-    mc "Really? {w}Precisely now?"
+    mc "Справді? {w}Прям щойно?"
 
 # game/game/tomoe_events.rpy:1749
 translate ukrainian tomoe_eventcinco_26469d4b:
 
     # to "Hmm..."
-    to "Hmm..."
+    to "Гмм..."
 
 # game/game/tomoe_events.rpy:1751
 translate ukrainian tomoe_eventcinco_99daad20:
 
     # to "Okay~ {w}I think I have one left."
-    to "Okay~ {w}I think I have one left."
+    to "Добре~ {w}Гадаю, ще одненька залишилася."
 
 # game/game/tomoe_events.rpy:1752
 translate ukrainian tomoe_eventcinco_39072ef8:
 
     # mc "Oh! {w}It's my lucky day."
-    mc "Oh! {w}It's my lucky day."
+    mc "О! {w}Як же мені сьогодні поталанило."
 
 # game/game/tomoe_events.rpy:1753
 translate ukrainian tomoe_eventcinco_5d7d3c28:
 
     # to "What are you doing?"
-    to "What are you doing?"
+    to "Чим ти зайнятий?"
 
 # game/game/tomoe_events.rpy:1754
 translate ukrainian tomoe_eventcinco_4d990193:
 
     # mc "Just hanging around, {w}thinking about what to do next."
-    mc "Just hanging around, {w}thinking about what to do next."
+    mc "Просто гуляю, {w}думаючи, чим би мені ще зайнятися."
 
 # game/game/tomoe_events.rpy:1756
 translate ukrainian tomoe_eventcinco_2dfe62f7:
 
     # to "After Sakura town?"
-    to "After Sakura town?"
+    to "Після прогулянки до містечка Сакура?"
 
 # game/game/tomoe_events.rpy:1757
 translate ukrainian tomoe_eventcinco_c67d453e:
 
     # mc "Wow, {w}they do talk about everything here."
-    mc "Wow, {w}they do talk about everything here."
+    mc "Ого, {w}то чутки тут справді швидко розносяться."
 
 # game/game/tomoe_events.rpy:1758
 translate ukrainian tomoe_eventcinco_fa9f0ed4:
 
     # to "The advantages and disadvantages of being a small town."
-    to "The advantages and disadvantages of being a small town."
+    to "Перевага та недолік життя в малому селищі."
 
 # game/game/tomoe_events.rpy:1760
 translate ukrainian tomoe_eventcinco_6485e944:
 
     # to "But anyway, how is business there?"
-    to "But anyway, how is business there?"
+    to "Але все ж, як там справи?"
 
 # game/game/tomoe_events.rpy:1761
 translate ukrainian tomoe_eventcinco_e0cf17aa:
 
     # mc "Hmm... I don't think they're in a position to have anything to do business with, it's almost as empty as here."
-    mc "Hmm... I don't think they're in a position to have anything to do business with, it's almost as empty as here."
+    mc "Гмм... Не думаю, що в них зараз вийде вести хоч якісь справи з будь-ким. Там майже так само порожньо як і тут."
 
 # game/game/tomoe_events.rpy:1762
 translate ukrainian tomoe_eventcinco_16557603:
 
     # to "That's good to know, so I'll wait until everything is in order."
-    to "That's good to know, so I'll wait until everything is in order."
+    to "Теж корисно знати. Тоді чекатиму, поки все налагодиться."
 
 # game/game/tomoe_events.rpy:1763
 translate ukrainian tomoe_eventcinco_9f366de1:
 
     # to "Can you let me know when they open their markets or stores?"
-    to "Can you let me know when they open their markets or stores?"
+    to "Повідомиш мене, коли їхні крамнички та ринки знову запрацюють?"
 
 # game/game/tomoe_events.rpy:1764
 translate ukrainian tomoe_eventcinco_b05d742a:
 
     # mc "Sure, is that how you get your stuff?"
-    mc "Sure, is that how you get your stuff?"
+    mc "Звісно. Таким же чином ти отримуватимеш свій товар?"
 
 # game/game/tomoe_events.rpy:1766
 translate ukrainian tomoe_eventcinco_a528918e:
 
     # to "Hey, smart guy, trying to get information out of my business?"
-    to "Hey, smart guy, trying to get information out of my business?"
+    to "Чуєш, розумнику, хочеш винюхати про мій бізнес?"
 
 # game/game/tomoe_events.rpy:1767
 translate ukrainian tomoe_eventcinco_50ea1ee5:
 
     # mc "Just a question."
-    mc "Just a question."
+    mc "Лише питаю."
 
 # game/game/tomoe_events.rpy:1769
 translate ukrainian tomoe_eventcinco_694d96a0:
 
     # to "You seem to be more interested in my business than the fact that I am an elf."
-    to "You seem to be more interested in my business than the fact that I am an elf."
+    to "Здається, тебе більше цікавить мій бізнес, а не той факт, що я ельфійка."
 
 # game/game/tomoe_events.rpy:1770
 translate ukrainian tomoe_eventcinco_05d756b2:
 
     # mc "Right, the moon elf."
-    mc "Right, the moon elf."
+    mc "Точно, місячна ельфійка."
 
 # game/game/tomoe_events.rpy:1772
 translate ukrainian tomoe_eventcinco_7d2eb4c0:
 
     # to "Well, at least you haven't forgotten any of that."
-    to "Well, at least you haven't forgotten any of that."
+    to "Ну, принаймні ти ще не забув нічого з цього."
 
 # game/game/tomoe_events.rpy:1773
 translate ukrainian tomoe_eventcinco_2cfef566:
 
     # to "I would be upset if your goal had been to fuck my mouth and then stop raising my affection."
-    to "I would be upset if your goal had been to fuck my mouth and then stop raising my affection."
+    to "Я би дуже засмутилася, якби твоєю метою було лише трахнути мене в рот і потім перестати підіймати мою прихильність."
 
 # game/game/tomoe_events.rpy:1775
 translate ukrainian tomoe_eventcinco_102aa7ae:
 
     # mc "W-What?"
-    mc "W-What?"
+    mc "Щ-Що?"
 
 # game/game/tomoe_events.rpy:1776
 translate ukrainian tomoe_eventcinco_9fdb88b3:
 
     # to "Hmm?~{image=corazon}"
-    to "Hmm?~{image=corazon}"
+    to "Гмм?~{image=corazon}"
 
 # game/game/tomoe_events.rpy:1777
 translate ukrainian tomoe_eventcinco_65bc383a:
 
     # mc "Now that you mention it, {w}that's why I wanted to talk to you."
-    mc "Now that you mention it, {w}that's why I wanted to talk to you."
+    mc "Коли ти вже це згадала, {w}саме тому я хочу з тобою поговорити."
 
 # game/game/tomoe_events.rpy:1778
 translate ukrainian tomoe_eventcinco_ead550fe:
 
     # mc "You had told me that you would show me something interesting about yourself."
-    mc "You had told me that you would show me something interesting about yourself."
+    mc "Ти мені казала, що хотіла показати щось цікаве про себе."
 
 # game/game/tomoe_events.rpy:1780
 translate ukrainian tomoe_eventcinco_5dfa3503:
 
     # to "Oh, I see someone really wants to know about me~"
-    to "Oh, I see someone really wants to know about me~"
+    to "О, здається, дехто дуже хоче багато дізнатися про мене~"
 
 # game/game/tomoe_events.rpy:1781
 translate ukrainian tomoe_eventcinco_aefc362a:
 
     # to "But don't you remember that you owe me something for that?"
-    to "But don't you remember that you owe me something for that?"
+    to "Але ти не згадав, що винен мені дещо задля цього?"
 
 # game/game/tomoe_events.rpy:1782
 translate ukrainian tomoe_eventcinco_2b35b6fe:
@@ -4389,145 +4389,145 @@ translate ukrainian tomoe_eventcinco_2b35b6fe:
 translate ukrainian tomoe_eventcinco_aba44ed7:
 
     # mc "Ahem* {w}I j-just remembered that I only came to sell you fish-"
-    mc "Ahem* {w}I j-just remembered that I only came to sell you fish-" with vpunch
+    mc "{i}*Кхем*{/i} {w}Я т-тут щойно згадав, що прийшов лише продати рибу-" with vpunch
 
 # game/game/tomoe_events.rpy:1785
 translate ukrainian tomoe_eventcinco_09405ade:
 
     # to "I'm not interested."
-    to "I'm not interested."
+    to "Не цікаво."
 
 # game/game/tomoe_events.rpy:1786
 translate ukrainian tomoe_eventcinco_b6297e3f:
 
     # mc "Eeh..."
-    mc "Eeh..."
+    mc "Еем..."
 
 # game/game/tomoe_events.rpy:1787
 translate ukrainian tomoe_eventcinco_ca4c2656:
 
     # to "{size=-7}The best way to earn money with you would be..."
-    to "{size=-7}The best way to earn money with you would be..."
+    to "{size=-7}Найкращим способом гарно заробити з тобою буде..."
 
 # game/game/tomoe_events.rpy:1788
 translate ukrainian tomoe_eventcinco_664a1788:
 
     # mc "Don't make me... {w}you know..."
-    mc "Don't make me... {w}you know..."
+    mc "Тільки не треба... {w}ти знаєш..."
 
 # game/game/tomoe_events.rpy:1790
 translate ukrainian tomoe_eventcinco_ec5ba836:
 
     # to "Sell your body? {w}What kind of person do you think I am."
-    to "Sell your body? {w}What kind of person do you think I am."
+    to "Продавати тебе? {w}Якої ти про мене думки?"
 
 # game/game/tomoe_events.rpy:1791
 translate ukrainian tomoe_eventcinco_bb0eeaf4:
 
     # mc "Thank you."
-    mc "Thank you."
+    mc "Дякую."
 
 # game/game/tomoe_events.rpy:1796
 translate ukrainian tomoe_eventcinco_136cfbec:
 
     # to "{size=-8}Nor would I gain much in such a small town."
-    to "{size=-8}Nor would I gain much in such a small town."
+    to "{size=-8}Та й не багато я з тебе отримую в такому малому селищі."
 
 # game/game/tomoe_events.rpy:1797
 translate ukrainian tomoe_eventcinco_91cc8318:
 
     # mc "Oi."
-    mc "Oi."
+    mc "Гей."
 
 # game/game/tomoe_events.rpy:1799
 translate ukrainian tomoe_eventcinco_bd2fa916:
 
     # to "I'm kidding, {w}I've already figured out what you're going to do."
-    to "I'm kidding, {w}I've already figured out what you're going to do."
+    to "Жартую, {w}я вже вигадала для тебе участь."
 
 # game/game/tomoe_events.rpy:1804
 translate ukrainian tomoe_eventcinco_d1db4ae8:
 
     # to "I will use you as a delivery man!"
-    to "I will use you as a delivery man!" with vpunch
+    to "Побудеш моїм доставником!" with vpunch
 
 # game/game/tomoe_events.rpy:1805
 translate ukrainian tomoe_eventcinco_eda66522:
 
     # mc "Delive-"
-    mc "Delive-"
+    mc "Достав-"
 
 # game/game/tomoe_events.rpy:1806
 translate ukrainian tomoe_eventcinco_233f8e27:
 
     # to "Congratulations on your new temp job!"
-    to "Congratulations on your new temp job!"
+    to "Вітаю тебе з новою тимчасовою роботою!"
 
 # game/game/tomoe_events.rpy:1807
 translate ukrainian tomoe_eventcinco_82abe885:
 
     # mc "Are you going to make me deliver your merchandise?"
-    mc "Are you going to make me deliver your merchandise?"
+    mc "Ти хочеш, щоб я доставляв твої товари?"
 
 # game/game/tomoe_events.rpy:1808
 translate ukrainian tomoe_eventcinco_b3b39355:
 
     # mc "I don't know if they will pay for me to deliver things that are 5 minutes away from them..."
-    mc "I don't know if they will pay for me to deliver things that are 5 minutes away from them..."
+    mc "Не думаю, що мені стануть платити за доставлення речей, які знаходяться за 5 хвилин від їхніх домівок..."
 
 # game/game/tomoe_events.rpy:1809
 translate ukrainian tomoe_eventcinco_b3e9c3ad:
 
     # to "You are missing the most important point."
-    to "You are missing the most important point."
+    to "Ти не бачиш найважливішої деталі."
 
 # game/game/tomoe_events.rpy:1811
 translate ukrainian tomoe_eventcinco_2c369829:
 
     # to "YOU {w}are the one who will make the deliveries."
-    to "YOU {w}are the one who will make the deliveries."
+    to "{b}ТИ{/b} {w}будеш носити ці речі."
 
 # game/game/tomoe_events.rpy:1812
 translate ukrainian tomoe_eventcinco_77665349:
 
     # to "They will gladly pay if you are the one to do it."
-    to "They will gladly pay if you are the one to do it."
+    to "Вони з радістю платитимуть, якщо бачитимуть саме тебе."
 
 # game/game/tomoe_events.rpy:1813
 translate ukrainian tomoe_eventcinco_c1dff962:
 
     # mc "Oh..."
-    mc "Oh..."
+    mc "Ох..."
 
 # game/game/tomoe_events.rpy:1814
 translate ukrainian tomoe_eventcinco_6ce1f23b:
 
     # mc "But I don't think that-"
-    mc "But I don't think that-"
+    mc "Але я не думаю, що-"
 
 # game/game/tomoe_events.rpy:1816
 translate ukrainian tomoe_eventcinco_1f3a12a1:
 
     # to "Tomorrow I will give the notice and in the afternoon you should deliver all the things."
-    to "Tomorrow I will give the notice and in the afternoon you should deliver all the things."
+    to "Завтра я тебе повідомлю і вдень ти маєш доставити всі необхідні товари."
 
 # game/game/tomoe_events.rpy:1817
 translate ukrainian tomoe_eventcinco_90ff7daa:
 
     # mc "Eeh-"
-    mc "Eeh-"
+    mc "Еем-"
 
 # game/game/tomoe_events.rpy:1818
 translate ukrainian tomoe_eventcinco_92213602:
 
     # to "If you do, {w}the debt for having used my mouth as a sex object will be paid off."
-    to "If you do, {w}the debt for having used my mouth as a sex object will be paid off."
+    to "Якщо впораєшся, {w}твій борг за те, що скористався моїм ротом, ніби секс іграшкою, буде сплачено."
 
 # game/game/tomoe_events.rpy:1820
 translate ukrainian tomoe_eventcinco_4057593a:
 
     # to "And be thankful I didn't make you do anything else, {w}because this is not an erotic world where you can fuck someone's mouth and get away without consequences."
-    to "And be thankful I didn't make you do anything else, {w}because this is not an erotic world where you can fuck someone's mouth and get away without consequences."
+    to "І будь вдячний, що не довелося робити чогось іншого, {w}адже ти не в якійсь еротичній історії, де тобі дозволено трахнути когось в рот без наслідків."
 
 # game/game/tomoe_events.rpy:1821
 translate ukrainian tomoe_eventcinco_2b35b6fe_1:
@@ -4539,163 +4539,163 @@ translate ukrainian tomoe_eventcinco_2b35b6fe_1:
 translate ukrainian tomoe_eventcinco_ac99d82e:
 
     # mc "Tomorrow afternoon you said?"
-    mc "Tomorrow afternoon you said?"
+    mc "Завтра вдень, правильно?"
 
 # game/game/tomoe_events.rpy:1824
 translate ukrainian tomoe_eventcinco_eb3eb70f:
 
     # to "That's how I like it~"
-    to "That's how I like it~"
+    to "Такий запал мені подобається~"
 
 # game/game/tomoe_events.rpy:1825
 translate ukrainian tomoe_eventcinco_a569b718:
 
     # to "Still, {w}it will be strange for me."
-    to "Still, {w}it will be strange for me."
+    to "Та все ж, {w}буде трохи дивно."
 
 # game/game/tomoe_events.rpy:1826
 translate ukrainian tomoe_eventcinco_95b4a587:
 
     # mc "Why do you say so?"
-    mc "Why do you say so?"
+    mc "До чого ти це?"
 
 # game/game/tomoe_events.rpy:1828
 translate ukrainian tomoe_eventcinco_1356d1d7:
 
     # to "I will only have to prepare the orders, and I will have practically the whole day free."
-    to "I will only have to prepare the orders, and I will have practically the whole day free."
+    to "Мені треба буде тільки приготувати замовлення, і майже цілий день я буду вільна."
 
 # game/game/tomoe_events.rpy:1829
 translate ukrainian tomoe_eventcinco_3e7ceceb:
 
     # to "Maybe I will take the opportunity to go for a walk or something."
-    to "Maybe I will take the opportunity to go for a walk or something."
+    to "Мабуть, я скористаюся нагодою і сходжу прогулятися, чи щось таке."
 
 # game/game/tomoe_events.rpy:1830
 translate ukrainian tomoe_eventcinco_c29f098f:
 
     # mc "Am I included in that idea?"
-    mc "Am I included in that idea?"
+    mc "Я є у цих планах?"
 
 # game/game/tomoe_events.rpy:1832
 translate ukrainian tomoe_eventcinco_3fc1b6a9:
 
     # to "Not at all."
-    to "Not at all."
+    to "Аж ніяк."
 
 # game/game/tomoe_events.rpy:1833
 translate ukrainian tomoe_eventcinco_7c2edbd4:
 
     # mc "Ah-"
-    mc "Ah-"
+    mc "Ах-"
 
 # game/game/tomoe_events.rpy:1835
 translate ukrainian tomoe_eventcinco_f1c8c1a2:
 
     # to "But if you finish delivering things earlier, maybe."
-    to "But if you finish delivering things earlier, maybe."
+    to "Але якщо закінчиш з доставлянням раніше, можливо."
 
 # game/game/tomoe_events.rpy:1836
 translate ukrainian tomoe_eventcinco_0e4d1965:
 
     # mc "I will finish everything in the same afternoon."
-    mc "I will finish everything in the same afternoon."
+    mc "Я з усім упораюся — й вечір не встигне настати."
 
 # game/game/tomoe_events.rpy:1838
 translate ukrainian tomoe_eventcinco_1bfb7262:
 
     # to "You know I'm just going for a walk, don't you?"
-    to "You know I'm just going for a walk, don't you?"
+    to "Ти ж розумієш, що я лише йду на прогулянку, так?"
 
 # game/game/tomoe_events.rpy:1839
 translate ukrainian tomoe_eventcinco_ad428968:
 
     # mc "Of course, {w}what else would we do?"
-    mc "Of course, {w}what else would we do?"
+    mc "Звісно, {w}чого ще ти очікувала?"
 
 # game/game/tomoe_events.rpy:1841
 translate ukrainian tomoe_eventcinco_192b4911:
 
     # to "I'm going to pretend I didn't notice your intentions just by reading your face."
-    to "I'm going to pretend I didn't notice your intentions just by reading your face."
+    to "Удам, що я не помітила намірів, які написані на твоєму обличчі."
 
 # game/game/tomoe_events.rpy:1842
 translate ukrainian tomoe_eventcinco_63c6bc0d:
 
     # mc "My intentions to spend a nice day with you?"
-    mc "My intentions to spend a nice day with you?"
+    mc "Намірів гарно провести з тобою день?"
 
 # game/game/tomoe_events.rpy:1843
 translate ukrainian tomoe_eventcinco_4e34f662:
 
     # to "Yeah yeah, you better do a good job."
-    to "Yeah yeah, you better do a good job."
+    to "Ага-ага, тільки про роботу не забувай."
 
 # game/game/tomoe_events.rpy:1844
 translate ukrainian tomoe_eventcinco_1763d386:
 
     # mc "I will make them always want to choose this service, even if it's just a one-time thing."
-    mc "I will make them always want to choose this service, even if it's just a one-time thing."
+    mc "Я зроблю так, аби вони хотіли завжди обирати цей сервіс, навіть якщо це разова акція."
 
 # game/game/tomoe_events.rpy:1846
 translate ukrainian tomoe_eventcinco_53fed2db:
 
     # to "Hahaha, sure, I can't wait."
-    to "Hahaha, sure, I can't wait."
+    to "Хахаха, звісно, вже не дочекаюся."
 
 # game/game/tomoe_events.rpy:1847
 translate ukrainian tomoe_eventcinco_116de216:
 
     # mc "Are you about to close the store?"
-    mc "Are you about to close the store?"
+    mc "Ти зараз будеш зачиняти крамничку?"
 
 # game/game/tomoe_events.rpy:1849
 translate ukrainian tomoe_eventcinco_7e87d479:
 
     # to "Yes, it's getting dark, I have to clean the shelves."
-    to "Yes, it's getting dark, I have to clean the shelves."
+    to "Так, уже сутеніє, мені треба прибрати все з полиць."
 
 # game/game/tomoe_events.rpy:1850
 translate ukrainian tomoe_eventcinco_88c6114c:
 
     # mc "Do you want my help?"
-    mc "Do you want my help?"
+    mc "Не хочеш, щоб я тобі допоміг?"
 
 # game/game/tomoe_events.rpy:1852
 translate ukrainian tomoe_eventcinco_fd3d3ce6:
 
     # to "Hmm... {w}I could finish earlier and go to rest..."
-    to "Hmm... {w}I could finish earlier and go to rest..."
+    to "Гмм... {w}Я так раніше впораюся і зможу піти відпочивати..."
 
 # game/game/tomoe_events.rpy:1853
 translate ukrainian tomoe_eventcinco_272d92d3:
 
     # to "Okay, help me store the fruits and vegetables."
-    to "Okay, help me store the fruits and vegetables."
+    to "Гаразд, допоможи мені сховати фрукти та овочі."
 
 # game/game/tomoe_events.rpy:1855
 translate ukrainian tomoe_eventcinco_3d8d9927:
 
     # mc "All right, {w}I'll start right away."
-    mc "All right, {w}I'll start right away."
+    mc "Добре, {w}зараз усе зроблю."
 
 # game/game/tomoe_events.rpy:1856
 translate ukrainian tomoe_eventcinco_04a73575:
 
     # to "Hahaha, why such a hurry, the fruits will be scared."
-    to "Hahaha, why such a hurry, the fruits will be scared."
+    to "Хахаха, куди ти так поспішаєш? Перелякаєш усі овочі."
 
 # game/game/tomoe_events.rpy:1858
 translate ukrainian tomoe_eventcinco_a31340dd:
 
     # mc "Really?"
-    mc "Really?"
+    mc "Справді?"
 
 # game/game/tomoe_events.rpy:1859
 translate ukrainian tomoe_eventcinco_6accc10d:
 
     # to "You take everything I say very seriously..."
-    to "You take everything I say very seriously..."
+    to "Ти надто серйозно сприймаєш кожне моє слово..."
 
 # game/game/tomoe_events.rpy:1860
 translate ukrainian tomoe_eventcinco_2b35b6fe_2:
@@ -4713,49 +4713,49 @@ translate ukrainian tomoe_eventcinco_1f8d9084:
 translate ukrainian tomoe_eventcinco_8d9f368a:
 
     # to "I'm just messing with you."
-    to "I'm just messing with you."
+    to "Я просто кепкую з тебе."
 
 # game/game/tomoe_events.rpy:1863
 translate ukrainian tomoe_eventcinco_b8de06d3:
 
     # mc "Oh."
-    mc "Oh."
+    mc "Ох."
 
 # game/game/tomoe_events.rpy:1864
 translate ukrainian tomoe_eventcinco_a8ef3b53:
 
     # to "Pass them to me and I will store them."
-    to "Pass them to me and I will store them."
+    to "Передай мені, я їх складу."
 
 # game/game/tomoe_events.rpy:1869
 translate ukrainian tomoe_eventcinco_b1755aba:
 
     # mc "Here is the last one."
-    mc "Here is the last one."
+    mc "Тримай, останній."
 
 # game/game/tomoe_events.rpy:1870
 translate ukrainian tomoe_eventcinco_6d157726:
 
     # to "Thank you~"
-    to "Thank you~"
+    to "Дякую~"
 
 # game/game/tomoe_events.rpy:1872
 translate ukrainian tomoe_eventcinco_43843713:
 
     # to "And that's it!"
-    to "And that's it!"
+    to "Ось і все!"
 
 # game/game/tomoe_events.rpy:1873
 translate ukrainian tomoe_eventcinco_67e67420:
 
     # to "We finished very quickly~"
-    to "We finished very quickly~"
+    to "Як же швидко ми впоралися~"
 
 # game/game/tomoe_events.rpy:1875
 translate ukrainian tomoe_eventcinco_ec58f9d6:
 
     # to "Thanks for your help, {w}you make me want to have an assistant~"
-    to "Thanks for your help, {w}you make me want to have an assistant~"
+    to "Я дуже вдячна за допомогу. {w}Тепер мені закортіло мати свого помічника~"
 
 # game/game/tomoe_events.rpy:1876
 translate ukrainian tomoe_eventcinco_2b35b6fe_3:
@@ -4767,55 +4767,55 @@ translate ukrainian tomoe_eventcinco_2b35b6fe_3:
 translate ukrainian tomoe_eventcinco_996c8a3e:
 
     # mc "I've been wondering for a while... {w}what is it that you do?"
-    mc "I've been wondering for a while... {w}what is it that you do?"
+    mc "Я все хотів спитати... {w}що це ти таке робиш?"
 
 # game/game/tomoe_events.rpy:1879
 translate ukrainian tomoe_eventcinco_4168b48c:
 
     # to "Did you really wait until the last box to ask?"
-    to "Did you really wait until the last box to ask?"
+    to "Ти справді чекав до останньої коробки, щоб це спитати?"
 
 # game/game/tomoe_events.rpy:1880
 translate ukrainian tomoe_eventcinco_9ea5c95a:
 
     # mc "Well, it seemed kind of important and I didn't want to interrupt you."
-    mc "Well, it seemed kind of important and I didn't want to interrupt you."
+    mc "Ну, виглядало, як щось важливе, тож і не хотів заважати."
 
 # game/game/tomoe_events.rpy:1881
 translate ukrainian tomoe_eventcinco_607d8739:
 
     # to "Do you know that things rot due to several factors? Like humidity or temperature or air?"
-    to "Do you know that things rot due to several factors? Like humidity or temperature or air?"
+    to "Тобі відомо, що продукти псуються через різні фактори? Як-от вологість, температура чи контакт із повітрям?"
 
 # game/game/tomoe_events.rpy:1882
 translate ukrainian tomoe_eventcinco_59d7fbeb:
 
     # to "When I keep them here, {w}I cast a temporary spell that protects them from those things."
-    to "When I keep them here, {w}I cast a temporary spell that protects them from those things."
+    to "Зберігаючи їх там, {w}я накладаю тимчасове заклинання, яке захищає їх від цього всього."
 
 # game/game/tomoe_events.rpy:1883
 translate ukrainian tomoe_eventcinco_40035f85:
 
     # mc "Wow, that's cool."
-    mc "Wow, that's cool."
+    mc "Ого, круто."
 
 # game/game/tomoe_events.rpy:1885
 translate ukrainian tomoe_eventcinco_9d1d2a89:
 
     # to "Hahaha~ {w}\"that's cool?\" Will you just say that?"
-    to "Hahaha~ {w}\"that's cool?\" Will you just say that?"
+    to "Хахаха~ {w}«Круто» — це вся твоя реакція?"
 
 # game/game/tomoe_events.rpy:1886
 translate ukrainian tomoe_eventcinco_ce96061b:
 
     # to "You're not going to say something human like \"If you cast that spell on me I can live longer or something like that?\""
-    to "You're not going to say something human like \"If you cast that spell on me I can live longer or something like that?\""
+    to "Не збираєшся сказати щось притаманне людям на кшталт: «Якщо ти накладеш на мене це заклинання, я зможу довше жити, чи щось таке?»"
 
 # game/game/tomoe_events.rpy:1888
 translate ukrainian tomoe_eventcinco_25b7a7fb:
 
     # mc "Hmm? I'm not an apple."
-    mc "Hmm? I'm not an apple."
+    mc "Гмм? Не думаю, що я схожий на яблуко."
 
 # game/game/tomoe_events.rpy:1889
 translate ukrainian tomoe_eventcinco_1f8d9084_1:
@@ -4827,73 +4827,73 @@ translate ukrainian tomoe_eventcinco_1f8d9084_1:
 translate ukrainian tomoe_eventcinco_f642d245:
 
     # to "Hahahaha~ {w}You're right!"
-    to "Hahahaha~ {w}You're right!"
+    to "Хахахаха~ {w}Твоя правда!"
 
 # game/game/tomoe_events.rpy:1892
 translate ukrainian tomoe_eventcinco_f9a2feb2:
 
     # t "I have noticed that Tomoe is quite giggly, "
-    t "I have noticed that Tomoe is quite giggly, "
+    t "Я помітив, що Томое дуже часто сміється..."
 
 # game/game/tomoe_events.rpy:1893
 translate ukrainian tomoe_eventcinco_534f8b21:
 
     # mc "Hmm... {w}The other time you told me that you kept this business because you were forced to and not because it was your choice."
-    mc "Hmm... {w}The other time you told me that you kept this business because you were forced to and not because it was your choice."
+    mc "Гмм... {w}Ти мені розповіла тоді, що розпочала цей бізнес не за власним бажанням, а тому що не мала вибору."
 
 # game/game/tomoe_events.rpy:1894
 translate ukrainian tomoe_eventcinco_7dfc318d:
 
     # mc "But I've never seen you bored or tired of doing this."
-    mc "But I've never seen you bored or tired of doing this."
+    mc "Але я ще жодного разу не бачив, аби ти втомилася, або тобі було нудно від цього."
 
 # game/game/tomoe_events.rpy:1896
 translate ukrainian tomoe_eventcinco_61e660c0:
 
     # to "Hahaha~ {w}that's because you think like a human."
-    to "Hahaha~ {w}that's because you think like a human."
+    to "Хахаха~ {w}річ у тім, що ти дивишся на це як людина."
 
 # game/game/tomoe_events.rpy:1897
 translate ukrainian tomoe_eventcinco_cf3e681a:
 
     # to "Since your race has the lowest life expectancy, {w}you tend to think that you should make the most of every moment."
-    to "Since your race has the lowest life expectancy, {w}you tend to think that you should make the most of every moment."
+    to "Оскільки ви маєте найменшу тривалість життя, {w}ви схильні вважати, що слід максимально цінувати кожну мить."
 
 # game/game/tomoe_events.rpy:1899
 translate ukrainian tomoe_eventcinco_2e98c9ed:
 
     # to "Maybe if my life were to end in another 80 years, I would think more about whether I would want to do this for the rest of my life."
-    to "Maybe if my life were to end in another 80 years, I would think more about whether I would want to do this for the rest of my life."
+    to "Певно, якби мені судилося прожити ще якихось 80 років, я б серйозніше замислилася, чи хочу робити це решту життя."
 
 # game/game/tomoe_events.rpy:1900
 translate ukrainian tomoe_eventcinco_e13a6109:
 
     # to "But now I just want to live in peace, {w}and this is what has given me the most peace of mind."
-    to "But now I just want to live in peace, {w}and this is what has given me the most peace of mind."
+    to "Але зараз я лише бажаю жити у спокої. {w}І саме це мені принесло найбільший душевний спокій."
 
 # game/game/tomoe_events.rpy:1902
 translate ukrainian tomoe_eventcinco_a87b10e2:
 
     # mc "I see... {w}It makes sense."
-    mc "I see... {w}It makes sense."
+    mc "Он як... {w}Тепер зрозуміло."
 
 # game/game/tomoe_events.rpy:1904
 translate ukrainian tomoe_eventcinco_02e271d0:
 
     # to "Oh, that's the first time you've ever looked at my scar."
-    to "Oh, that's the first time you've ever looked at my scar."
+    to "О, це ти вперше поглянув прямо на мій шрам."
 
 # game/game/tomoe_events.rpy:1905
 translate ukrainian tomoe_eventcinco_22afcba2:
 
     # mc "Oh sorry."
-    mc "Oh sorry."
+    mc "Ой, пробач."
 
 # game/game/tomoe_events.rpy:1906
 translate ukrainian tomoe_eventcinco_aac47084:
 
     # to "Don't worry, it was years ago, {w}a silly thing."
-    to "Don't worry, it was years ago, {w}a silly thing."
+    to "Не переймайся, це вже зовсім давня історія, {w}дурниця та й годі."
 
 # game/game/tomoe_events.rpy:1907
 translate ukrainian tomoe_eventcinco_2b35b6fe_4:
@@ -4905,49 +4905,49 @@ translate ukrainian tomoe_eventcinco_2b35b6fe_4:
 translate ukrainian tomoe_eventcinco_d38dbd3c:
 
     # to "Eh?"
-    to "Eh?"
+    to "Ем?"
 
 # game/game/tomoe_events.rpy:1910
 translate ukrainian tomoe_eventcinco_91cf3e77:
 
     # to "Are you really feeling bad about something you don't even know about?"
-    to "Are you really feeling bad about something you don't even know about?"
+    to "Тобі справді так прикро через те, про що ти навіть не знаєш?"
 
 # game/game/tomoe_events.rpy:1912
 translate ukrainian tomoe_eventcinco_7ef2bfa2:
 
     # mc "W-What? {w}I didn't say-"
-    mc "W-What? {w}I didn't say-"
+    mc "Щ-Що? {w}Я цього не ка-"
 
 # game/game/tomoe_events.rpy:1913
 translate ukrainian tomoe_eventcinco_6ef751e9:
 
     # mc "Ah, my face..."
-    mc "Ah, my face..."
+    mc "А, так, твої здібності..."
 
 # game/game/tomoe_events.rpy:1914
 translate ukrainian tomoe_eventcinco_e312a74a:
 
     # to "Well... {w}if you want I'll tell you, {w}but only if you do a good job tomorrow."
-    to "Well... {w}if you want I'll tell you, {w}but only if you do a good job tomorrow."
+    to "Ну... {w}якщо хочеш, я можу розповісти тобі. {w}Але за умови, якщо завтра справишся з усім на відмінно."
 
 # game/game/tomoe_events.rpy:1915
 translate ukrainian tomoe_eventcinco_d1e663d1:
 
     # mc "Oh, {w}a walk and a story, it really must be my lucky day."
-    mc "Oh, {w}a walk and a story, it really must be my lucky day."
+    mc "О, {w}прогулянка та історія. Здається, на мене справді чекає найщасливіший день."
 
 # game/game/tomoe_events.rpy:1917
 translate ukrainian tomoe_eventcinco_d87fc64d:
 
     # to "Don't get too excited, it's no big deal either."
-    to "Don't get too excited, it's no big deal either."
+    to "Не варто надто радіти, це ж не щось таке особливе."
 
 # game/game/tomoe_events.rpy:1919
 translate ukrainian tomoe_eventcinco_d003bf8f:
 
     # to "You forget that I am just an ordinary shopkeeper~{image=corazon}"
-    to "You forget that I am just an ordinary shopkeeper~{image=corazon}"
+    to "Ти забуваєш, що я лише звичайна крамарка~{image=corazon}"
 
 # game/game/tomoe_events.rpy:1925
 translate ukrainian tomoe_eventcinco_7421dcf4:
@@ -4959,37 +4959,37 @@ translate ukrainian tomoe_eventcinco_7421dcf4:
 translate ukrainian tomoe_eventseis_d4eff1b4:
 
     # t "I can see Tomoe, {w}is she eating?"
-    t "I can see Tomoe, {w}is she eating?"
+    t "А ось і Томое. {w}Вона зараз їсть?"
 
 # game/game/tomoe_events.rpy:1936
 translate ukrainian tomoe_eventseis_37de0f7d:
 
     # to "{size=-8}Hmm~{w} Hmm~{image=corazon}"
-    to "{size=-8}Hmm~{w} Hmm~{image=corazon}"
+    to "{size=-8}Хмм~{w} Хмм~{image=corazon}"
 
 # game/game/tomoe_events.rpy:1938
 translate ukrainian tomoe_eventseis_74fab123:
 
     # to "Hmm~{image=corazon}"
-    to "Hmm~{image=corazon}"
+    to "Хмм~{image=corazon}"
 
 # game/game/tomoe_events.rpy:1942
 translate ukrainian tomoe_eventseis_d57540ce:
 
     # mc "You look really happy eating that-"
-    mc "You look really happy eating that-"
+    mc "Ти така радісна, поки це їси-"
 
 # game/game/tomoe_events.rpy:1944
 translate ukrainian tomoe_eventseis_dc6f25c2:
 
     # to "Ghgnm!!"
-    to "Ghgnm!!" with vpunch
+    to "{i}Гхгнм!!{/i}" with vpunch
 
 # game/game/tomoe_events.rpy:1945
 translate ukrainian tomoe_eventseis_fb2e5377:
 
     # mc "Eh?"
-    mc "Eh?"
+    mc "Ем?"
 
 # game/game/tomoe_events.rpy:1949
 translate ukrainian tomoe_eventseis_c59581c6:
@@ -5001,169 +5001,169 @@ translate ukrainian tomoe_eventseis_c59581c6:
 translate ukrainian tomoe_eventseis_1d114e90:
 
     # mc "Ah! Yes!"
-    mc "Ah! Yes!" with hpunch
+    mc "А! Так!" with hpunch
 
 # game/game/tomoe_events.rpy:1952
 translate ukrainian tomoe_eventseis_233da495:
 
     # to "Haaa!"
-    to "Haaa!" with vpunch
+    to "Хааа!" with vpunch
 
 # game/game/tomoe_events.rpy:1954
 translate ukrainian tomoe_eventseis_87decaf7:
 
     # to "[mc]~ {w}Do you want to kill me?"
-    to "[mc]~ {w}Do you want to kill me?"
+    to "[name_form('voc')]~ {w}Ти мене вбити намагаєшся?"
 
 # game/game/tomoe_events.rpy:1955
 translate ukrainian tomoe_eventseis_090504fe:
 
     # mc "Sorry, I didn't think you would be so distracted..."
-    mc "Sorry, I didn't think you would be so distracted..."
+    mc "Пробач, я не думав, що ти мене не помітиш..."
 
 # game/game/tomoe_events.rpy:1957
 translate ukrainian tomoe_eventseis_eab8ea49:
 
     # to "Don't you know that it is a normal rule not to interrupt someone eating pudding?"
-    to "Don't you know that it is a normal rule not to interrupt someone eating pudding?"
+    to "Хіба ти не знаєш, що не перебивати людину, коли вона їсть пудинг, — це загальноприйняте правило?"
 
 # game/game/tomoe_events.rpy:1958
 translate ukrainian tomoe_eventseis_c12b9abe:
 
     # mc "I don't think I had ever heard of it."
-    mc "I don't think I had ever heard of it."
+    mc "Не думаю, що я колись чув про таке."
 
 # game/game/tomoe_events.rpy:1960
 translate ukrainian tomoe_eventseis_abc06eda:
 
     # to "Well, I hope you never forget it."
-    to "Well, I hope you never forget it."
+    to "Ну, сподіваюся тепер ти не забудеш."
 
 # game/game/tomoe_events.rpy:1961
 translate ukrainian tomoe_eventseis_824a0985:
 
     # to "You almost killed me, {w}I almost saw a goddess talking to me about reviving from such a sudden death."
-    to "You almost killed me, {w}I almost saw a goddess talking to me about reviving from such a sudden death."
+    to "Я ледь не врізала дуба. {w}Ще б трохи й побачила, як богині пропонують мені відродитися після такої раптової смерті."
 
 # game/game/tomoe_events.rpy:1962
 translate ukrainian tomoe_eventseis_5fd02a28:
 
     # mc "Hahaha, okay okay, sorry."
-    mc "Hahaha, okay okay, sorry."
+    mc "Хахаха, добре-добре, пробач."
 
 # game/game/tomoe_events.rpy:1963
 translate ukrainian tomoe_eventseis_095935e3:
 
     # mc "At least now I know some of the things you like, you haven't told me much about yourself."
-    mc "At least now I know some of the things you like, you haven't told me much about yourself."
+    mc "Принаймні тепер я трохи більше знаю про речі, які тобі подобаються. Ти мені не багато такого розповідала."
 
 # game/game/tomoe_events.rpy:1968
 translate ukrainian tomoe_eventseis_84f5e02b:
 
     # to "Mmm? {w}That's because you don't ask."
-    to "Mmm? {w}That's because you don't ask."
+    to "Ммм? {w}Тому що ти й не питав."
 
 # game/game/tomoe_events.rpy:1972
 translate ukrainian tomoe_eventseis_b3eaf86c:
 
     # to "I'm not going to start talking about me out of the blue."
-    to "I'm not going to start talking about me out of the blue."
+    to "Не почну ж я раптово розповідати тобі про свої вподобання."
 
 # game/game/tomoe_events.rpy:1973
 translate ukrainian tomoe_eventseis_83b91498:
 
     # mc "Oh, right."
-    mc "Oh, right."
+    mc "Ох, так."
 
 # game/game/tomoe_events.rpy:1975
 translate ukrainian tomoe_eventseis_29bdd9b2:
 
     # to "Besides, I like things to flow and not to force them."
-    to "Besides, I like things to flow and not to force them."
+    to "До того ж мені подобається, коли все йде своїм плином, а не робиться силоміць."
 
 # game/game/tomoe_events.rpy:1976
 translate ukrainian tomoe_eventseis_32377490:
 
     # mc "I will keep that in mind."
-    mc "I will keep that in mind."
+    mc "Матиму це на увазі."
 
 # game/game/tomoe_events.rpy:1978
 translate ukrainian tomoe_eventseis_aeb962ae:
 
     # mc "And that bag placed strategically there is the one with the things I have to deliver?"
-    mc "And that bag placed strategically there is the one with the things I have to deliver?"
+    mc "А ота сумка, що так невипадково стоїть он там, — це ж із продуктами, які мені треба доставити?"
 
 # game/game/tomoe_events.rpy:1979
 translate ukrainian tomoe_eventseis_2f62ebc5:
 
     # to "Exactly! {w}I've already prepared all the stuff and put it in that bag."
-    to "Exactly! {w}I've already prepared all the stuff and put it in that bag."
+    to "Саме так! {w}Я вже приготувала все і склала в ту сумку."
 
 # game/game/tomoe_events.rpy:1980
 translate ukrainian tomoe_eventseis_780be851:
 
     # to "So I was resting while enjoying my pudding until you came in and made me choke."
-    to "So I was resting while enjoying my pudding until you came in and made me choke."
+    to "Тож я відпочивала та насолоджувалася своїм пудингом, поки ти не прийшов і не змусив мене давитися."
 
 # game/game/tomoe_events.rpy:1981
 translate ukrainian tomoe_eventseis_1675e07f:
 
     # to "Again."
-    to "Again."
+    to "Знову."
 
 # game/game/tomoe_events.rpy:1982
 translate ukrainian tomoe_eventseis_b978c797:
 
     # mc "{size=-8}A-Again...{/size} {w}I understand, but how will I know who each package belongs to?"
-    mc "{size=-8}A-Again...{/size} {w}I understand, but how will I know who each package belongs to?"
+    mc "{size=-8}З-Знову...{/size} {w}Зрозумів, але звідки я знатиму, кому який пакунок належить?"
 
 # game/game/tomoe_events.rpy:1984
 translate ukrainian tomoe_eventseis_ee494f7b:
 
     # to "Here is a list, {w}each name has the same color as the packages, just follow it and you won't get lost."
-    to "Here is a list, {w}each name has the same color as the packages, just follow it and you won't get lost."
+    to "Ось список: {w}біля кожного імені той же колір, що й пакунок. Просто слідуй за ним і не заплутаєшся."
 
 # game/game/tomoe_events.rpy:1985
 translate ukrainian tomoe_eventseis_1cacefbc:
 
     # mc "Oh, {w}you thought things through."
-    mc "Oh, {w}you thought things through."
+    mc "Ого, {w}ти так усе продумала."
 
 # game/game/tomoe_events.rpy:1987
 translate ukrainian tomoe_eventseis_22ea3aa7:
 
     # to "Of course, it's a one-day thing, but I take what I do seriously all the time."
-    to "Of course, it's a one-day thing, but I take what I do seriously all the time."
+    to "Звісно, хоч це й на один день, але я з повною серйозністю ставлюся до своєї справи."
 
 # game/game/tomoe_events.rpy:1988
 translate ukrainian tomoe_eventseis_1d9cd402:
 
     # t "Oh, here are Shika and Hana."
-    t "Oh, here are Shika and Hana."
+    t "О, тут навіть Шика та Хана."
 
 # game/game/tomoe_events.rpy:1989
 translate ukrainian tomoe_eventseis_0069b77e:
 
     # t "What things did they buy?"
-    t "What things did they buy?"
+    t "Цікаво, що вони купили?"
 
 # game/game/tomoe_events.rpy:1991
 translate ukrainian tomoe_eventseis_e347656f:
 
     # mc "I see, {w}anything else I should know?"
-    mc "I see, {w}anything else I should know?"
+    mc "Ясно. {w}Я маю ще щось знати?"
 
 # game/game/tomoe_events.rpy:1992
 translate ukrainian tomoe_eventseis_0316ed55:
 
     # to "Mmm... that if you don't leave now, you won't have time to go for a walk with me."
-    to "Mmm... that if you don't leave now, you won't have time to go for a walk with me."
+    to "Ммм... Певно, що якщо зараз не поквапишся, то в тебе не залишиться часу на прогулянку зі мною."
 
 # game/game/tomoe_events.rpy:1993
 translate ukrainian tomoe_eventseis_24fded4a:
 
     # to "I won't wait if you are late."
-    to "I won't wait if you are late."
+    to "Я не чекатиму на тебе, якщо ти запізнишся."
 
 # game/game/tomoe_events.rpy:1994
 translate ukrainian tomoe_eventseis_2b35b6fe:
@@ -5175,73 +5175,73 @@ translate ukrainian tomoe_eventseis_2b35b6fe:
 translate ukrainian tomoe_eventseis_b8d68444:
 
     # mc "Then I will start immediately!"
-    mc "Then I will start immediately!" with vpunch
+    mc "Тоді я побіг!" with vpunch
 
 # game/game/tomoe_events.rpy:2001
 translate ukrainian tomoe_eventseis_27afe246:
 
     # to "Woah~"
-    to "Woah~"
+    to "Овва~"
 
 # game/game/tomoe_events.rpy:2003
 translate ukrainian tomoe_eventseis_2c036298:
 
     # mc "Okay, everything ready."
-    mc "Okay, everything ready."
+    mc "Гаразд, усе готово."
 
 # game/game/tomoe_events.rpy:2004
 translate ukrainian tomoe_eventseis_1b4e070a:
 
     # to "Oh, what a serious guy."
-    to "Oh, what a serious guy."
+    to "О, який серйозний парубок."
 
 # game/game/tomoe_events.rpy:2006
 translate ukrainian tomoe_eventseis_9e7d8a92:
 
     # to "Stop showing so much emotion, you make me feel strange."
-    to "Stop showing so much emotion, you make me feel strange."
+    to "Припини випромінювати стільки емоцій — мені від цього якось дивно."
 
 # game/game/tomoe_events.rpy:2007
 translate ukrainian tomoe_eventseis_0d5a623a:
 
     # mc "I am acting normally."
-    mc "I am acting normally."
+    mc "Я поводжуся, як і завжди."
 
 # game/game/tomoe_events.rpy:2009
 translate ukrainian tomoe_eventseis_2906af25:
 
     # to "That's why! {w}Stop now."
-    to "That's why! {w}Stop now."
+    to "Я якраз про це! {w}Годі вже."
 
 # game/game/tomoe_events.rpy:2010
 translate ukrainian tomoe_eventseis_32074b95:
 
     # to "Sigh~ {w}You know what? {w}You better get going."
-    to "Sigh~ {w}You know what? {w}You better get going."
+    to "{i}*Хааах*~{/i} {w}Знаєш? {w}Варто тобі вже йти."
 
 # game/game/tomoe_events.rpy:2012
 translate ukrainian tomoe_eventseis_19c390f4:
 
     # mc "Ok, I'll be right back."
-    mc "Ok, I'll be right back."
+    mc "Гаразд, скоро повернуся."
 
 # game/game/tomoe_events.rpy:2013
 translate ukrainian tomoe_eventseis_bd010ef4:
 
     # to "Yes yes, don't run! {w}There are eggs in some boxes."
-    to "Yes yes, don't run! {w}There are eggs in some boxes."
+    to "Так-так, тільки не біжи! {w}В деяких пакунках лежать яйця."
 
 # game/game/tomoe_events.rpy:2015
 translate ukrainian tomoe_eventseis_acea35db:
 
     # mc "Good thing you warned me now..."
-    mc "Good thing you warned me now..."
+    mc "Добре, що ти мене попередила..."
 
 # game/game/tomoe_events.rpy:2016
 translate ukrainian tomoe_eventseis_979422b8:
 
     # to "Were you planning to run all over the village...?"
-    to "Were you planning to run all over the village...?"
+    to "Невже ти планував оббігти все селище...?"
 
 # game/game/tomoe_events.rpy:2017
 translate ukrainian tomoe_eventseis_2b35b6fe_1:
@@ -5253,325 +5253,325 @@ translate ukrainian tomoe_eventseis_2b35b6fe_1:
 translate ukrainian tomoe_eventseis_de3574e5:
 
     # to "... {w}Product you damage comes out of your money."
-    to "... {w}Product you damage comes out of your money."
+    to "... {w}Усі продукти, що ти пошкодиш, оплатиш зі свого гаманця."
 
 # game/game/tomoe_events.rpy:2019
 translate ukrainian tomoe_eventseis_8b3af8a9:
 
     # mc "{size=-8}Yes..."
-    mc "{size=-8}Yes..."
+    mc "{size=-8}Так..."
 
 # game/game/tomoe_events.rpy:2021
 translate ukrainian tomoe_eventseis_0e535d06:
 
     # t "Well, I will deliver these things in the same order that Tomoe wrote them."
-    t "Well, I will deliver these things in the same order that Tomoe wrote them."
+    t "Ну, доставлятиму все в тій же послідовності, що написала Томое."
 
 # game/game/tomoe_events.rpy:2022
 translate ukrainian tomoe_eventseis_fccf2ffa:
 
     # t "And the first ones are Shika and Hana."
-    t "And the first ones are Shika and Hana."
+    t "І перші в нас Шика та Хана."
 
 # game/game/tomoe_events.rpy:2024
 translate ukrainian tomoe_eventseis_36e6c27f:
 
     # t "This brings back memories of when I worked part time in my other world."
-    t "This brings back memories of when I worked part time in my other world."
+    t "Навіює спогади, коли я підробляв у своєму світі."
 
 # game/game/tomoe_events.rpy:2025
 translate ukrainian tomoe_eventseis_9a0325a6:
 
     # t "The pay was not good, but since at that time the money from the kendo championships wasn't enough, I had no choice."
-    t "The pay was not good, but since at that time the money from the kendo championships wasn't enough, I had no choice."
+    t "Платня була невелика, але на той час грошей з чемпіонатів з кендо було недостатньо, тож вибору в мене не було."
 
 # game/game/tomoe_events.rpy:2027
 translate ukrainian tomoe_eventseis_24d92e0c:
 
     # t "It wasn't until after I came of age that I was able to compete in bigger things."
-    t "It wasn't until after I came of age that I was able to compete in bigger things."
+    t "Лише ставши повнолітнім, я зміг виступати на серйозніших турнірах."
 
 # game/game/tomoe_events.rpy:2028
 translate ukrainian tomoe_eventseis_e8f7b3ad:
 
     # t "Will there be anyone who remembers me in that world?"
-    t "Will there be anyone who remembers me in that world?"
+    t "Цікаво, чи залишився там хтось, хто буде пам'ятати про мене?"
 
 # game/game/tomoe_events.rpy:2030
 translate ukrainian tomoe_eventseis_a960b3e1:
 
     # t "I imagine that the death of someone unimportant did not generate many repercussions."
-    t "I imagine that the death of someone unimportant did not generate many repercussions."
+    t "Я припускаю, що смерть когось незначного не викликала особливого резонансу."
 
 # game/game/tomoe_events.rpy:2031
 translate ukrainian tomoe_eventseis_60c7d0b4:
 
     # mc "Hellooo! {w}Hana? Shika?"
-    mc "Hellooo! {w}Hana? Shika?" with hpunch
+    mc "Привіііт! {w}Хано? Шико?" with hpunch
 
 # game/game/tomoe_events.rpy:2032
 translate ukrainian tomoe_eventseis_ce12343c:
 
     # h "{size=-8}Yeees~{image=corazon}"
-    h "{size=-8}Yeees~{image=corazon}" with vpunch
+    h "{size=-8}Тааак~{image=corazon}" with vpunch
 
 # game/game/tomoe_events.rpy:2034
 translate ukrainian tomoe_eventseis_e4f37767:
 
     # s "[mc]!~"
-    s "[mc]!~"
+    s "[name_form('voc')]!~"
 
 # game/game/tomoe_events.rpy:2035
 translate ukrainian tomoe_eventseis_65031cf1:
 
     # h "Haa~ [mc], you got here sooner than I thought~"
-    h "Haa~ [mc], you got here sooner than I thought~"
+    h "Хаа~ [name_form('voc')], ти прийшов швидше, ніж я очікувала~"
 
 # game/game/tomoe_events.rpy:2036
 translate ukrainian tomoe_eventseis_4359a5af:
 
     # mc "Hi, I am looking for a Shika and Hana."
-    mc "Hi, I am looking for a Shika and Hana."
+    mc "Вітаю, я шукаю Шику та Хану."
 
 # game/game/tomoe_events.rpy:2038
 translate ukrainian tomoe_eventseis_e1d59c17:
 
     # s "It's me! {w}That's me!"
-    s "It's me! {w}That's me!" with hpunch
+    s "Це я! {w}Так, це я!" with hpunch
 
 # game/game/tomoe_events.rpy:2039
 translate ukrainian tomoe_eventseis_e1488485:
 
     # h "Ara~ {w}you stole my massager."
-    h "Ara~ {w}you stole my massager."
+    h "Йой~ {w}ти вкрав мою масажистку."
 
 # game/game/tomoe_events.rpy:2040
 translate ukrainian tomoe_eventseis_4a1d03b4:
 
     # mc "Hmm... {w}are you sure? {w}I need to see the order number on your phone."
-    mc "Hmm... {w}are you sure? {w}I need to see the order number on your phone."
+    mc "Гмм... {w}дійсно? {w}Я маю поглянути на ваш номер замовлення в телефоні."
 
 # game/game/tomoe_events.rpy:2042
 translate ukrainian tomoe_eventseis_18c99bbd:
 
     # s "My w-what?"
-    s "My w-what?"
+    s "Мій щ-що?"
 
 # game/game/tomoe_events.rpy:2043
 translate ukrainian tomoe_eventseis_2e07ac95:
 
     # h "Fufu~ {w}he's playing with you."
-    h "Fufu~ {w}he's playing with you."
+    h "Хуху~ {w}він просто бавиться з тобою."
 
 # game/game/tomoe_events.rpy:2044
 translate ukrainian tomoe_eventseis_748a305c:
 
     # h "[mc] sometimes says some very strange things~"
-    h "[mc] sometimes says some very strange things~"
+    h "[name_form('nom')] інколи каже щось незрозуміле~"
 
 # game/game/tomoe_events.rpy:2046
 translate ukrainian tomoe_eventseis_dcdfd735:
 
     # mc "Hmm... {w}let's see, your package should be this..."
-    mc "Hmm... {w}let's see, your package should be this..."
+    mc "Гмм... {w}поглянемо, твій пакунок має бути..."
 
 # game/game/tomoe_events.rpy:2049
 translate ukrainian tomoe_eventseis_57a5581b:
 
     # s "Ooh! {w}It was true that you were coming to leave me what I ordered!"
-    s "Ooh! {w}It was true that you were coming to leave me what I ordered!"
+    s "Ооо! {w}То ти й справді прийшов занести моє замовлення!"
 
 # game/game/tomoe_events.rpy:2050
 translate ukrainian tomoe_eventseis_d77a8179:
 
     # mc "Hahaha, {w}I didn't think you two would be one of the ones to request this delivery."
-    mc "Hahaha, {w}I didn't think you two would be one of the ones to request this delivery."
+    mc "Хахаха, {w}я й не думав, що ви двоє теж захочете скористатися цим доставлянням."
 
 # game/game/tomoe_events.rpy:2052
 translate ukrainian tomoe_eventseis_41f860df:
 
     # h "I wanted to see it with my own eyes, {w}and for you to come to my house..."
-    h "I wanted to see it with my own eyes, {w}and for you to come to my house..."
+    h "Я хотіла побачити все на власні очі, {w}а ще — щоб ти зайшов до мене..."
 
 # game/game/tomoe_events.rpy:2054
 translate ukrainian tomoe_eventseis_7ef83dc5:
 
     # h "That makes it much better~ {image=corazon}"
-    h "That makes it much better~ {image=corazon}"
+    h "Від цього стає ще приємніше~ {image=corazon}"
 
 # game/game/tomoe_events.rpy:2055
 translate ukrainian tomoe_eventseis_ca848aa1:
 
     # mc "H-Hana... {w}your package is..."
-    mc "H-Hana... {w}your package is..."
+    mc "Х-Хано... {w}твій пакунок..."
 
 # game/game/tomoe_events.rpy:2057
 translate ukrainian tomoe_eventseis_1d1b369b:
 
     # h "Thanks [mc], good job~{image=corazon} {w}don't you want a cup of tea?"
-    h "Thanks [mc], good job~{image=corazon} {w}don't you want a cup of tea?"
+    h "Дякую, [name_form('voc')], гарна робота~{image=corazon} {w}Не бажаєш випити чаю?"
 
 # game/game/tomoe_events.rpy:2058
 translate ukrainian tomoe_eventseis_e41d9438:
 
     # mc "I would accept it, {w}but I'm in the middle of my work schedule."
-    mc "I would accept it, {w}but I'm in the middle of my work schedule."
+    mc "Я б з радістю погодився, {w}але зараз на мене досі чекає робота."
 
 # game/game/tomoe_events.rpy:2060
 translate ukrainian tomoe_eventseis_8f5e7ee5:
 
     # h "Ara~ {w}I like responsible men~{image=corazon}"
-    h "Ara~ {w}I like responsible men~{image=corazon}"
+    h "Овва~ {w}Який відповідальний чоловік~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2061
 translate ukrainian tomoe_eventseis_c2994ffd:
 
     # h "Who would have thought that Tomoe would let someone do this."
-    h "Who would have thought that Tomoe would let someone do this."
+    h "Хто б міг подумати, що Томое взагалі доручить комусь таке."
 
 # game/game/tomoe_events.rpy:2062
 translate ukrainian tomoe_eventseis_df978b92:
 
     # mc "Hmm? {w}Why do you say so?"
-    mc "Hmm? {w}Why do you say so?"
+    mc "Гмм? {w}Про що ти?"
 
 # game/game/tomoe_events.rpy:2064
 translate ukrainian tomoe_eventseis_bfa02447:
 
     # h "Don't you know how careful she is with her store?"
-    h "Don't you know how careful she is with her store?"
+    h "Хіба ти сам не бачив, як трепетно вона ставиться до своєї крамнички?"
 
 # game/game/tomoe_events.rpy:2065
 translate ukrainian tomoe_eventseis_8716be1f:
 
     # h "That she trusted you to do this..."
-    h "That she trusted you to do this..."
+    h "І те, що вона довірила тобі це..."
 
 # game/game/tomoe_events.rpy:2066
 translate ukrainian tomoe_eventseis_a7bcf340:
 
     # mc "I see..."
-    mc "I see..."
+    mc "Ясно..."
 
 # game/game/tomoe_events.rpy:2068
 translate ukrainian tomoe_eventseis_c4af8676:
 
     # h "Byebye~"
-    h "Byebye~"
+    h "Бувай~"
 
 # game/game/tomoe_events.rpy:2069
 translate ukrainian tomoe_eventseis_3ac45290:
 
     # s "See you [mc]!"
-    s "See you [mc]!"
+    s "Побачимося, [name_form('voc')]!"
 
 # game/game/tomoe_events.rpy:2071
 translate ukrainian tomoe_eventseis_d2c01b74:
 
     # t "Hana is right, {w}Tomoe has always told me how careful she is with her things."
-    t "Hana is right, {w}Tomoe has always told me how careful she is with her things."
+    t "Хана має рацію: {w}Томое постійно казала мені, як ретельно пильнує своє добро."
 
 # game/game/tomoe_events.rpy:2072
 translate ukrainian tomoe_eventseis_cf6255a6:
 
     # t "Maybe it's because she will make good gold with this?"
-    t "Maybe it's because she will make good gold with this?"
+    t "Може, річ у тім, що вона заробить на цьому чимало золота?"
 
 # game/game/tomoe_events.rpy:2074
 translate ukrainian tomoe_eventseis_b3c07242:
 
     # t "Anyway, I must hurry, before she leaves."
-    t "Anyway, I must hurry, before she leaves."
+    t "У будь-якому разі, я мушу поспішати, поки вона не пішла."
 
 # game/game/tomoe_events.rpy:2075
 translate ukrainian tomoe_eventseis_a7851a3e:
 
     # t "And from here I see the next girl."
-    t "And from here I see the next girl."
+    t "І я вже бачу наступну дівчину зі списку."
 
 # game/game/tomoe_events.rpy:2077
 translate ukrainian tomoe_eventseis_623c1c05:
 
     # mc "Hello."
-    mc "Hello."
+    mc "Привіт."
 
 # game/game/tomoe_events.rpy:2078
 translate ukrainian tomoe_eventseis_5e1185e0:
 
     # sob "{size=-8}Gasp*"
-    sob "{size=-8}Gasp*"
+    sob "{size=-8}{i}*Аах*{/i}"
 
 # game/game/tomoe_events.rpy:2079
 translate ukrainian tomoe_eventseis_3436aa7e:
 
     # sob "You..."
-    sob "You..."
+    sob "Ти..."
 
 # game/game/tomoe_events.rpy:2081
 translate ukrainian tomoe_eventseis_00cacd44:
 
     # mc "Are you one of those who ordered something?"
-    mc "Are you one of those who ordered something?"
+    mc "Ти теж щось замовила?"
 
 # game/game/tomoe_events.rpy:2082
 translate ukrainian tomoe_eventseis_19ab8d8f:
 
     # sob "Yees~"
-    sob "Yees~"
+    sob "Таак~"
 
 # game/game/tomoe_events.rpy:2083
 translate ukrainian tomoe_eventseis_8a6b3f71:
 
     # t "Tomoe just put, \"Soldier of the gate to the forest\"."
-    t "Tomoe just put, \"Soldier of the gate to the forest\"."
+    t "Томое просто написала: «Солдатка біля воріт до лісу»."
 
 # game/game/tomoe_events.rpy:2085
 translate ukrainian tomoe_eventseis_bf39a5b4:
 
     # mc "Okay, {w}let me get your package."
-    mc "Okay, {w}let me get your package."
+    mc "Гаразд, {w}зараз дістану твій пакунок."
 
 # game/game/tomoe_events.rpy:2086
 translate ukrainian tomoe_eventseis_88d49df3:
 
     # sob "It's a nice day today, isn't it?~"
-    sob "It's a nice day today, isn't it?~"
+    sob "Погода сьогодні чудова, правда?~"
 
 # game/game/tomoe_events.rpy:2087
 translate ukrainian tomoe_eventseis_657b5b8a:
 
     # mc "Uhm? Oh, yeah... {w}I always see you standing guard, aren't you tired?"
-    mc "Uhm? Oh, yeah... {w}I always see you standing guard, aren't you tired?"
+    mc "Гм? А, так... {w}Я постійно бачу тебе тут на посту, ти не втомлюєшся?"
 
 # game/game/tomoe_events.rpy:2089
 translate ukrainian tomoe_eventseis_7e4b1db7:
 
     # sob "Nop~ {w}thanks to Yui's good leadership, we all have enough time to rest."
-    sob "Nop~ {w}thanks to Yui's good leadership, we all have enough time to rest."
+    sob "Ні~ {w}Завдяки вправному керівництву Юї ми всі маємо достатньо часу для відпочинку."
 
 # game/game/tomoe_events.rpy:2090
 translate ukrainian tomoe_eventseis_162803d8:
 
     # mc "I see, {w}so, keep up the good wor-"
-    mc "I see, {w}so, keep up the good wor-"
+    mc "Зрозумів. {w}Ну, продовжуй старати-"
 
 # game/game/tomoe_events.rpy:2092
 translate ukrainian tomoe_eventseis_808e5d8a:
 
     # sob "Wait~"
-    sob "Wait~"
+    sob "Стій~"
 
 # game/game/tomoe_events.rpy:2093
 translate ukrainian tomoe_eventseis_4095239b:
 
     # sob "I think you are missing a package..."
-    sob "I think you are missing a package..."
+    sob "Гадаю, ти забув ще пакунок..."
 
 # game/game/tomoe_events.rpy:2094
 translate ukrainian tomoe_eventseis_30e82eb4:
 
     # mc "Mmm? {w}I'm sure there is only one listed her-"
-    mc "Mmm? {w}I'm sure there is only one listed her-"
+    mc "Ммм? {w}Я впевнений, що тут записаний лише од-"
 
 # game/game/tomoe_events.rpy:2096
 translate ukrainian tomoe_eventseis_1d82a7e7:
@@ -5583,145 +5583,145 @@ translate ukrainian tomoe_eventseis_1d82a7e7:
 translate ukrainian tomoe_eventseis_6658045e:
 
     # sob "Wouldn't you like to have fun later...?~{image=corazon}"
-    sob "Wouldn't you like to have fun later...?~{image=corazon}"
+    sob "Не хотів би ти трохи повеселитися пізніше...?~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2098
 translate ukrainian tomoe_eventseis_b3ae8984:
 
     # mc "Uhm..."
-    mc "Uhm..."
+    mc "Угм..."
 
 # game/game/tomoe_events.rpy:2102
 translate ukrainian tomoe_eventseis_72a1fcc0:
 
     # mc "Gulp* {w}I w-would like to, but now I don't have time to lose..."
-    mc "Gulp* {w}I w-would like to, but now I don't have time to lose..."
+    mc "{i}*Ковть*{/i} {w}Я н-не проти, але зараз мені не можна гаяти час..."
 
 # game/game/tomoe_events.rpy:2104
 translate ukrainian tomoe_eventseis_21cbaf3a:
 
     # sob "Oh I see... {w}well, it will be for next time..."
-    sob "Oh I see... {w}well, it will be for next time..."
+    sob "Ох, ясно... {w}ну, залишимо це на наступний раз..."
 
 # game/game/tomoe_events.rpy:2105
 translate ukrainian tomoe_eventseis_06b33330:
 
     # sob "Yes?"
-    sob "Yes?"
+    sob "Так?"
 
 # game/game/tomoe_events.rpy:2106
 translate ukrainian tomoe_eventseis_fba30a84:
 
     # mc "Next time... {w}ok..."
-    mc "Next time... {w}ok..."
+    mc "На наступний раз... {w}гаразд..."
 
 # game/game/tomoe_events.rpy:2108
 translate ukrainian tomoe_eventseis_bf2987ef:
 
     # sob "Byebye~{image=corazon} I hope that day comes soon!"
-    sob "Byebye~{image=corazon} I hope that day comes soon!"
+    sob "Бувай~{image=corazon} Сподіваюся «наступний раз» буде скоро!"
 
 # game/game/tomoe_events.rpy:2109
 translate ukrainian tomoe_eventseis_e8291424:
 
     # mc "See you..."
-    mc "See you..."
+    mc "Побачимося..."
 
 # game/game/tomoe_events.rpy:2110
 translate ukrainian tomoe_eventseis_aa738ce8:
 
     # t "I was about to give in to temptation..."
-    t "I was about to give in to temptation..."
+    t "Я ледь не піддався спокусі..."
 
 # game/game/tomoe_events.rpy:2111
 translate ukrainian tomoe_eventseis_cde2a20f:
 
     # t "But I already told Tomoe that I will be there as soon as I can."
-    t "But I already told Tomoe that I will be there as soon as I can."
+    t "Але я вже пообіцяв Томое, що зустрінуся з нею, щойно встигну."
 
 # game/game/tomoe_events.rpy:2113
 translate ukrainian tomoe_eventseis_41c868b4:
 
     # t "Well... on to the next one-"
-    t "Well... on to the next one-"
+    t "Що ж... далі за списком-"
 
 # game/game/tomoe_events.rpy:2114
 translate ukrainian tomoe_eventseis_b02ddfdb:
 
     # t "Oh, {w}it is written here that the last ones are all in this house."
-    t "Oh, {w}it is written here that the last ones are all in this house."
+    t "О, {w}тут написано, що останні дівчата всі в одному будинку."
 
 # game/game/tomoe_events.rpy:2115
 translate ukrainian tomoe_eventseis_b783b2a1:
 
     # t "Nice, {w}I'll finish quickly."
-    t "Nice, {w}I'll finish quickly."
+    t "Чудово, {w}зекономлю купу часу."
 
 # game/game/tomoe_events.rpy:2119
 translate ukrainian tomoe_eventseis_67dd66a0:
 
     # mc "Hello, I am here to deliver your order!"
-    mc "Hello, I am here to deliver your order!"
+    mc "Привіт, я прийшов доставити ваші замовлення!"
 
 # game/game/tomoe_events.rpy:2125
 translate ukrainian tomoe_eventseis_2b684309:
 
     # mc "Hello-"
-    mc "Hello-"
+    mc "Вітаю-"
 
 # game/game/tomoe_events.rpy:2128
 translate ukrainian tomoe_eventseis_95d98f4c:
 
     # mc "Eeeh?!"
-    mc "Eeeh?!" with hpunch
+    mc "Ееех?!" with hpunch
 
 # game/game/tomoe_events.rpy:2129
 translate ukrainian tomoe_eventseis_e2888f36:
 
     # v "Huhuhu~{image=corazon}"
-    v "Huhuhu~{image=corazon}"
+    v "Хухуху~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2130
 translate ukrainian tomoe_eventseis_39b69229:
 
     # v "He really came!"
-    v "He really came!"
+    v "Він справді прийшов!"
 
 # game/game/tomoe_events.rpy:2134
 translate ukrainian tomoe_eventseis_ee394b62:
 
     # v "Is it okay to do this?"
-    v "Is it okay to do this?"
+    v "Хіба можна так робити?"
 
 # game/game/tomoe_events.rpy:2135
 translate ukrainian tomoe_eventseis_647e9e0a:
 
     # mc "What is this all-"
-    mc "What is this all-"
+    mc "Як це взагалі-"
 
 # game/game/tomoe_events.rpy:2137
 translate ukrainian tomoe_eventseis_6f4d126b:
 
     # mc "{size=-8}-about...?"
-    mc "{size=-8}-about...?"
+    mc "{size=-8}-розуміти...?"
 
 # game/game/tomoe_events.rpy:2138
 translate ukrainian tomoe_eventseis_c69bb4db:
 
     # v "Look at him! He looks so cute~{image=corazon}"
-    v "Look at him! He looks so cute~{image=corazon}"
+    v "Погляньте на нього! Він такий милий~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2139
 translate ukrainian tomoe_eventseis_d1e4caaa:
 
     # v "He looks scared... {w}I want to mess with him...{image=corazon}"
-    v "He looks scared... {w}I want to mess with him...{image=corazon}"
+    v "Він трохи наляканий... {w}Я хочу подражнити його...{image=corazon}"
 
 # game/game/tomoe_events.rpy:2140
 translate ukrainian tomoe_eventseis_daf25d2f:
 
     # v "Hi~{image=corazon}"
-    v "Hi~{image=corazon}"
+    v "Привіт~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2142
 translate ukrainian tomoe_eventseis_2b35b6fe_2:
@@ -5733,31 +5733,31 @@ translate ukrainian tomoe_eventseis_2b35b6fe_2:
 translate ukrainian tomoe_eventseis_146b6df7:
 
     # v "Did you bring our packages?"
-    v "Did you bring our packages?"
+    v "Ти приніс наші пакунки?"
 
 # game/game/tomoe_events.rpy:2144
 translate ukrainian tomoe_eventseis_6e74d33f:
 
     # mc "Ehm... {w}yes..."
-    mc "Ehm... {w}yes..."
+    mc "Емм... {w}так..."
 
 # game/game/tomoe_events.rpy:2145
 translate ukrainian tomoe_eventseis_34b5bc67:
 
     # v "H-He doesn't take his eyes off our bodies~{image=corazon}"
-    v "H-He doesn't take his eyes off our bodies~{image=corazon}"
+    v "В-Він не може відвести очей від наших тіл~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2146
 translate ukrainian tomoe_eventseis_661a62c9:
 
     # v "{size=-8}That's making me a bit horny...."
-    v "{size=-8}That's making me a bit horny...."
+    v "{size=-8}Це мене трохи збуджує..."
 
 # game/game/tomoe_events.rpy:2148
 translate ukrainian tomoe_eventseis_d675066a:
 
     # mc "T-These must be yours..."
-    mc "T-These must be yours..."
+    mc "Ц-Це мають бути ваші..."
 
 # game/game/tomoe_events.rpy:2149
 translate ukrainian tomoe_eventseis_60c61bc9:
@@ -5769,19 +5769,19 @@ translate ukrainian tomoe_eventseis_60c61bc9:
 translate ukrainian tomoe_eventseis_2c581483:
 
     # mc "... {w}is everything ok?"
-    mc "... {w}is everything ok?"
+    mc "... {w}щось не так?"
 
 # game/game/tomoe_events.rpy:2153
 translate ukrainian tomoe_eventseis_91a485c1:
 
     # v "I can't take it anymore! He's so cute!"
-    v "I can't take it anymore! He's so cute!" with hpunch
+    v "Я більше не витримаю! Він такий милий!" with hpunch
 
 # game/game/tomoe_events.rpy:2154
 translate ukrainian tomoe_eventseis_1645b7eb:
 
     # mc "....!"
-    mc "....!"
+    mc "...!"
 
 # game/game/tomoe_events.rpy:2155
 translate ukrainian tomoe_eventseis_9de82016:
@@ -5805,55 +5805,55 @@ translate ukrainian tomoe_eventseis_30c5147c:
 translate ukrainian tomoe_eventseis_952fbaac:
 
     # ev "{size=-8}Come back anytime!~{image=corazon}"
-    ev "{size=-8}Come back anytime!~{image=corazon}" with vpunch
+    ev "{size=-8}Приходь іще, ми завжди раді!~{image=corazon}" with vpunch
 
 # game/game/tomoe_events.rpy:2165
 translate ukrainian tomoe_eventseis_54e819e2:
 
     # t " I thought I wouldn't hold!"
-    t " I thought I wouldn't hold!" with vpunch
+    t " Гадав, я вже не стримаюся!" with vpunch
 
 # game/game/tomoe_events.rpy:2166
 translate ukrainian tomoe_eventseis_45ade069:
 
     # t "My mind is elsewhere, but the promise I made to Tomoe is still imprinted on me."
-    t "My mind is elsewhere, but the promise I made to Tomoe is still imprinted on me."
+    t "Мої думки десь далеко, але обіцянка, яку я дав Томое, досі залишається в моїй пам'яті."
 
 # game/game/tomoe_events.rpy:2168
 translate ukrainian tomoe_eventseis_2572998c:
 
     # t "I will not die, no matter if my body is completely destroyed! {w}My desire to fight will lift me up because they are so great!"
-    t "I will not die, no matter if my body is completely destroyed! {w}My desire to fight will lift me up because they are so great!"
+    t "Я не помру, навіть якщо моє тіло буде вщент знищене! {w}Жага до боротьби підніме мене на ноги, бо вона настільки сильна!"
 
 # game/game/tomoe_events.rpy:2171
 translate ukrainian tomoe_eventseis_070b1750:
 
     # mc "AaaAah!"
-    mc "AaaAah!"
+    mc "АааАах!"
 
 # game/game/tomoe_events.rpy:2174
 translate ukrainian tomoe_eventseis_09d3ab5e:
 
     # mc "Tomoe!"
-    mc "Tomoe!" with hpunch
+    mc "Томое!" with hpunch
 
 # game/game/tomoe_events.rpy:2175
 translate ukrainian tomoe_eventseis_44b82623:
 
     # mc "I'm here! {w}Finish delivering everything!"
-    mc "I'm here! {w}Finish delivering everything!"
+    mc "Я прийшов! {w}Я все доставив!"
 
 # game/game/tomoe_events.rpy:2181
 translate ukrainian tomoe_eventseis_b2649d46:
 
     # to "Ah!"
-    to "Ah!" (multiple=2)
+    to "Ах!" (multiple=2)
 
 # game/game/tomoe_events.rpy:2182
 translate ukrainian tomoe_eventseis_c4106457:
 
     # mc "Agh!"
-    mc "Agh!" (multiple=2)
+    mc "Агх!" (multiple=2)
 
 # game/game/tomoe_events.rpy:2184
 translate ukrainian tomoe_eventseis_2b35b6fe_3:
@@ -5865,121 +5865,121 @@ translate ukrainian tomoe_eventseis_2b35b6fe_3:
 translate ukrainian tomoe_eventseis_cf41751b:
 
     # to "{size=-8}Why are you using your protagonist's luck on me...?"
-    to "{size=-8}Why are you using your protagonist's luck on me...?"
+    to "{size=-8}Навіщо ти застосовуєш на мені свою удачу протагоніста...?"
 
 # game/game/tomoe_events.rpy:2189
 translate ukrainian tomoe_eventseis_72c6518f:
 
     # mc "D-Did you say something? {w}Are you ok?"
-    mc "D-Did you say something? {w}Are you ok?"
+    mc "Т-Ти щось сказала? {w}Усе гаразд?"
 
 # game/game/tomoe_events.rpy:2190
 translate ukrainian tomoe_eventseis_e358d8a5:
 
     # to "Y-Yeah... {w}are you okay?"
-    to "Y-Yeah... {w}are you okay?"
+    to "А-Ага... {w}а ти?"
 
 # game/game/tomoe_events.rpy:2191
 translate ukrainian tomoe_eventseis_adf81e50:
 
     # to "Strangely, my ass is in your mouth and your hand is on my boob."
-    to "Strangely, my ass is in your mouth and your hand is on my boob."
+    to "Як не дивно, моя дупа біля твого рота, а твоя рука схопила мене за груди."
 
 # game/game/tomoe_events.rpy:2193
 translate ukrainian tomoe_eventseis_8f9e923d:
 
     # mc "Yesmhn?"
-    mc "Yesmhn?"
+    mc "Так{i}мхн{/i}?"
 
 # game/game/tomoe_events.rpy:2194
 translate ukrainian tomoe_eventseis_b43772ab:
 
     # to "W-Wait! {w}Don't talk, you're tickling me down there."
-    to "W-Wait! {w}Don't talk, you're tickling me down there."
+    to "С-Стій! {w}Не говори, мені там лоскітно."
 
 # game/game/tomoe_events.rpy:2195
 translate ukrainian tomoe_eventseis_23184d95:
 
     # to "And stop massaging my tit!"
-    to "And stop massaging my tit!" with vpunch
+    to "І перестань масажувати мою цицьку!" with vpunch
 
 # game/game/tomoe_events.rpy:2197
 translate ukrainian tomoe_eventseis_7b3196c1:
 
     # mc "S-Sorr{size=-7}mhnm-"
-    mc "S-Sorr{size=-7}mhnm-"
+    mc "П-Проб{size=-7}{i}мхнм-{/i}"
 
 # game/game/tomoe_events.rpy:2198
 translate ukrainian tomoe_eventseis_487a5a3c:
 
     # to "[mc]!"
-    to "[mc]!" with vpunch
+    to "[name_form('voc')]!" with vpunch
 
 # game/game/tomoe_events.rpy:2202
 translate ukrainian tomoe_eventseis_bbe4458e:
 
     # mc "Eh...?"
-    mc "Eh...?"
+    mc "Ем...?"
 
 # game/game/tomoe_events.rpy:2203
 translate ukrainian tomoe_eventseis_2654db68:
 
     # mc "A test?"
-    mc "A test?"
+    mc "Перевірка?"
 
 # game/game/tomoe_events.rpy:2205
 translate ukrainian tomoe_eventseis_9ef12801:
 
     # to "Yes, this was all a test..."
-    to "Yes, this was all a test..."
+    to "Так, це все було перевіркою..."
 
 # game/game/tomoe_events.rpy:2206
 translate ukrainian tomoe_eventseis_9079dd4c:
 
     # to "Actually, I didn't think you would pass..."
-    to "Actually, I didn't think you would pass..."
+    to "Чесно, я не думала, що ти її пройдеш..."
 
 # game/game/tomoe_events.rpy:2207
 translate ukrainian tomoe_eventseis_ed448467:
 
     # mc "So you won't go for a walk? {w}It's going to get dark."
-    mc "So you won't go for a walk? {w}It's going to get dark."
+    mc "То ти не підеш на прогулянку? {w}Вже скоро стемніє."
 
 # game/game/tomoe_events.rpy:2209
 translate ukrainian tomoe_eventseis_0545bf09:
 
     # to "Why do you think we bumped into each other? {w}I was about to leave my house."
-    to "Why do you think we bumped into each other? {w}I was about to leave my house."
+    to "А чому ми, по твоєму, зіштовхнулися? {w}Я якраз уже виходила з дому."
 
 # game/game/tomoe_events.rpy:2210
 translate ukrainian tomoe_eventseis_6bc97307:
 
     # mc "I still don't understand what happened..."
-    mc "I still don't understand what happened..."
+    mc "Я досі не до кінця розумію..."
 
 # game/game/tomoe_events.rpy:2212
 translate ukrainian tomoe_eventseis_9910e4ec:
 
     # to "Well, in short, I thought you were a sex maniac and that you would end up sleeping with some girl who gave you the first chance..."
-    to "Well, in short, I thought you were a sex maniac and that you would end up sleeping with some girl who gave you the first chance..."
+    to "Ну, якщо коротко, я вважала, що ти схиблений на сексі й, зрештою, переспиш з якоюсь дівчиною за першої ліпшої нагоди..."
 
 # game/game/tomoe_events.rpy:2213
 translate ukrainian tomoe_eventseis_b6297e3f:
 
     # mc "Eeh..."
-    mc "Eeh..."
+    mc "Еем..."
 
 # game/game/tomoe_events.rpy:2214
 translate ukrainian tomoe_eventseis_adfdeb0c:
 
     # to "And to see you arrive as you promised... {w}it left me a bit in shock hahaha."
-    to "And to see you arrive as you promised... {w}it left me a bit in shock hahaha."
+    to "А коли побачила, що ти прийшов, як і обіцяв... {w}це мене навіть трохи шокувало, хахаха."
 
 # game/game/tomoe_events.rpy:2216
 translate ukrainian tomoe_eventseis_b8621826:
 
     # to "{size=-8}They were pretty cute girls after all..."
-    to "{size=-8}They were pretty cute girls after all..."
+    to "{size=-8}Там навіть були досить милі дівчата..."
 
 # game/game/tomoe_events.rpy:2217
 translate ukrainian tomoe_eventseis_2b35b6fe_4:
@@ -5991,37 +5991,37 @@ translate ukrainian tomoe_eventseis_2b35b6fe_4:
 translate ukrainian tomoe_eventseis_757731a8:
 
     # mc "{size=-8}Siiigh*"
-    mc "{size=-8}Siiigh*"
+    mc "{size=-8}{i}*Хааааах*{/i}"
 
 # game/game/tomoe_events.rpy:2219
 translate ukrainian tomoe_eventseis_a86b97e4:
 
     # mc "So that's why they acted the way they did..."
-    mc "So that's why they acted the way they did..."
+    mc "То ось чому вони так поводилися..."
 
 # game/game/tomoe_events.rpy:2221
 translate ukrainian tomoe_eventseis_e5c103f4:
 
     # to "Uhm? {w}They didn't know, I just assumed."
-    to "Uhm? {w}They didn't know, I just assumed."
+    to "Гм? {w}Вони нічого не знали. Я лише припустила."
 
 # game/game/tomoe_events.rpy:2222
 translate ukrainian tomoe_eventseis_153d2ccd:
 
     # to "It looks like you fought a great battle."
-    to "It looks like you fought a great battle."
+    to "Здається, ти пройшов через величну битву."
 
 # game/game/tomoe_events.rpy:2223
 translate ukrainian tomoe_eventseis_3144c4af:
 
     # mc "You can say that..."
-    mc "You can say that..."
+    mc "Можна й так сказати..."
 
 # game/game/tomoe_events.rpy:2228
 translate ukrainian tomoe_eventseis_b7ffc381:
 
     # mc "Well, {w}if you thought I wouldn't make it, it's because you wanted to go for a walk alone, isn't it?"
-    mc "Well, {w}if you thought I wouldn't make it, it's because you wanted to go for a walk alone, isn't it?"
+    mc "Ну, {w}якщо ти гадала, що в мене не вийде, значить хотіла піти сама, правда?"
 
 # game/game/tomoe_events.rpy:2229
 translate ukrainian tomoe_eventseis_1f8d9084:
@@ -6033,49 +6033,49 @@ translate ukrainian tomoe_eventseis_1f8d9084:
 translate ukrainian tomoe_eventseis_0718d2ff:
 
     # mc "I'll leave you to your things, have a nice day Tomoe, {w}I'll be coming by to hang out other day."
-    mc "I'll leave you to your things, have a nice day Tomoe, {w}I'll be coming by to hang out other day."
+    mc "Не буду тоді заважати, гарного дня, Томое. {w}Заскочу іншим разом, щоб погуляти."
 
 # game/game/tomoe_events.rpy:2235
 translate ukrainian tomoe_eventseis_d368c48b:
 
     # to "I don't feel like it anymore."
-    to "I don't feel like it anymore."
+    to "Я вже передумала."
 
 # game/game/tomoe_events.rpy:2236
 translate ukrainian tomoe_eventseis_03fb3e88:
 
     # mc "Mmm?"
-    mc "Mmm?"
+    mc "Ммм?"
 
 # game/game/tomoe_events.rpy:2238
 translate ukrainian tomoe_eventseis_b6cf11ab:
 
     # to "[mc], tomorrow do you want to walk with me at night?"
-    to "[mc], tomorrow do you want to walk with me at night?"
+    to "[name_form('voc')], пройдешся зі мною завтра вночі?"
 
 # game/game/tomoe_events.rpy:2239
 translate ukrainian tomoe_eventseis_ffbb1ed7:
 
     # to "I promise I won't test you again."
-    to "I promise I won't test you again."
+    to "Обіцяю, що більше не перевірятиму тебе."
 
 # game/game/tomoe_events.rpy:2241
 translate ukrainian tomoe_eventseis_0fb16ee6:
 
     # to "You've only shown me good intentions, {w}but my bad habits always screw them up."
-    to "You've only shown me good intentions, {w}but my bad habits always screw them up."
+    to "Ти завжди виявляв до мене лише добрі наміри, {w}але мої погані звички постійно все псують."
 
 # game/game/tomoe_events.rpy:2242
 translate ukrainian tomoe_eventseis_3b58d6f2:
 
     # mc "Tomorrow night? But you said you don't like to go out at night."
-    mc "Tomorrow night? But you said you don't like to go out at night."
+    mc "Завтра вночі? Але ж ти казала, що не любиш гуляти вночі."
 
 # game/game/tomoe_events.rpy:2243
 translate ukrainian tomoe_eventseis_34f59b09:
 
     # to "Is that a yes or no?"
-    to "Is that a yes or no?"
+    to "То «так» чи «ні»?"
 
 # game/game/tomoe_events.rpy:2244
 translate ukrainian tomoe_eventseis_2b35b6fe_5:
@@ -6087,13 +6087,13 @@ translate ukrainian tomoe_eventseis_2b35b6fe_5:
 translate ukrainian tomoe_eventseis_ede024ca:
 
     # mc "Then tomorrow night I will come here."
-    mc "Then tomorrow night I will come here."
+    mc "Завтра вночі я обов'язково прийду."
 
 # game/game/tomoe_events.rpy:2247
 translate ukrainian tomoe_eventseis_1e234c29:
 
     # to "Good! I'll be waiting for you!~"
-    to "Good! I'll be waiting for you!~"
+    to "Домовилися! Я чекатиму!~"
 
 # game/game/tomoe_events.rpy:2253
 translate ukrainian tomoe_eventseis_7421dcf4:
@@ -6105,103 +6105,103 @@ translate ukrainian tomoe_eventseis_7421dcf4:
 translate ukrainian tomoe_eventsiete_26b68820:
 
     # to "Nice night, isn't it? {w}I like it when the moon lights up this village."
-    to "Nice night, isn't it? {w}I like it when the moon lights up this village."
+    to "Гарна нічка, правда? {w}Мені подобається, коли місяць осяює це селище."
 
 # game/game/tomoe_events.rpy:2268
 translate ukrainian tomoe_eventsiete_6b10c3ec:
 
     # to "Although lately I had no reason to look at it."
-    to "Although lately I had no reason to look at it."
+    to "Хоча останнім часом у мене не залишилося причин дивитися на нього."
 
 # game/game/tomoe_events.rpy:2269
 translate ukrainian tomoe_eventsiete_e31fac46:
 
     # mc "Sometimes it's good to stop looking at something to notice more details."
-    mc "Sometimes it's good to stop looking at something to notice more details."
+    mc "Інколи корисно перестати дивитися на щось, аби помітити більше деталей."
 
 # game/game/tomoe_events.rpy:2271
 translate ukrainian tomoe_eventsiete_9127cdea:
 
     # to "How so?"
-    to "How so?"
+    to "Тобто?"
 
 # game/game/tomoe_events.rpy:2272
 translate ukrainian tomoe_eventsiete_ee4cafd6:
 
     # mc "I wouldn't know how to explain it."
-    mc "I wouldn't know how to explain it."
+    mc "Не знаю, як це пояснити."
 
 # game/game/tomoe_events.rpy:2273
 translate ukrainian tomoe_eventsiete_1c520952:
 
     # mc "It's like when you chase something ignoring everything else, then if you look back, you realize all the things you missed."
-    mc "It's like when you chase something ignoring everything else, then if you look back, you realize all the things you missed."
+    mc "Ніби коли ти женешся за якоюсь метою, ігноруючи геть усе. Потім озираєшся й усвідомлюєш, скільки всього проґавив."
 
 # game/game/tomoe_events.rpy:2275
 translate ukrainian tomoe_eventsiete_b241565c:
 
     # to "Hahaha~ {w}why did you bring out such a deep ideology."
-    to "Hahaha~ {w}why did you bring out such a deep ideology." with vpunch
+    to "Хахаха~ {w}навіщо така глибока аналогія?" with vpunch
 
 # game/game/tomoe_events.rpy:2276
 translate ukrainian tomoe_eventsiete_7d42b8ad:
 
     # mc "I don't know, {w}don't you think that sometimes the night changes people?"
-    mc "I don't know, {w}don't you think that sometimes the night changes people?"
+    mc "Не знаю. {w}Не думаєш, що ніч інколи змінює людей?"
 
 # game/game/tomoe_events.rpy:2277
 translate ukrainian tomoe_eventsiete_f4c18ac6:
 
     # mc "A quiet and calm night helps me to sort out my thoughts."
-    mc "A quiet and calm night helps me to sort out my thoughts."
+    mc "Тиха та спокійна ніч допомагає мені зібратися з думками."
 
 # game/game/tomoe_events.rpy:2279
 translate ukrainian tomoe_eventsiete_c4def8f9:
 
     # to "You're a weird guy, let's go before the night gets any colder."
-    to "You're a weird guy, let's go before the night gets any colder."
+    to "Який ти дивний. Ходімо, поки ніч не стала ще холоднішою."
 
 # game/game/tomoe_events.rpy:2280
 translate ukrainian tomoe_eventsiete_2493ec98:
 
     # mc "Hahaha, {w}me trying to be a poet and you making fun of me."
-    mc "Hahaha, {w}me trying to be a poet and you making fun of me."
+    mc "Хахаха, {w}я намагаюся бути поетом, а ти з мене кепкуєш."
 
 # game/game/tomoe_events.rpy:2282
 translate ukrainian tomoe_eventsiete_31973d98:
 
     # to "Poet? {w}Hahaha~ {w}that doesn't suit you at all."
-    to "Poet? {w}Hahaha~ {w}that doesn't suit you at all."
+    to "Поетом? {w}Хахаха~ {w}тобі це не личить."
 
 # game/game/tomoe_events.rpy:2283
 translate ukrainian tomoe_eventsiete_86d2a1a3:
 
     # to "Sorry to break your dream, {w}but I'd rather listen to you talk about your simple everyday conversations."
-    to "Sorry to break your dream, {w}but I'd rather listen to you talk about your simple everyday conversations."
+    to "Вибач, що руйную твою мрію, {w}але я б краще послухала, як ти розповідаєш про прості буденні речі."
 
 # game/game/tomoe_events.rpy:2284
 translate ukrainian tomoe_eventsiete_0a2d2715:
 
     # mc "Are you saying that I only give simple conversations?"
-    mc "Are you saying that I only give simple conversations?"
+    mc "Ти кажеш, що я лише говорю про прості буденні речі?"
 
 # game/game/tomoe_events.rpy:2286
 translate ukrainian tomoe_eventsiete_c9a4881b:
 
     # to "Tell me the first thing that comes to your mind."
-    to "Tell me the first thing that comes to your mind."
+    to "Назви перше, що тобі спаде на думку."
 
 # game/game/tomoe_events.rpy:2287
 translate ukrainian tomoe_eventsiete_b5fd38fa:
 
     # mc "Pudding."
-    mc "Pudding."
+    mc "Пудинг."
 
 # game/game/tomoe_events.rpy:2289
 translate ukrainian tomoe_eventsiete_43c69cf2:
 
     # to "That's what I'm talking about."
-    to "That's what I'm talking about."
+    to "Ось про що я."
 
 # game/game/tomoe_events.rpy:2290
 translate ukrainian tomoe_eventsiete_2b35b6fe:
@@ -6213,151 +6213,151 @@ translate ukrainian tomoe_eventsiete_2b35b6fe:
 translate ukrainian tomoe_eventsiete_1ca9ee9c:
 
     # to "Hahahaha~"
-    to "Hahahaha~" (multiple=2)
+    to "Хахахаха~" (multiple=2)
 
 # game/game/tomoe_events.rpy:2294
 translate ukrainian tomoe_eventsiete_53eec725:
 
     # mc "Hahaha."
-    mc "Hahaha." (multiple=2)
+    mc "Хахаха." (multiple=2)
 
 # game/game/tomoe_events.rpy:2296
 translate ukrainian tomoe_eventsiete_3d8cfa51:
 
     # mc "If you let me think, I would have said something else."
-    mc "If you let me think, I would have said something else."
+    mc "Якби дозволила мені подумати, я б назвав щось цікавіше."
 
 # game/game/tomoe_events.rpy:2297
 translate ukrainian tomoe_eventsiete_f75f6501:
 
     # to "That was the idea, silly."
-    to "That was the idea, silly."
+    to "Але в цьому то ідея, дурнику."
 
 # game/game/tomoe_events.rpy:2299
 translate ukrainian tomoe_eventsiete_f5e2c736:
 
     # to "I see you brought your weapon with you."
-    to "I see you brought your weapon with you."
+    to "Бачу, що ти захопив із собою власну зброю."
 
 # game/game/tomoe_events.rpy:2300
 translate ukrainian tomoe_eventsiete_787d1331:
 
     # mc "Of course, we're going to the forest, {w}anything can happen."
-    mc "Of course, we're going to the forest, {w}anything can happen."
+    mc "Звісно, ми ж ідемо до лісу, {w}будь-що може трапитися."
 
 # game/game/tomoe_events.rpy:2301
 translate ukrainian tomoe_eventsiete_84adfc69:
 
     # to "Well, my idea was just to walk around town, but I didn't want to break your illusion."
-    to "Well, my idea was just to walk around town, but I didn't want to break your illusion."
+    to "Ну, я лише планувала пройтися селищем, але не хочу руйнувати твої уяви."
 
 # game/game/tomoe_events.rpy:2302
 translate ukrainian tomoe_eventsiete_c1dff962:
 
     # mc "Oh..."
-    mc "Oh..."
+    mc "Ох..."
 
 # game/game/tomoe_events.rpy:2304
 translate ukrainian tomoe_eventsiete_1da9d91b:
 
     # to "Don't make that face, I knew you'd think that, {w}that's why I put on my coat."
-    to "Don't make that face, I knew you'd think that, {w}that's why I put on my coat."
+    to "Не роби такий вираз. Я знала, що ти про це подумаєш, {w}тому й одягнула своє пальто."
 
 # game/game/tomoe_events.rpy:2305
 translate ukrainian tomoe_eventsiete_86a4e45d:
 
     # mc "You look cute dressed like that."
-    mc "You look cute dressed like that."
+    mc "Маєш милий вигляд у ньому."
 
 # game/game/tomoe_events.rpy:2307
 translate ukrainian tomoe_eventsiete_8ee2b91b:
 
     # to "What's that about? Hahaha~"
-    to "What's that about? Hahaha~"
+    to "До чого це? Хахаха~"
 
 # game/game/tomoe_events.rpy:2308
 translate ukrainian tomoe_eventsiete_68dd2d7b:
 
     # to "Well, thank you."
-    to "Well, thank you."
+    to "Ну, дякую тобі."
 
 # game/game/tomoe_events.rpy:2309
 translate ukrainian tomoe_eventsiete_a9da1ffc:
 
     # to "You look good dressed in the same clothes you've always worn."
-    to "You look good dressed in the same clothes you've always worn."
+    to "Ти теж маєш гарний вигляд у цьому одязі, який постійно носиш."
 
 # game/game/tomoe_events.rpy:2311
 translate ukrainian tomoe_eventsiete_699e963d:
 
     # mc "Mmm... you're right, maybe I should buy some clothes..."
-    mc "Mmm... you're right, maybe I should buy some clothes..."
+    mc "Ммм... твоя правда, мабуть, мені варто купити більше речей..."
 
 # game/game/tomoe_events.rpy:2312
 translate ukrainian tomoe_eventsiete_5177bce1:
 
     # to "I remember there was a special store for that."
-    to "I remember there was a special store for that."
+    to "Пригадую, що була гарна крамничка саме на цей випадок."
 
 # game/game/tomoe_events.rpy:2313
 translate ukrainian tomoe_eventsiete_620d9937:
 
     # mc "Oh really? {w}And you don't sell clothes?"
-    mc "Oh really? {w}And you don't sell clothes?"
+    mc "Справді? {w}А ти не продаєш одяг?"
 
 # game/game/tomoe_events.rpy:2315
 translate ukrainian tomoe_eventsiete_d5dcee18:
 
     # to "You took it very seriously that I sell everything."
-    to "You took it very seriously that I sell everything."
+    to "Ти надто серйозно сприйняв те, що я продаю геть усе."
 
 # game/game/tomoe_events.rpy:2316
 translate ukrainian tomoe_eventsiete_eb94a82a:
 
     # to "But no, {w}unless it is for a special occasion."
-    to "But no, {w}unless it is for a special occasion."
+    to "Але ні, {w}хіба що це задля особливого випадку."
 
 # game/game/tomoe_events.rpy:2317
 translate ukrainian tomoe_eventsiete_f03e35d4:
 
     # mc "I see, and where did you say this clothing store would be?"
-    mc "I see, and where did you say this clothing store would be?"
+    mc "Ясно. І де та крамничка з одягом, про яку ти згадувала?"
 
 # game/game/tomoe_events.rpy:2319
 translate ukrainian tomoe_eventsiete_9d56ae38:
 
     # to "In Sakura Town {size=-8}and in the kingdom{/size} of course..."
-    to "In Sakura Town {size=-8}and in the kingdom{/size} of course..."
+    to "У містечку Сакура {size=-8}й у королівстві{/size}, звісно..."
 
 # game/game/tomoe_events.rpy:2320
 translate ukrainian tomoe_eventsiete_7c4b080e:
 
     # mc "Oh, {w}I hope to see that store someday."
-    mc "Oh, {w}I hope to see that store someday."
+    mc "О, {w}я сподіваюся, що колись завітаю туди."
 
 # game/game/tomoe_events.rpy:2321
 translate ukrainian tomoe_eventsiete_e12a3654:
 
     # to "Let me know when you do it, and their prices of course."
-    to "Let me know when you do it, and their prices of course."
+    to "Розкажеш мені тоді, та й про їхні ціни."
 
 # game/game/tomoe_events.rpy:2322
 translate ukrainian tomoe_eventsiete_09599423:
 
     # mc "Of course, all to help my shopkeeper."
-    mc "Of course, all to help my shopkeeper."
+    mc "Звісно, все задля моєї крамарки."
 
 # game/game/tomoe_events.rpy:2324
 translate ukrainian tomoe_eventsiete_a91dd496:
 
     # to "Hey, I'm not yours yet."
-    to "Hey, I'm not yours yet."
+    to "Гей, я ще не твоя."
 
 # game/game/tomoe_events.rpy:2325
 translate ukrainian tomoe_eventsiete_21f3e8fb:
 
     # mc "Yet?"
-    mc "Yet?"
+    mc "Ще?"
 
 # game/game/tomoe_events.rpy:2327
 translate ukrainian tomoe_eventsiete_1f8d9084:
@@ -6369,55 +6369,55 @@ translate ukrainian tomoe_eventsiete_1f8d9084:
 translate ukrainian tomoe_eventsiete_e1917223:
 
     # to "How gooooood the breeze feels in this forest~"
-    to "How gooooood the breeze feels in this forest~"
+    to "Який приєєємний вітерець у цьому лісі~"
 
 # game/game/tomoe_events.rpy:2330
 translate ukrainian tomoe_eventsiete_a83e52bc:
 
     # to "Maybe I did need this walk~"
-    to "Maybe I did need this walk~"
+    to "Мабуть, мені була потрібна ця прогулянка~"
 
 # game/game/tomoe_events.rpy:2331
 translate ukrainian tomoe_eventsiete_ced071b5:
 
     # mc "How long has it been since you left your store?"
-    mc "How long has it been since you left your store?"
+    mc "Як давно ти взагалі покидала свою крамничку?"
 
 # game/game/tomoe_events.rpy:2333
 translate ukrainian tomoe_eventsiete_53659fbf:
 
     # to "That's a secret I can't tell."
-    to "That's a secret I can't tell."
+    to "Це секрет, який я не зможу розповісти."
 
 # game/game/tomoe_events.rpy:2334
 translate ukrainian tomoe_eventsiete_faa160ed:
 
     # mc "Does it have to do with how you get your merchandise?"
-    mc "Does it have to do with how you get your merchandise?"
+    mc "Невже це якось пов'язано з тим, як ти отримуєш власні товари?"
 
 # game/game/tomoe_events.rpy:2336
 translate ukrainian tomoe_eventsiete_ef8a78fc:
 
     # to "Hey! {w}Why do you always bring that up!"
-    to "Hey! {w}Why do you always bring that up!" with hpunch
+    to "Гей! {w}Чому ти постійно згадуєш цю тему!" with hpunch
 
 # game/game/tomoe_events.rpy:2337
 translate ukrainian tomoe_eventsiete_f87651e2:
 
     # mc "Hahaha, {w}but will you tell me someday?"
-    mc "Hahaha, {w}but will you tell me someday?"
+    mc "Хахаха, {w}але ти колись розкажеш мені?"
 
 # game/game/tomoe_events.rpy:2339
 translate ukrainian tomoe_eventsiete_04a3abbe:
 
     # to "Hmm~"
-    to "Hmm~"
+    to "Гмм~"
 
 # game/game/tomoe_events.rpy:2340
 translate ukrainian tomoe_eventsiete_b0d93c38:
 
     # to "When you turn 150 years old."
-    to "When you turn 150 years old."
+    to "Коли тобі виповниться 150 років."
 
 # game/game/tomoe_events.rpy:2341
 translate ukrainian tomoe_eventsiete_2b35b6fe_1:
@@ -6429,97 +6429,97 @@ translate ukrainian tomoe_eventsiete_2b35b6fe_1:
 translate ukrainian tomoe_eventsiete_bfb4e877:
 
     # mc "I don't think I'll last that long!"
-    mc "I don't think I'll last that long!" with hpunch
+    mc "Не думаю, що проживу так довго!" with hpunch
 
 # game/game/tomoe_events.rpy:2344
 translate ukrainian tomoe_eventsiete_08f2daba:
 
     # to "Hahahaha~"
-    to "Hahahaha~"
+    to "Хахахаха~"
 
 # game/game/tomoe_events.rpy:2346
 translate ukrainian tomoe_eventsiete_c306387d:
 
     # to "{size=-8}Yes, that's the bad thing about getting close to humans."
-    to "{size=-8}Yes, that's the bad thing about getting close to humans."
+    to "{size=-8}Так, ось у чому полягає проблема близьких стосунків з людьми."
 
 # game/game/tomoe_events.rpy:2347
 translate ukrainian tomoe_eventsiete_5b46abe2:
 
     # mc "And how did you end up opening a store in a village like this?"
-    mc "And how did you end up opening a store in a village like this?"
+    mc "І як ти прийшла до відкриття крамнички в такому селищі?"
 
 # game/game/tomoe_events.rpy:2348
 translate ukrainian tomoe_eventsiete_26469d4b:
 
     # to "Hmm..."
-    to "Hmm..."
+    to "Гмм..."
 
 # game/game/tomoe_events.rpy:2350
 translate ukrainian tomoe_eventsiete_f98be9c8:
 
     # to "I used to be a traveling merchant, {w}carrying my products everywhere."
-    to "I used to be a traveling merchant, {w}carrying my products everywhere."
+    to "Колись я була мандрівною крамаркою, {w}постійно тягала свої товари."
 
 # game/game/tomoe_events.rpy:2351
 translate ukrainian tomoe_eventsiete_3fde577e:
 
     # to "But I always had to hide from bandits and dangerous things."
-    to "But I always had to hide from bandits and dangerous things."
+    to "Але мені завжди доводилося ховатися від бандитів та інших небезпек."
 
 # game/game/tomoe_events.rpy:2352
 translate ukrainian tomoe_eventsiete_48069975:
 
     # to "Until I came across this village, it was so different from any I had ever been to."
-    to "Until I came across this village, it was so different from any I had ever been to."
+    to "Допоки я не завітала до цього селища. Воно відрізнялося від усіх, які я бачила."
 
 # game/game/tomoe_events.rpy:2353
 translate ukrainian tomoe_eventsiete_600555c4:
 
     # mc "What do you mean by different?"
-    mc "What do you mean by different?"
+    mc "І чим же воно відрізнялося?"
 
 # game/game/tomoe_events.rpy:2355
 translate ukrainian tomoe_eventsiete_45fab58d:
 
     # to "I didn't like talking to humans before."
-    to "I didn't like talking to humans before."
+    to "Раніше мені не подобалося розмовляти з людьми."
 
 # game/game/tomoe_events.rpy:2356
 translate ukrainian tomoe_eventsiete_b8de06d3:
 
     # mc "Oh."
-    mc "Oh."
+    mc "Ох."
 
 # game/game/tomoe_events.rpy:2357
 translate ukrainian tomoe_eventsiete_088d254e:
 
     # to "But all the people here treated me like I was one of them."
-    to "But all the people here treated me like I was one of them."
+    to "Але всі тутешні мешканці ставилися до мене, наче я була однією з них."
 
 # game/game/tomoe_events.rpy:2358
 translate ukrainian tomoe_eventsiete_0b29eb93:
 
     # to "So I decided to stay."
-    to "So I decided to stay."
+    to "Тож я вирішила залишитися."
 
 # game/game/tomoe_events.rpy:2359
 translate ukrainian tomoe_eventsiete_b60d28f6:
 
     # mc "How good."
-    mc "How good."
+    mc "Як добре."
 
 # game/game/tomoe_events.rpy:2361
 translate ukrainian tomoe_eventsiete_79b22436:
 
     # to "Why do you say that?"
-    to "Why do you say that?"
+    to "Що ти маєш на увазі?"
 
 # game/game/tomoe_events.rpy:2362
 translate ukrainian tomoe_eventsiete_7cd36c03:
 
     # mc "Thanks to that we were able to meet each other, no?"
-    mc "Thanks to that we were able to meet each other, no?"
+    mc "Завдяки цьому ми змогли зустрітися, так?"
 
 # game/game/tomoe_events.rpy:2363
 translate ukrainian tomoe_eventsiete_1f8d9084_1:
@@ -6531,37 +6531,37 @@ translate ukrainian tomoe_eventsiete_1f8d9084_1:
 translate ukrainian tomoe_eventsiete_72c811f7:
 
     # to "Stop talking nonsense!"
-    to "Stop talking nonsense!"
+    to "Припини зі своїми дурощами!"
 
 # game/game/tomoe_events.rpy:2367
 translate ukrainian tomoe_eventsiete_c2d3bfd5:
 
     # to "Save that for the others, I am the village shopkeeper, [mc]~"
-    to "Save that for the others, I am the village shopkeeper, [mc]~"
+    to "Збережи їх для інших, я лише сільська крамарка, [name_form('voc')]~"
 
 # game/game/tomoe_events.rpy:2368
 translate ukrainian tomoe_eventsiete_90577dc3:
 
     # mc "Why do you do that?"
-    mc "Why do you do that?"
+    mc "Чому ти так робиш?"
 
 # game/game/tomoe_events.rpy:2370
 translate ukrainian tomoe_eventsiete_d721e8a0:
 
     # to "Eh? {w}What?"
-    to "Eh? {w}What?"
+    to "Е? {w}Що?"
 
 # game/game/tomoe_events.rpy:2371
 translate ukrainian tomoe_eventsiete_1adc3bcf:
 
     # mc "Talking about yourself as if you were less than others."
-    mc "Talking about yourself as if you were less than others."
+    mc "Постійно говориш про себе, ніби ти менш значуща, ніж інші."
 
 # game/game/tomoe_events.rpy:2372
 translate ukrainian tomoe_eventsiete_f475f514:
 
     # mc "You no longer go unnoticed, you are already part of my life."
-    mc "You no longer go unnoticed, you are already part of my life."
+    mc "Ти більше не будеш непримітною, адже вже стала частиною мого життя."
 
 # game/game/tomoe_events.rpy:2373
 translate ukrainian tomoe_eventsiete_1f8d9084_2:
@@ -6573,121 +6573,121 @@ translate ukrainian tomoe_eventsiete_1f8d9084_2:
 translate ukrainian tomoe_eventsiete_68c493da:
 
     # to "Hahaha, again with that, {w}thanks, I guess."
-    to "Hahaha, again with that, {w}thanks, I guess."
+    to "Хахаха, знову ти... {w}дякую, думаю."
 
 # game/game/tomoe_events.rpy:2377
 translate ukrainian tomoe_eventsiete_2c846c72:
 
     # to "What a beautiful lake..."
-    to "What a beautiful lake..."
+    to "Яке гарне озеро..."
 
 # game/game/tomoe_events.rpy:2378
 translate ukrainian tomoe_eventsiete_38b5e631:
 
     # mc "Oh, yeah."
-    mc "Oh, yeah."
+    mc "О, так."
 
 # game/game/tomoe_events.rpy:2380
 translate ukrainian tomoe_eventsiete_3a8f3711:
 
     # to ".......!"
-    to ".......!"
+    to "......!"
 
 # game/game/tomoe_events.rpy:2381
 translate ukrainian tomoe_eventsiete_e921a324:
 
     # mc "The moonlight illuminates this area perfectly."
-    mc "The moonlight illuminates this area perfectly."
+    mc "Місячне сяйво ідеально охоплює все довкола."
 
 # game/game/tomoe_events.rpy:2382
 translate ukrainian tomoe_eventsiete_f8567131:
 
     # mc "Now you are looking at the place where I get all those fish I sell you."
-    mc "Now you are looking at the place where I get all those fish I sell you."
+    mc "Тепер ти бачиш місце, де я ловлю всю ту рибу, яку тобі продаю."
 
 # game/game/tomoe_events.rpy:2384
 translate ukrainian tomoe_eventsiete_35ea775f:
 
     # mc "Tomoe? All good?"
-    mc "Tomoe? All good?"
+    mc "Томое? Щось трапилося?"
 
 # game/game/tomoe_events.rpy:2385
 translate ukrainian tomoe_eventsiete_c5ce97e3:
 
     # to "S-Sure, I was just enjoying the breeze..."
-    to "S-Sure, I was just enjoying the breeze..."
+    to "Н-Ні, просто насолоджувалася вітерцем..."
 
 # game/game/tomoe_events.rpy:2386
 translate ukrainian tomoe_eventsiete_9aceb526:
 
     # mc "Oh, you look cold, your ears are very red."
-    mc "Oh, you look cold, your ears are very red."
+    mc "Ох, здається, тобі холодно — твої вуха почервоніли."
 
 # game/game/tomoe_events.rpy:2387
 translate ukrainian tomoe_eventsiete_d6f655dc:
 
     # mc "Come, {w}let's sit down."
-    mc "Come, {w}let's sit down."
+    mc "Ходімо, {w}присядемо."
 
 # game/game/tomoe_events.rpy:2389
 translate ukrainian tomoe_eventsiete_e10bc7cb:
 
     # to "... {w}{size=-7}Uhm..."
-    to "... {w}{size=-7}Uhm..."
+    to "... {w}{size=-7}Угм..."
 
 # game/game/tomoe_events.rpy:2391
 translate ukrainian tomoe_eventsiete_8c78c0a3:
 
     # mc "But you are right, the forest shows different charms depending on the day and the place."
-    mc "But you are right, the forest shows different charms depending on the day and the place."
+    mc "Але твоя правда: ліс відкриває різні грані своєї привабливості залежно від дня та місця."
 
 # game/game/tomoe_events.rpy:2392
 translate ukrainian tomoe_eventsiete_394ce43d:
 
     # to "And you come back to that subject? Hahaha~ {w}I find it more and more difficult to read you."
-    to "And you come back to that subject? Hahaha~ {w}I find it more and more difficult to read you."
+    to "І тепер ти вернувся до тієї теми? Хахаха~ {w}Мені стає все важче читати тебе."
 
 # game/game/tomoe_events.rpy:2393
 translate ukrainian tomoe_eventsiete_e8b46185:
 
     # mc "Oh, that's a good thing."
-    mc "Oh, that's a good thing."
+    mc "О, це добре."
 
 # game/game/tomoe_events.rpy:2395
 translate ukrainian tomoe_eventsiete_f597ec2f:
 
     # to "Dream, you won't be able to stop me from reading your face every time."
-    to "Dream, you won't be able to stop me from reading your face every time."
+    to "Мрій далі, ти не зможеш уникнути моїх здібностей постійно читати твоє обличчя."
 
 # game/game/tomoe_events.rpy:2396
 translate ukrainian tomoe_eventsiete_2e4cc890:
 
     # mc "I'm sure I've figured out how to stop you from using your ability on me."
-    mc "I'm sure I've figured out how to stop you from using your ability on me."
+    mc "Я впевнений, що вже знайшов спосіб, як не дати тобі застосувати свої чари на мені."
 
 # game/game/tomoe_events.rpy:2397
 translate ukrainian tomoe_eventsiete_592e977d:
 
     # to "Why do you say it like using a spell?"
-    to "Why do you say it like using a spell?"
+    to "Чому ти так сказав, ніби я користуюся магією?"
 
 # game/game/tomoe_events.rpy:2399
 translate ukrainian tomoe_eventsiete_3df93bf5:
 
     # to "Let's see... if I look at you now..."
-    to "Let's see... if I look at you now..."
+    to "Поглянемо... якщо я подивлюся зараз на тебе..."
 
 # game/game/tomoe_events.rpy:2401
 translate ukrainian tomoe_eventsiete_e3e9ef98:
 
     # to "... {size=-7}I can say that..."
-    to "... {size=-7}I can say that..."
+    to "... {size=-7}Я можу сказати..."
 
 # game/game/tomoe_events.rpy:2402
 translate ukrainian tomoe_eventsiete_03fb3e88:
 
     # mc "Mmm?"
-    mc "Mmm?"
+    mc "Ммм?"
 
 # game/game/tomoe_events.rpy:2403
 translate ukrainian tomoe_eventsiete_1f8d9084_3:
@@ -6699,13 +6699,13 @@ translate ukrainian tomoe_eventsiete_1f8d9084_3:
 translate ukrainian tomoe_eventsiete_d094d6eb:
 
     # to "Hey, {w}I'm a little cold..."
-    to "Hey, {w}I'm a little cold..."
+    to "Слухай, {w}мені трохи холодно..."
 
 # game/game/tomoe_events.rpy:2406
 translate ukrainian tomoe_eventsiete_383b5e0f:
 
     # mc "Oh, do you want to come back?"
-    mc "Oh, do you want to come back?"
+    mc "Ох, бажаєш повернутися додому?"
 
 # game/game/tomoe_events.rpy:2407
 translate ukrainian tomoe_eventsiete_1f8d9084_4:
@@ -6717,31 +6717,31 @@ translate ukrainian tomoe_eventsiete_1f8d9084_4:
 translate ukrainian tomoe_eventsiete_826789c9:
 
     # to "I want to be here a while longer."
-    to "I want to be here a while longer."
+    to "Я хочу ще трішки побути тут."
 
 # game/game/tomoe_events.rpy:2410
 translate ukrainian tomoe_eventsiete_cc89bc52:
 
     # to "Will you hug me?"
-    to "Will you hug me?"
+    to "Обнімеш мене?"
 
 # game/game/tomoe_events.rpy:2412
 translate ukrainian tomoe_eventsiete_aa8d2499:
 
     # mc "Oh? {w}Sure, I don't know why I thought you were the type that doesn't like hugs and stuff."
-    mc "Oh? {w}Sure, I don't know why I thought you were the type that doesn't like hugs and stuff."
+    mc "А? {w}Звісно. Навіть не знаю, чого в мене склалося враження, що ти із тих, кому не подобаються обійми та все таке."
 
 # game/game/tomoe_events.rpy:2413
 translate ukrainian tomoe_eventsiete_79de7289:
 
     # mc "Come here."
-    mc "Come here."
+    mc "Посунься ближче."
 
 # game/game/tomoe_events.rpy:2415
 translate ukrainian tomoe_eventsiete_c75583d4:
 
     # to "That's why you will never be able to do what I do~"
-    to "That's why you will never be able to do what I do~"
+    to "Саме тому в тебе ніколи не вийде робити те, що і я~"
 
 # game/game/tomoe_events.rpy:2416
 translate ukrainian tomoe_eventsiete_1f8d9084_5:
@@ -6753,43 +6753,43 @@ translate ukrainian tomoe_eventsiete_1f8d9084_5:
 translate ukrainian tomoe_eventsiete_2491c857:
 
     # to "You are having fun..."
-    to "You are having fun..."
+    to "Тобі весело..."
 
 # game/game/tomoe_events.rpy:2419
 translate ukrainian tomoe_eventsiete_1c6b7f2f:
 
     # mc "Hahaha right, {w}you read my face."
-    mc "Hahaha right, {w}you read my face."
+    mc "Хахаха, правильно, {w}знову прочитала."
 
 # game/game/tomoe_events.rpy:2420
 translate ukrainian tomoe_eventsiete_42a566d4:
 
     # mc "I wish I could do that, {w}maybe it would be easier for me to avoid problems."
-    mc "I wish I could do that, {w}maybe it would be easier for me to avoid problems."
+    mc "Хотів би я теж вміти так, {w}можливо, тоді б мені було легше оминати проблеми."
 
 # game/game/tomoe_events.rpy:2422
 translate ukrainian tomoe_eventsiete_e9a17293:
 
     # to "It's better if you can't do it, you'll realize how many fake people are out there."
-    to "It's better if you can't do it, you'll realize how many fake people are out there."
+    to "Краще цього не вміти, інакше зрозумієш, скільки у світі фальшивих людей."
 
 # game/game/tomoe_events.rpy:2423
 translate ukrainian tomoe_eventsiete_ecff431b:
 
     # to "Then you won't want to get close to anyone because you know they will be just like everyone else."
-    to "Then you won't want to get close to anyone because you know they will be just like everyone else."
+    to "А потім не захочеш ні з ким зближатися тому, що знатимеш: вони такі ж, як і всі."
 
 # game/game/tomoe_events.rpy:2424
 translate ukrainian tomoe_eventsiete_fe915ca9:
 
     # mc "Maybe you are right..."
-    mc "Maybe you are right..."
+    mc "Мабуть, твоя правда..."
 
 # game/game/tomoe_events.rpy:2425
 translate ukrainian tomoe_eventsiete_2c4fe802:
 
     # mc "Good thing I passed your test."
-    mc "Good thing I passed your test."
+    mc "Добре, що я пройшов твою перевірку."
 
 # game/game/tomoe_events.rpy:2426
 translate ukrainian tomoe_eventsiete_1f8d9084_6:
@@ -6801,79 +6801,79 @@ translate ukrainian tomoe_eventsiete_1f8d9084_6:
 translate ukrainian tomoe_eventsiete_e9c2688d:
 
     # to "Sorry."
-    to "Sorry."
+    to "Пробач."
 
 # game/game/tomoe_events.rpy:2428
 translate ukrainian tomoe_eventsiete_03fb3e88_1:
 
     # mc "Mmm?"
-    mc "Mmm?"
+    mc "Ммм?"
 
 # game/game/tomoe_events.rpy:2430
 translate ukrainian tomoe_eventsiete_551f262f:
 
     # to "I thought you were someone who was good at hiding his true intentions..."
-    to "I thought you were someone who was good at hiding his true intentions..."
+    to "Я гадала, що ти був тим, хто дуже добре вміє ховати справжні наміри..."
 
 # game/game/tomoe_events.rpy:2431
 translate ukrainian tomoe_eventsiete_6f64862c:
 
     # to "But seeing you come into my store like you promised and not stay satiating your huge penis with the other girls..."
-    to "But seeing you come into my store like you promised and not stay satiating your huge penis with the other girls..."
+    to "Але коли я побачила, як ти, стримавши обіцянку, заходиш до моєї крамнички, а не залишаєшся там, щоб наситити свій величезний член іншими дівчатами..."
 
 # game/game/tomoe_events.rpy:2432
 translate ukrainian tomoe_eventsiete_6a84803a:
 
     # mc "{size=-8}Eh-"
-    mc "{size=-8}Eh-"
+    mc "{size=-8}Ем-"
 
 # game/game/tomoe_events.rpy:2434
 translate ukrainian tomoe_eventsiete_0518a69a:
 
     # to "I admit, made me a little happy."
-    to "I admit, made me a little happy."
+    to "Мушу визнати, це мене трохи втішило."
 
 # game/game/tomoe_events.rpy:2435
 translate ukrainian tomoe_eventsiete_054c5ee0:
 
     # mc "I see."
-    mc "I see."
+    mc "Ясно."
 
 # game/game/tomoe_events.rpy:2436
 translate ukrainian tomoe_eventsiete_eb647d81:
 
     # to "But that doesn't change the fact that you're always thinking about erotic things."
-    to "But that doesn't change the fact that you're always thinking about erotic things."
+    to "Але це не змінює того, що ти постійно думаєш про різні еротичні речі."
 
 # game/game/tomoe_events.rpy:2437
 translate ukrainian tomoe_eventsiete_f11161d0:
 
     # mc "I-I see..."
-    mc "I-I see..."
+    mc "Я-Ясно..."
 
 # game/game/tomoe_events.rpy:2439
 translate ukrainian tomoe_eventsiete_08f2daba_1:
 
     # to "Hahahaha~"
-    to "Hahahaha~"
+    to "Хахахаха~"
 
 # game/game/tomoe_events.rpy:2440
 translate ukrainian tomoe_eventsiete_b064495d:
 
     # to "Crap, {w}now you have the facility to break my heart, congratulations."
-    to "Crap, {w}now you have the facility to break my heart, congratulations."
+    to "Дідько, {w}тепер ти запросто можеш ранити моє серце, вітаю."
 
 # game/game/tomoe_events.rpy:2441
 translate ukrainian tomoe_eventsiete_b1eb4729:
 
     # mc "Congratulations, I will never do it."
-    mc "Congratulations, I will never do it."
+    mc "Тоді і я тебе вітаю — я цього ніколи не зроблю."
 
 # game/game/tomoe_events.rpy:2443
 translate ukrainian tomoe_eventsiete_6cc6eff4:
 
     # to "You mean the only thing you'll break is my hymen when you stick that abnormal thing you have for a penis in me?"
-    to "You mean the only thing you'll break is my hymen when you stick that abnormal thing you have for a penis in me?"
+    to "Ти хотів сказати, що єдиною раною буде моя дівоча пліва, коли ти сунеш туди ту ненормальну штуковину, яка в тебе замість члена?"
 
 # game/game/tomoe_events.rpy:2444
 translate ukrainian tomoe_eventsiete_2b35b6fe_2:
@@ -6885,43 +6885,43 @@ translate ukrainian tomoe_eventsiete_2b35b6fe_2:
 translate ukrainian tomoe_eventsiete_e701d12f:
 
     # mc "W-What?!"
-    mc "W-What?!" with hpunch
+    mc "Щ-Що?!" with hpunch
 
 # game/game/tomoe_events.rpy:2447
 translate ukrainian tomoe_eventsiete_e0664cbb:
 
     # to "Hahahahaha~{image=corazon}"
-    to "Hahahahaha~{image=corazon}"
+    to "Хахахахаха~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2449
 translate ukrainian tomoe_eventsiete_de8d9f0e:
 
     # to "Let's go back! {w}I got very sleepy."
-    to "Let's go back! {w}I got very sleepy."
+    to "Ходімо вже назад! {w}Мені сильно хочеться спати."
 
 # game/game/tomoe_events.rpy:2450
 translate ukrainian tomoe_eventsiete_e4be6021:
 
     # mc "Sigh*"
-    mc "Sigh*"
+    mc "{i}*Хааах*{/i}"
 
 # game/game/tomoe_events.rpy:2451
 translate ukrainian tomoe_eventsiete_d7de8abb:
 
     # mc "Ok... {w}I'm right behind you."
-    mc "Ok... {w}I'm right behind you."
+    mc "Гаразд... {w}Я за тобою."
 
 # game/game/tomoe_events.rpy:2453
 translate ukrainian tomoe_eventsiete_4c245e9b:
 
     # to "It was a nice walk~"
-    to "It was a nice walk~"
+    to "Прогулянка була чудовою~"
 
 # game/game/tomoe_events.rpy:2454
 translate ukrainian tomoe_eventsiete_08f2daba_2:
 
     # to "Hahahaha~"
-    to "Hahahaha~"
+    to "Хахахаха~"
 
 # game/game/tomoe_events.rpy:2461
 translate ukrainian tomoe_eventsiete_7421dcf4:
@@ -6933,79 +6933,79 @@ translate ukrainian tomoe_eventsiete_7421dcf4:
 translate ukrainian tomoe_eventsiete_b0b6aa71:
 
     # mc "Don't you feel that the moon is shining brighter than usual?"
-    mc "Don't you feel that the moon is shining brighter than usual?"
+    mc "Тобі не здається, що місяць сяє сильніше, ніж зазвичай?"
 
 # game/game/tomoe_events.rpy:2464
 translate ukrainian tomoe_eventsiete_3fc1b6a9:
 
     # to "Not at all."
-    to "Not at all."
+    to "Зовсім ні."
 
 # game/game/tomoe_events.rpy:2473
 translate ukrainian tomoe_eventocho_427aa641:
 
     # to "You are just in time!"
-    to "You are just in time!" with vpunch
+    to "Ти якраз вчасно!" with vpunch
 
 # game/game/tomoe_events.rpy:2474
 translate ukrainian tomoe_eventocho_fd6b042f:
 
     # mc "Did I win something?"
-    mc "Did I win something?"
+    mc "Я щось виграв?"
 
 # game/game/tomoe_events.rpy:2475
 translate ukrainian tomoe_eventocho_ef4eca5c:
 
     # to "Yes! {w}Something completely free."
-    to "Yes! {w}Something completely free."
+    to "Так! {w}Дещо абсолютно безоплатно."
 
 # game/game/tomoe_events.rpy:2476
 translate ukrainian tomoe_eventocho_ba0f0adf:
 
     # mc "Ooh, and what is it?"
-    mc "Ooh, and what is it?"
+    mc "Ооо, і що ж це?"
 
 # game/game/tomoe_events.rpy:2478
 translate ukrainian tomoe_eventocho_29e06479:
 
     # to "Nothing more and nothing less than..."
-    to "Nothing more and nothing less than..."
+    to "Не більше й не менше, як..."
 
 # game/game/tomoe_events.rpy:2479
 translate ukrainian tomoe_eventocho_2dbe167c:
 
     # mc "Yees!?"
-    mc "Yees!?" with hpunch
+    mc "Таак!?" with hpunch
 
 # game/game/tomoe_events.rpy:2481
 translate ukrainian tomoe_eventocho_f5eacdc2:
 
     # to "Help me close the store!"
-    to "Help me close the store!" with hpunch
+    to "Допомогти мені закрити крамничку!" with hpunch
 
 # game/game/tomoe_events.rpy:2482
 translate ukrainian tomoe_eventocho_c877ba38:
 
     # mc "Yees!-"
-    mc "Yees!-" with vpunch
+    mc "Таак!-" with vpunch
 
 # game/game/tomoe_events.rpy:2484
 translate ukrainian tomoe_eventocho_e85ea320:
 
     # mc "Wait what?"
-    mc "Wait what?"
+    mc "Стривай, що?"
 
 # game/game/tomoe_events.rpy:2485
 translate ukrainian tomoe_eventocho_34deba07:
 
     # to "Applause!"
-    to "Applause!"
+    to "Оплески!"
 
 # game/game/tomoe_events.rpy:2486
 translate ukrainian tomoe_eventocho_f135ca36:
 
     # to "Well, {w}start by closing the doors please."
-    to "Well, {w}start by closing the doors please."
+    to "Ну, {w}для початку, зачини, будь ласка, двері."
 
 # game/game/tomoe_events.rpy:2487
 translate ukrainian tomoe_eventocho_2b35b6fe:
@@ -7017,37 +7017,37 @@ translate ukrainian tomoe_eventocho_2b35b6fe:
 translate ukrainian tomoe_eventocho_bee5c51a:
 
     # mc "I'm no longer treated as a customer as far as I can see..."
-    mc "I'm no longer treated as a customer as far as I can see..."
+    mc "Бачу, за клієнта мене тут уже не сприймають..."
 
 # game/game/tomoe_events.rpy:2491
 translate ukrainian tomoe_eventocho_31bd888d:
 
     # to "Friends should help each other, {w}right?"
-    to "Friends should help each other, {w}right?"
+    to "Друзі мають допомагати одне одному, {w}правильно?"
 
 # game/game/tomoe_events.rpy:2493
 translate ukrainian tomoe_eventocho_8ce533bb:
 
     # mc "AGh!"
-    mc "AGh!" with hpunch
+    mc "{i}АГх!{/i}" with hpunch
 
 # game/game/tomoe_events.rpy:2494
 translate ukrainian tomoe_eventocho_60a52150:
 
     # to "What happened?!"
-    to "What happened?!"
+    to "Що трапилося?!"
 
 # game/game/tomoe_events.rpy:2496
 translate ukrainian tomoe_eventocho_eead72ba:
 
     # to "[mc]!?"
-    to "[mc]!?" with vpunch
+    to "[name_form('voc')]!?" with vpunch
 
 # game/game/tomoe_events.rpy:2497
 translate ukrainian tomoe_eventocho_adb4fa24:
 
     # mc "Did you just say... {w}f-friend?"
-    mc "Did you just say... {w}f-friend?"
+    mc "Ти щойно сказала... {w}«д-друзі»?"
 
 # game/game/tomoe_events.rpy:2498
 translate ukrainian tomoe_eventocho_1f8d9084:
@@ -7059,67 +7059,67 @@ translate ukrainian tomoe_eventocho_1f8d9084:
 translate ukrainian tomoe_eventocho_51483747:
 
     # to "Don't scare me like that."
-    to "Don't scare me like that."
+    to "Не лякай мене так."
 
 # game/game/tomoe_events.rpy:2501
 translate ukrainian tomoe_eventocho_1f5b224d:
 
     # mc "Hahaha."
-    mc "Hahaha."
+    mc "Хахаха."
 
 # game/game/tomoe_events.rpy:2503
 translate ukrainian tomoe_eventocho_e968e455:
 
     # t "Although we have only talked a little."
-    t "Although we have only talked a little."
+    t "Хоч ми лише трохи поспілкувалися."
 
 # game/game/tomoe_events.rpy:2504
 translate ukrainian tomoe_eventocho_c624e452:
 
     # t "Tomoe no longer shows that shopkeeper image she always has."
-    t "Tomoe no longer shows that shopkeeper image she always has."
+    t "Томое більше не демонструє свій звичний образ крамарки."
 
 # game/game/tomoe_events.rpy:2506
 translate ukrainian tomoe_eventocho_83f1856f:
 
     # to "You know? {w}Well, I know you can tell by the look on your face."
-    to "You know? {w}Well, I know you can tell by the look on your face."
+    to "Знаєш? {w}А втім, по твоєму обличчю й так видно, що ти це помітив."
 
 # game/game/tomoe_events.rpy:2507
 translate ukrainian tomoe_eventocho_ea94a796:
 
     # to "I think I got bored of being a background character."
-    to "I think I got bored of being a background character."
+    to "Гадаю, мені набридло бути фоновим персонажем."
 
 # game/game/tomoe_events.rpy:2508
 translate ukrainian tomoe_eventocho_fb2e5377:
 
     # mc "Eh?"
-    mc "Eh?"
+    mc "Е?"
 
 # game/game/tomoe_events.rpy:2510
 translate ukrainian tomoe_eventocho_88be05c2:
 
     # to "I mean, I know you're surrounded by pretty girls, and you'll just add me to the pile, but, {w}I'm the one who decides that."
-    to "I mean, I know you're surrounded by pretty girls, and you'll just add me to the pile, but, {w}I'm the one who decides that."
+    to "Тобто, я знаю, що ти оточений гарними дівчатами й просто додаси мене до колекції, але {w}мені вже це вирішувати."
 
 # game/game/tomoe_events.rpy:2511
 translate ukrainian tomoe_eventocho_66dce30f:
 
     # mc "Ah?"
-    mc "Ah?"
+    mc "А?"
 
 # game/game/tomoe_events.rpy:2513
 translate ukrainian tomoe_eventocho_6e3605e7:
 
     # to "What I want to say is, {w}if I do nothing, nothing will change."
-    to "What I want to say is, {w}if I do nothing, nothing will change."
+    to "Я просто хочу сказати, що {w}якщо я нічого не робитиму, то нічого й не зміниться."
 
 # game/game/tomoe_events.rpy:2514
 translate ukrainian tomoe_eventocho_6200f607:
 
     # to "So I will do my best."
-    to "So I will do my best."
+    to "Тож я викладусь на повну."
 
 # game/game/tomoe_events.rpy:2515
 translate ukrainian tomoe_eventocho_2b35b6fe_1:
@@ -7131,25 +7131,25 @@ translate ukrainian tomoe_eventocho_2b35b6fe_1:
 translate ukrainian tomoe_eventocho_b35eee51:
 
     # mc "Uh?"
-    mc "Uh?"
+    mc "Ух?"
 
 # game/game/tomoe_events.rpy:2518
 translate ukrainian tomoe_eventocho_d47f3b5c:
 
     # to "Get up now! This place won't close itself."
-    to "Get up now! This place won't close itself." with hpunch
+    to "Підводься! Ця крамничка сама себе не зачинить." with hpunch
 
 # game/game/tomoe_events.rpy:2519
 translate ukrainian tomoe_eventocho_5c7755d1:
 
     # mc "Ah, you were serious..."
-    mc "Ah, you were serious..."
+    mc "Ах, то ти це казала серйозно..."
 
 # game/game/tomoe_events.rpy:2520
 translate ukrainian tomoe_eventocho_aa44099d:
 
     # to "Of course, as I always am!"
-    to "Of course, as I always am!"
+    to "Звісно, я завжди серйозна!"
 
 # game/game/tomoe_events.rpy:2521
 translate ukrainian tomoe_eventocho_2b35b6fe_2:
@@ -7161,91 +7161,91 @@ translate ukrainian tomoe_eventocho_2b35b6fe_2:
 translate ukrainian tomoe_eventocho_037e47da:
 
     # to "Anything to say?"
-    to "Anything to say?"
+    to "Є що сказати?"
 
 # game/game/tomoe_events.rpy:2523
 translate ukrainian tomoe_eventocho_041b10fb:
 
     # mc "No ma'am!"
-    mc "No ma'am!" with hpunch
+    mc "Ні, пані!" with hpunch
 
 # game/game/tomoe_events.rpy:2524
 translate ukrainian tomoe_eventocho_e529d3d7:
 
     # to "Hahaha, pass me that fruit~{image=corazon}"
-    to "Hahaha, pass me that fruit~{image=corazon}"
+    to "Хахаха, подай мені той фрукт~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2535
 translate ukrainian tomoe_eventocho_6ebd0da7:
 
     # mc "So, I help you here, and earn a cup of water while you eat pudding?"
-    mc "So, I help you here, and earn a cup of water while you eat pudding?"
+    mc "Отже, я тобі тут допоміг та отримав чашку води, поки ти їси пудинг?"
 
 # game/game/tomoe_events.rpy:2536
 translate ukrainian tomoe_eventocho_26469d4b:
 
     # to "Hmm..."
-    to "Hmm..."
+    to "Гмм..."
 
 # game/game/tomoe_events.rpy:2538
 translate ukrainian tomoe_eventocho_6b0f3c2c:
 
     # to "Of course, {w}we both gain something, don't we?"
-    to "Of course, {w}we both gain something, don't we?"
+    to "Звісно, {w}ми обидва щось отримали, хіба ні?"
 
 # game/game/tomoe_events.rpy:2539
 translate ukrainian tomoe_eventocho_b6db00c3:
 
     # mc "Sigh* {w}At least it's better than nothing."
-    mc "Sigh* {w}At least it's better than nothing."
+    mc "{i}*Хааах*{/i} {w}Принаймні краще, ніж нічого."
 
 # game/game/tomoe_events.rpy:2540
 translate ukrainian tomoe_eventocho_ae60d740:
 
     # to "Good~ {w}always looking at the bright side of things."
-    to "Good~ {w}always looking at the bright side of things."
+    to "Молодець~ {w}завжди шукаєш позитивну сторону."
 
 # game/game/tomoe_events.rpy:2542
 translate ukrainian tomoe_eventocho_134a6def:
 
     # mc "When you said you were going to show me something, what did you mean that time?"
-    mc "When you said you were going to show me something, what did you mean that time?"
+    mc "То коли ти казала, що хотіла мені дещо показати, про що була мова?"
 
 # game/game/tomoe_events.rpy:2543
 translate ukrainian tomoe_eventocho_1973457b:
 
     # to "Did you really just remember when you fucked my mouth?"
-    to "Did you really just remember when you fucked my mouth?"
+    to "Ти справді щойно згадав, як трахнув мій рот?"
 
 # game/game/tomoe_events.rpy:2544
 translate ukrainian tomoe_eventocho_87e2466e:
 
     # mc ".... {w}No..."
-    mc ".... {w}No..."
+    mc "... {w}Ні..."
 
 # game/game/tomoe_events.rpy:2546
 translate ukrainian tomoe_eventocho_f5bbeb1e:
 
     # to "Hahaha~ liar!"
-    to "Hahaha~ liar!" with hpunch
+    to "Хахаха~ брехун!" with hpunch
 
 # game/game/tomoe_events.rpy:2547
 translate ukrainian tomoe_eventocho_aaa5af64:
 
     # to "Well, basically I've already shown you several times."
-    to "Well, basically I've already shown you several times."
+    to "Ну, власне, я вже кілька разів тобі це показувала."
 
 # game/game/tomoe_events.rpy:2548
 translate ukrainian tomoe_eventocho_fb2e5377_1:
 
     # mc "Eh?"
-    mc "Eh?"
+    mc "Е?"
 
 # game/game/tomoe_events.rpy:2550
 translate ukrainian tomoe_eventocho_4cae9aa2:
 
     # to "What? {w}You don't like to see how I preserve the food?"
-    to "What? {w}You don't like to see how I preserve the food?"
+    to "Що? {w}Тобі не подобається дивитися, як я зберігаю їжу?"
 
 # game/game/tomoe_events.rpy:2551
 translate ukrainian tomoe_eventocho_2b35b6fe_3:
@@ -7257,175 +7257,175 @@ translate ukrainian tomoe_eventocho_2b35b6fe_3:
 translate ukrainian tomoe_eventocho_7dfcc436:
 
     # mc "{size=-8}Oooh..."
-    mc "{size=-8}Oooh..."
+    mc "{size=-8}Ооох..."
 
 # game/game/tomoe_events.rpy:2553
 translate ukrainian tomoe_eventocho_e1a421b4:
 
     # to "Yep."
-    to "Yep."
+    to "Ага."
 
 # game/game/tomoe_events.rpy:2554
 translate ukrainian tomoe_eventocho_655a6cc5:
 
     # to "Well, {w}if you don't find that interesting, I don't know what else to tell you."
-    to "Well, {w}if you don't find that interesting, I don't know what else to tell you."
+    to "Ну, {w}якщо тобі це не цікаво, я більше не знаю, що ще тобі розповісти."
 
 # game/game/tomoe_events.rpy:2555
 translate ukrainian tomoe_eventocho_b7714c65:
 
     # mc "Hmm... your scar."
-    mc "Hmm... your scar."
+    mc "Гмм... твій шрам."
 
 # game/game/tomoe_events.rpy:2557
 translate ukrainian tomoe_eventocho_7635f7e4:
 
     # to "Hmm?"
-    to "Hmm?"
+    to "Гмм?"
 
 # game/game/tomoe_events.rpy:2558
 translate ukrainian tomoe_eventocho_2d5e8f5a:
 
     # to "Do you really think it will be something interesting?"
-    to "Do you really think it will be something interesting?"
+    to "Ти справді гадаєш, що це цікаво?"
 
 # game/game/tomoe_events.rpy:2559
 translate ukrainian tomoe_eventocho_a8f72e07:
 
     # mc "I have learned that every scar has a story."
-    mc "I have learned that every scar has a story."
+    mc "Я дізнався, що за кожним шрамом стоїть своя історія."
 
 # game/game/tomoe_events.rpy:2560
 translate ukrainian tomoe_eventocho_d91efabb:
 
     # to "Mmm..."
-    to "Mmm..."
+    to "Ммм..."
 
 # game/game/tomoe_events.rpy:2562
 translate ukrainian tomoe_eventocho_f5fe80f6:
 
     # to "Okay~ only because you helped me in exchange for a sad cup of water."
-    to "Okay~ only because you helped me in exchange for a sad cup of water."
+    to "Гаразд~ лише тому, що ти допоміг мені в обмін на дрібненьку чашку води."
 
 # game/game/tomoe_events.rpy:2563
 translate ukrainian tomoe_eventocho_5776efb2:
 
     # mc "Oi..."
-    mc "Oi..."
+    mc "Гей..."
 
 # game/game/tomoe_events.rpy:2565
 translate ukrainian tomoe_eventocho_d6f4e512:
 
     # to "But first I want to hear what you think about what happened to me."
-    to "But first I want to hear what you think about what happened to me."
+    to "Але спершу я б хотіла почути твою думку, що зі мною трапилося."
 
 # game/game/tomoe_events.rpy:2566
 translate ukrainian tomoe_eventocho_7d657075:
 
     # mc "W-What I think...?"
-    mc "W-What I think...?"
+    mc "М-Мою думку...?"
 
 # game/game/tomoe_events.rpy:2567
 translate ukrainian tomoe_eventocho_577f33b3:
 
     # mc "Mmm..."
-    mc "Mmm..."
+    mc "Ммм..."
 
 # game/game/tomoe_events.rpy:2568
 translate ukrainian tomoe_eventocho_f2712010:
 
     # t "With all the things Tomoe has told me so far...."
-    t "With all the things Tomoe has told me so far...."
+    t "З усього, що Томое мені розповідала раніше..."
 
 # game/game/tomoe_events.rpy:2570
 translate ukrainian tomoe_eventocho_d31dee40:
 
     # mc "A fight against a... {w}duck?"
-    mc "A fight against a... {w}duck?"
+    mc "Битва проти... {w}качки?"
 
 # game/game/tomoe_events.rpy:2571
 translate ukrainian tomoe_eventocho_6c046a2e:
 
     # to "I knew you would say tha-"
-    to "I knew you would say tha-"
+    to "Знала, що ти так ска-"
 
 # game/game/tomoe_events.rpy:2573
 translate ukrainian tomoe_eventocho_c2b93fb8:
 
     # to "Eeh?"
-    to "Eeh?"
+    to "Еех?"
 
 # game/game/tomoe_events.rpy:2574
 translate ukrainian tomoe_eventocho_58ae4ed7:
 
     # mc "Hahahaha."
-    mc "Hahahaha." with vpunch
+    mc "Хахахаха." with vpunch
 
 # game/game/tomoe_events.rpy:2576
 translate ukrainian tomoe_eventocho_94ea5b68:
 
     # to "Okay, I wasn't expecting that hahaha~"
-    to "Okay, I wasn't expecting that hahaha~"
+    to "Гаразд, цього я не очікувала, хахаха~"
 
 # game/game/tomoe_events.rpy:2577
 translate ukrainian tomoe_eventocho_0b2d78bc:
 
     # to "But yes, it has to do with hunters, {w}which is what you wanted to say."
-    to "But yes, it has to do with hunters, {w}which is what you wanted to say."
+    to "Але так, це стосується мисливців, {w}про яких ти хотів сказати."
 
 # game/game/tomoe_events.rpy:2579
 translate ukrainian tomoe_eventocho_0a43b08a:
 
     # mc "One of them did that to you?"
-    mc "One of them did that to you?"
+    mc "Це один з них таке зробив?"
 
 # game/game/tomoe_events.rpy:2580
 translate ukrainian tomoe_eventocho_352c6fd2:
 
     # to "Wow, {w}easy avenger, don't make that face."
-    to "Wow, {w}easy avenger, don't make that face."
+    to "Воу, {w}легше, меснику, не роби такий грізний вираз."
 
 # game/game/tomoe_events.rpy:2581
 translate ukrainian tomoe_eventocho_2445d9e7:
 
     # to "Not exactly."
-    to "Not exactly."
+    to "Не зовсім."
 
 # game/game/tomoe_events.rpy:2583
 translate ukrainian tomoe_eventocho_fb7283ac:
 
     # to "{size=-8}I did this to myself."
-    to "{size=-8}I did this to myself."
+    to "{size=-8}Я сама це зробила."
 
 # game/game/tomoe_events.rpy:2584
 translate ukrainian tomoe_eventocho_db8df50e:
 
     # mc "What? {w}Why?"
-    mc "What? {w}Why?"
+    mc "Що? {w}Чому?"
 
 # game/game/tomoe_events.rpy:2585
 translate ukrainian tomoe_eventocho_5bed69d8:
 
     # to "I was bored of putting my family in danger just because I was a rare elf."
-    to "I was bored of putting my family in danger just because I was a rare elf."
+    to "Мені набридло наражати свою родину на небезпеку лише тому, що я — рідкісна ельфійка."
 
 # game/game/tomoe_events.rpy:2587
 translate ukrainian tomoe_eventocho_9ff6f8e2:
 
     # to "I thought that if they saw me in bad shape and with a lot of scars, they would stay away."
-    to "I thought that if they saw me in bad shape and with a lot of scars, they would stay away."
+    to "Гадала, якщо вони мене побачать в поганій формі з купою шрамів, то втратять цікавість."
 
 # game/game/tomoe_events.rpy:2588
 translate ukrainian tomoe_eventocho_6740e014:
 
     # to "You know, {w}like rotten fruit that nobody buys."
-    to "You know, {w}like rotten fruit that nobody buys."
+    to "Розумієш, {w}ніби гнилий фрукт, який ніхто не купує."
 
 # game/game/tomoe_events.rpy:2590
 translate ukrainian tomoe_eventocho_d2eeb769:
 
     # to "That's why I told you it was stupid."
-    to "That's why I told you it was stupid."
+    to "Тому я і казала, що це дурниця."
 
 # game/game/tomoe_events.rpy:2591
 translate ukrainian tomoe_eventocho_2b35b6fe_4:
@@ -7437,43 +7437,43 @@ translate ukrainian tomoe_eventocho_2b35b6fe_4:
 translate ukrainian tomoe_eventocho_a7bcf340:
 
     # mc "I see..."
-    mc "I see..."
+    mc "Ясно..."
 
 # game/game/tomoe_events.rpy:2594
 translate ukrainian tomoe_eventocho_3843e74e:
 
     # to "Hahaha~"
-    to "Hahaha~" with vpunch
+    to "Хахаха~" with vpunch
 
 # game/game/tomoe_events.rpy:2595
 translate ukrainian tomoe_eventocho_6a618a27:
 
     # mc "Mmm? What happened?"
-    mc "Mmm? What happened?"
+    mc "Ммм? Що таке?"
 
 # game/game/tomoe_events.rpy:2596
 translate ukrainian tomoe_eventocho_13427d72:
 
     # to "Nothing, nothing."
-    to "Nothing, nothing."
+    to "Нічого, нічого."
 
 # game/game/tomoe_events.rpy:2597
 translate ukrainian tomoe_eventocho_e0a31970:
 
     # to "I'm glad you didn't say something like \"I feel sorry for you\" or try to encourage me."
-    to "I'm glad you didn't say something like \"I feel sorry for you\" or try to encourage me."
+    to "Я рада, що ти не почав казати щось на кшталт: «Мені дуже прикро за тебе», або намагався мене підбадьорити."
 
 # game/game/tomoe_events.rpy:2598
 translate ukrainian tomoe_eventocho_36420370:
 
     # mc "I see, {w}did it hurt?"
-    mc "I see, {w}did it hurt?"
+    mc "Ясно. {w}Він болить?"
 
 # game/game/tomoe_events.rpy:2600
 translate ukrainian tomoe_eventocho_a613d1ff:
 
     # to "Like hell."
-    to "Like hell."
+    to "До біса болить."
 
 # game/game/tomoe_events.rpy:2601
 translate ukrainian tomoe_eventocho_2b35b6fe_5:
@@ -7485,55 +7485,55 @@ translate ukrainian tomoe_eventocho_2b35b6fe_5:
 translate ukrainian tomoe_eventocho_1ca9ee9c:
 
     # to "Hahahaha~"
-    to "Hahahaha~" (multiple=2)
+    to "Хахахаха~" (multiple=2)
 
 # game/game/tomoe_events.rpy:2605
 translate ukrainian tomoe_eventocho_53eec725:
 
     # mc "Hahaha."
-    mc "Hahaha." (multiple=2)
+    mc "Хахаха." (multiple=2)
 
 # game/game/tomoe_events.rpy:2610
 translate ukrainian tomoe_gal2_db5a32f5:
 
     # to "Okay~ {w}Store closed, pudding on the body and pleasant conversation."
-    to "Okay~ {w}Store closed, pudding on the body and pleasant conversation."
+    to "Гаразд~ {w}Крамничка зачинена, пудинг з'їдено, і приємну розмову проведено."
 
 # game/game/tomoe_events.rpy:2611
 translate ukrainian tomoe_gal2_bec92996:
 
     # to "It is getting late, {w}time to act."
-    to "It is getting late, {w}time to act."
+    to "Уже сутеніє, {w}час діяти."
 
 # game/game/tomoe_events.rpy:2612
 translate ukrainian tomoe_gal2_77b01b70:
 
     # mc "Oh, you are right, do you want me to go?"
-    mc "Oh, you are right, do you want me to go?"
+    mc "О, твоя правда. Хочеш, щоб я вже пішов?"
 
 # game/game/tomoe_events.rpy:2617
 translate ukrainian tomoe_gal2_289c6c4c:
 
     # to "Of course not, {w}how can I act if you are not here."
-    to "Of course not, {w}how can I act if you are not here."
+    to "Авжеж ні, {w}як я можу діяти, якщо ти не будеш тут."
 
 # game/game/tomoe_events.rpy:2618
 translate ukrainian tomoe_gal2_b24e1857:
 
     # mc "T-Tomoe?"
-    mc "T-Tomoe?"
+    mc "Т-Томое?"
 
 # game/game/tomoe_events.rpy:2619
 translate ukrainian tomoe_gal2_d3786442:
 
     # to "If you believe that this is a world where you can do whatever you want."
-    to "If you believe that this is a world where you can do whatever you want."
+    to "Якщо ти віриш, що це світ, де ти можеш робити що завгодно."
 
 # game/game/tomoe_events.rpy:2621
 translate ukrainian tomoe_gal2_ada5b132:
 
     # to "Then I can do it too and you can't complain, right?"
-    to "Then I can do it too and you can't complain, right?"
+    to "Тоді що заважає це зробити мені, і ти не скаржитимешся, правда?"
 
 # game/game/tomoe_events.rpy:2622
 translate ukrainian tomoe_gal2_2b35b6fe:
@@ -7545,283 +7545,283 @@ translate ukrainian tomoe_gal2_2b35b6fe:
 translate ukrainian tomoe_gal2_72e32a46:
 
     # to "That's what I thought."
-    to "That's what I thought."
+    to "Так я і думала."
 
 # game/game/tomoe_events.rpy:2625
 translate ukrainian tomoe_gal2_a319f236:
 
     # to "Come on, {w}will you take it out or are you waiting for me to do it?~"
-    to "Come on, {w}will you take it out or are you waiting for me to do it?~"
+    to "То що, {w}вже дістанеш його, чи ти чекаєш, аби я це зробила?~"
 
 # game/game/tomoe_events.rpy:2626
 translate ukrainian tomoe_gal2_e2c33b3e:
 
     # mc "E-Ehm... {w}now is when you tell me it will be for next time?"
-    mc "E-Ehm... {w}now is when you tell me it will be for next time?"
+    mc "Е-Еем... {w}і зараз ти мені скажеш: «Залишимо це на наступний раз»?"
 
 # game/game/tomoe_events.rpy:2628
 translate ukrainian tomoe_gal2_e2f5f1cb:
 
     # to "Hehehe~{image=corazon}"
-    to "Hehehe~{image=corazon}"
+    to "Хехехе~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2629
 translate ukrainian tomoe_gal2_c1dff962:
 
     # mc "Oh..."
-    mc "Oh..."
+    mc "Ох..."
 
 # game/game/tomoe_events.rpy:2630
 translate ukrainian tomoe_gal2_81e543c6:
 
     # to "With your face full of excitement, {w}I wouldn't do something like that."
-    to "With your face full of excitement, {w}I wouldn't do something like that."
+    to "Коли в тебе на обличчі стільки нетерпіння, {w}я б так не вчинила."
 
 # game/game/tomoe_events.rpy:2632
 translate ukrainian tomoe_gal2_b5c2c37f:
 
     # to "Just remember how inexperienced I am."
-    to "Just remember how inexperienced I am."
+    to "Тільки пам'ятай, яка я недосвідчена."
 
 # game/game/tomoe_events.rpy:2634
 translate ukrainian tomoe_gal2_3f47c3d9:
 
     # to "Have you thought about showing this thing in a museum? People would pay to see it."
-    to "Have you thought about showing this thing in a museum? People would pay to see it."
+    to "Не думав показувати цю штуковину в музеї? Люди б платили лише, щоб побачити її."
 
 # game/game/tomoe_events.rpy:2635
 translate ukrainian tomoe_gal2_a15d334c:
 
     # mc "Hey..."
-    mc "Hey..."
+    mc "Гей..."
 
 # game/game/tomoe_events.rpy:2637
 translate ukrainian tomoe_gal2_2a70b6ed:
 
     # to "I'm kidding, {w}but it sure is impressive."
-    to "I'm kidding, {w}but it sure is impressive."
+    to "Жартую, {w}але він справді неймовірний."
 
 # game/game/tomoe_events.rpy:2638
 translate ukrainian tomoe_gal2_da02c01d:
 
     # to "I hadn't been interested in looking at it closely until now..."
-    to "I hadn't been interested in looking at it closely until now..."
+    to "Досі в мене не виникало бажання уважно розглядати його..."
 
 # game/game/tomoe_events.rpy:2639
 translate ukrainian tomoe_gal2_994d55d0:
 
     # t "It feels strange to be watched so much... but I'm letting Tomoe do what she wants as I did when I used her mouth."
-    t "It feels strange to be watched so much... but I'm letting Tomoe do what she wants as I did when I used her mouth."
+    t "Якось дивно, коли на тебе так багато споглядають... але я дозволяю їй робити, що вона схоче, адже собі я вже дозволив з її ротом."
 
 # game/game/tomoe_events.rpy:2641
 translate ukrainian tomoe_gal2_ae009c5b:
 
     # to "You don't have anything to do afterwards, do you?"
-    to "You don't have anything to do afterwards, do you?"
+    to "У тебе ж немає планів після цього?"
 
 # game/game/tomoe_events.rpy:2642
 translate ukrainian tomoe_gal2_cc761816:
 
     # mc "No..."
-    mc "No..."
+    mc "Ні..."
 
 # game/game/tomoe_events.rpy:2643
 translate ukrainian tomoe_gal2_b8be6d2b:
 
     # to "Well, {w}then let me enjoy this, {w}strangely enough I'm getting hot just watching it."
-    to "Well, {w}then let me enjoy this, {w}strangely enough I'm getting hot just watching it."
+    to "Ну, {w}тоді дозволь мені насолодитися цим. {w}Досить дивно, але мені вже гаряче від одного погляду на нього."
 
 # game/game/tomoe_events.rpy:2645
 translate ukrainian tomoe_gal2_996cb22c:
 
     # mc "Hmm?!"
-    mc "Hmm?!"
+    mc "Гмм?!"
 
 # game/game/tomoe_events.rpy:2646
 translate ukrainian tomoe_gal2_350e2af5:
 
     # to "Slurp* {w}W-Why am I doing this?"
-    to "Slurp* {w}W-Why am I doing this?"
+    to "{i}*Сьорб*{/i} {w}Н-Навіщо я це роблю?"
 
 # game/game/tomoe_events.rpy:2647
 translate ukrainian tomoe_gal2_2228dafd:
 
     # to "I didn't plan to start licking this thing..."
-    to "I didn't plan to start licking this thing..."
+    to "У мої плани не входило лизати його..."
 
 # game/game/tomoe_events.rpy:2648
 translate ukrainian tomoe_gal2_05d5bed3:
 
     # mc "T-Tomoe... {w}whatever you're doing, it f-feels really good..."
-    mc "T-Tomoe... {w}whatever you're doing, it f-feels really good..."
+    mc "Т-Томое... {w}що б ти не робила, мені д-дуже приємно..."
 
 # game/game/tomoe_events.rpy:2649
 translate ukrainian tomoe_gal2_e4db6558:
 
     # to "Hmm~ {w}Aahnm~{image=corazon} {w}well..."
-    to "Hmm~ {w}Aahnm~{image=corazon} {w}well..."
+    to "Гмм~ {w}{i}Аазнм~{/i}{image=corazon} {w}ну..."
 
 # game/game/tomoe_events.rpy:2650
 translate ukrainian tomoe_gal2_e820b3e9:
 
     # to "That's good to know... {w}NHmn~{image=corazon}"
-    to "That's good to know... {w}NHmn~{image=corazon}"
+    to "Добре знати... {w}{i}НХмн~{/i}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2651
 translate ukrainian tomoe_gal2_ccdd9ebe:
 
     # to "When you used my mouth, {w}Hnhm~ {w}I could see how good you felt."
-    to "When you used my mouth, {w}Hnhm~ {w}I could see how good you felt."
+    to "Коли ти користувався моїм ротом, {w}{i}Хнхм~{/i} {w}я бачила, як добре тобі було."
 
 # game/game/tomoe_events.rpy:2652
 translate ukrainian tomoe_gal2_c6742469:
 
     # to "M-Maybe I just wanted to see... {w}Aahgnm~{image=corazon} {w}that face one more time~{image=corazon}"
-    to "M-Maybe I just wanted to see... {w}Aahgnm~{image=corazon} {w}that face one more time~{image=corazon}"
+    to "М-Мабуть, мені захотілося побачити... {w}{i}Аахгнм~{/i}{image=corazon} {w}той вираз знову~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2653
 translate ukrainian tomoe_gal2_a60ab0d3:
 
     # t "Her tongue is very warm... And she let out a lot of saliva when she started licking."
-    t "Her tongue is very warm... And she let out a lot of saliva when she started licking."
+    t "Її язичок дуже теплий... І вона випустила багато слини, коли почала його лизати."
 
 # game/game/tomoe_events.rpy:2654
 translate ukrainian tomoe_gal2_97b04969:
 
     # to "Heey~ {w}Hnhm~{image=corazon} {w}don't get too comfortable."
-    to "Heey~ {w}Hnhm~{image=corazon} {w}don't get too comfortable."
+    to "Агов~ {w}{i}Хнхм~{/i}{image=corazon} {w}тільки не думай тут звикати."
 
 # game/game/tomoe_events.rpy:2655
 translate ukrainian tomoe_gal2_828b9e19:
 
     # to "I hope you know that {w}Sluurp~{image=corazon}{image=corazon} {w}it's your turn next."
-    to "I hope you know that {w}Sluurp~{image=corazon}{image=corazon} {w}it's your turn next."
+    to "Сподіваюся, ти знаєш, {w}{i}Сьоорб~{/i}{image=corazon}{image=corazon} {w}що далі твоя черга."
 
 # game/game/tomoe_events.rpy:2656
 translate ukrainian tomoe_gal2_57710ce7:
 
     # mc "M-My turn?"
-    mc "M-My turn?"
+    mc "М-Моя черга?"
 
 # game/game/tomoe_events.rpy:2657
 translate ukrainian tomoe_gal2_09d8ec0e:
 
     # to "Yes... {w}MHgm~{image=corazon} {w}it's not fair that only you know what it feels like to be licked."
-    to "Yes... {w}MHgm~{image=corazon} {w}it's not fair that only you know what it feels like to be licked."
+    to "Так... {w}{i}МХгм~{/i}{image=corazon} {w}не чесно, що лише ти знаєш, як це, коли тобі лижуть."
 
 # game/game/tomoe_events.rpy:2658
 translate ukrainian tomoe_gal2_71462b0e:
 
     # mc "I would be happy to do it..."
-    mc "I would be happy to do it..."
+    mc "Я з радістю це зроблю..."
 
 # game/game/tomoe_events.rpy:2659
 translate ukrainian tomoe_gal2_e298366d:
 
     # to "HNmhm~{image=corazon} {w}I-It's a deal then, hehehe~{image=corazon}{image=corazon}"
-    to "HNmhm~{image=corazon} {w}I-It's a deal then, hehehe~{image=corazon}{image=corazon}"
+    to "{i}ХНмхм~{/i}{image=corazon} {w}Т-Тоді домовилися, хехехе~{image=corazon}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2661
 translate ukrainian tomoe_gal2_fafd74d7:
 
     # to "Okay~{image=corazon} {w}get down."
-    to "Okay~{image=corazon} {w}get down."
+    to "Добре~{image=corazon} {w}опустися трішки."
 
 # game/game/tomoe_events.rpy:2662
 translate ukrainian tomoe_gal2_c1dff962_1:
 
     # mc "Oh..."
-    mc "Oh..."
+    mc "Ох..."
 
 # game/game/tomoe_events.rpy:2664
 translate ukrainian tomoe_gal2_25f52c03:
 
     # to "Mmm?"
-    to "Mmm?"
+    to "Ммм?"
 
 # game/game/tomoe_events.rpy:2665
 translate ukrainian tomoe_gal2_ed173d57:
 
     # mc "No... it's just that this..."
-    mc "No... it's just that this..."
+    mc "Ні... просто мені..."
 
 # game/game/tomoe_events.rpy:2667
 translate ukrainian tomoe_gal2_688e1c30:
 
     # to "You like it, don't you? I can tell just by looking at you [mc]."
-    to "You like it, don't you? I can tell just by looking at you [mc]."
+    to "Подобається, так? Я лише з одного погляду на тебе можу це сказати, [name_form('voc')]."
 
 # game/game/tomoe_events.rpy:2668
 translate ukrainian tomoe_gal2_9ac6d955:
 
     # mc "Yes, I definitely love these views."
-    mc "Yes, I definitely love these views."
+    mc "Так, мені точно подобається ця картина."
 
 # game/game/tomoe_events.rpy:2670
 translate ukrainian tomoe_gal2_298420ce:
 
     # to "Oh, so you're going to love what comes next~{image=corazon}"
-    to "Oh, so you're going to love what comes next~{image=corazon}"
+    to "О, тоді тобі й сподобається те, що буде далі~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2671
 translate ukrainian tomoe_gal2_5c090e89:
 
     # mc "...."
-    mc "...."
+    mc "..."
 
 # game/game/tomoe_events.rpy:2673
 translate ukrainian tomoe_gal2_f0ca9dba:
 
     # to "It makes me a little nervous that you're barely blinking..."
-    to "It makes me a little nervous that you're barely blinking..."
+    to "Мене трохи турбує, що ти майже не кліпаєш..."
 
 # game/game/tomoe_events.rpy:2674
 translate ukrainian tomoe_gal2_ce6b26a3:
 
     # mc "There are times when I can't miss anything..."
-    mc "There are times when I can't miss anything..."
+    mc "Є моменти, коли я не можу нічого впустити..."
 
 # game/game/tomoe_events.rpy:2675
 translate ukrainian tomoe_gal2_3df0a3db:
 
     # to "{size=-8}Now that I think about it..."
-    to "{size=-8}Now that I think about it..."
+    to "{size=-8}Коли мене вже сягнула ця думка..."
 
 # game/game/tomoe_events.rpy:2677
 translate ukrainian tomoe_gal2_7205fd85:
 
     # to "This is quite embarrassing..."
-    to "This is quite embarrassing..."
+    to "Це трохи ніяково..."
 
 # game/game/tomoe_events.rpy:2678
 translate ukrainian tomoe_gal2_b966c03d:
 
     # mc "Gulp*"
-    mc "Gulp*"
+    mc "{i}*Ковть*{/i}"
 
 # game/game/tomoe_events.rpy:2680
 translate ukrainian tomoe_gal2_2034057a:
 
     # to "But it's just the two of us, {w}so what does it matter~{image=corazon}"
-    to "But it's just the two of us, {w}so what does it matter~{image=corazon}"
+    to "Але ми тут лише вдвох, {w}тож кому яке діло~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2682
 translate ukrainian tomoe_gal2_01bcbb9f:
 
     # to "Right [mc]?~"
-    to "Right [mc]?~"
+    to "Правда, [name_form('voc')]?~"
 
 # game/game/tomoe_events.rpy:2684
 translate ukrainian tomoe_gal2_332b4873:
 
     # mc "Y-Yes..."
-    mc "Y-Yes..."
+    mc "Т-Так..."
 
 # game/game/tomoe_events.rpy:2685
 translate ukrainian tomoe_gal2_9c1fd20a:
 
     # to "Well... {w}when do you plan to start licking?~{image=corazon}"
-    to "Well... {w}when do you plan to start licking?~{image=corazon}"
+    to "Ну... {w}коли ти плануєш почати лизати?~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2686
 translate ukrainian tomoe_gal2_2b35b6fe_1:
@@ -7833,241 +7833,241 @@ translate ukrainian tomoe_gal2_2b35b6fe_1:
 translate ukrainian tomoe_gal2_d3de6c87:
 
     # to "Aaahn!~{image=corazon}{image=corazon} {w}w-wait... don't do it like that."
-    to "Aaahn!~{image=corazon}{image=corazon} {w}w-wait... don't do it like that."
+    to "{i}Ааахн!~{/i}{image=corazon}{image=corazon} {w}с-стривай... не роби так."
 
 # game/game/tomoe_events.rpy:2690
 translate ukrainian tomoe_gal2_9f6ebf9a:
 
     # to "What is this... why does it feel so good?"
-    to "What is this... why does it feel so good?"
+    to "Що... чому це так приємно?"
 
 # game/game/tomoe_events.rpy:2691
 translate ukrainian tomoe_gal2_de802b38:
 
     # mc "Hnmm..."
-    mc "Hnmm..."
+    mc "{i}Хнмм...{/i}"
 
 # game/game/tomoe_events.rpy:2692
 translate ukrainian tomoe_gal2_c06132d7:
 
     # to "That's good, keep it up...{image=corazon} {w}lick me...{image=corazon}{image=corazon}"
-    to "That's good, keep it up...{image=corazon} {w}lick me...{image=corazon}{image=corazon}"
+    to "Як же добре, продовжуй...{image=corazon} {w}мене облизувати...{image=corazon}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2693
 translate ukrainian tomoe_gal2_9daff2fc:
 
     # to "Mmnnm~{image=corazon} {w}Aaahnm~{image=corazon}{image=corazon} {w}Haaa~{image=corazon}"
-    to "Mmnnm~{image=corazon} {w}Aaahnm~{image=corazon}{image=corazon} {w}Haaa~{image=corazon}" with cumflash
+    to "{i}Ммннм~{/i}{image=corazon} {w}{i}Ааахнм~{/i}{image=corazon}{image=corazon} {w}Хааа~{image=corazon}" with cumflash
 
 # game/game/tomoe_events.rpy:2694
 translate ukrainian tomoe_gal2_ddb73f1d:
 
     # to "Your tongue makes super erotic sounds..."
-    to "Your tongue makes super erotic sounds..."
+    to "Твій язик видає надзвичайно еротичні звуки..."
 
 # game/game/tomoe_events.rpy:2695
 translate ukrainian tomoe_gal2_e9f8f586:
 
     # mc "Y-You were super wet..."
-    mc "Y-You were super wet..."
+    mc "Т-Ти неймовірно мокренька..."
 
 # game/game/tomoe_events.rpy:2696
 translate ukrainian tomoe_gal2_b9f5901f:
 
     # to "Of course... {w}Hnmh~{image=corazon}{image=corazon} {w}I was d-doing the same thing to you a few minutes ago."
-    to "Of course... {w}Hnmh~{image=corazon}{image=corazon} {w}I was d-doing the same thing to you a few minutes ago."
+    to "Звісно... {w}{i}Хнмх~{/i}{image=corazon}{image=corazon} {w}я робила те, що і ти зараз, кілька хвилин тому."
 
 # game/game/tomoe_events.rpy:2697
 translate ukrainian tomoe_gal2_7a0fabce:
 
     # t "I feel like I'm licking something sweet..."
-    t "I feel like I'm licking something sweet..."
+    t "Відчуття, ніби я лижу щось солодке..."
 
 # game/game/tomoe_events.rpy:2698
 translate ukrainian tomoe_gal2_12d2f8b8:
 
     # t "I can't see well, but Tomoe is making some very erotic faces."
-    t "I can't see well, but Tomoe is making some very erotic faces."
+    t "Я не можу гарно розглянути, але Томое має дуже еротичний вираз."
 
 # game/game/tomoe_events.rpy:2699
 translate ukrainian tomoe_gal2_00a12258:
 
     # to "Aaanm~{image=corazon} {w}Hhnmm~{image=corazon} {w}H-How good~{image=corazon}{image=corazon}"
-    to "Aaanm~{image=corazon} {w}Hhnmm~{image=corazon} {w}H-How good~{image=corazon}{image=corazon}" with cumflash
+    to "{i}Ааанм~{/i}{image=corazon} {w}{i}Ххнмм~{/i}{image=corazon} {w}Я-Як добре~{image=corazon}{image=corazon}" with cumflash
 
 # game/game/tomoe_events.rpy:2700
 translate ukrainian tomoe_gal2_bc58ce11:
 
     # t "She is pressing me against her pussy..."
-    t "She is pressing me against her pussy..."
+    t "Вона притискає мене до своєї кицьки..."
 
 # game/game/tomoe_events.rpy:2701
 translate ukrainian tomoe_gal2_e4fb2181:
 
     # to "[mc], {w}w-wait {w}I-I think I'm going to cum-"
-    to "[mc], {w}w-wait {w}I-I think I'm going to cum-" with cumflash
+    to "[name_form('voc')], {w}з-зажди, {w}г-гадаю, я зараз кінч-" with cumflash
 
 # game/game/tomoe_events.rpy:2702
 translate ukrainian tomoe_gal2_d9063745:
 
     # mc "Ghgnm!"
-    mc "Ghgnm!" with vpunch
+    mc "{i}Гхгнм!{/i}" with vpunch
 
 # game/game/tomoe_events.rpy:2703
 translate ukrainian tomoe_gal2_103bf928:
 
     # to "Aaahh! {w}Wait...! really, {w}I can't hold on any longer.{image=corazon}{image=corazon}"
-    to "Aaahh! {w}Wait...! really, {w}I can't hold on any longer.{image=corazon}{image=corazon}"
+    to "{i}Ааахх!{/i} {w}Стій...! Справді, {w}я більше не витримаю.{image=corazon}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2709
 translate ukrainian tomoe_gal2_dddac90d:
 
     # to "Aaaahghhnmm!~~{image=corazon}{image=corazon}{image=corazon}"
-    to "Aaaahghhnmm!~~{image=corazon}{image=corazon}{image=corazon}" with vpunch
+    to "{i}Аааахгххнмм!~~{/i}{image=corazon}{image=corazon}{image=corazon}" with vpunch
 
 # game/game/tomoe_events.rpy:2711
 translate ukrainian tomoe_gal2_8eefcafd:
 
     # to "{size=-8}Waaa~{image=corazon} {w}I-I had never cum like that before..."
-    to "{size=-8}Waaa~{image=corazon} {w}I-I had never cum like that before..."
+    to "{size=-8}{i}Вааа~{/i}{image=corazon} {w}Я-Я ще ніколи так не кінчала..."
 
 # game/game/tomoe_events.rpy:2712
 translate ukrainian tomoe_gal2_490cd373:
 
     # t "So Tomoe can also make those faces..."
-    t "So Tomoe can also make those faces..."
+    t "То Томое теж здатна робити таке обличчя..."
 
 # game/game/tomoe_events.rpy:2713
 translate ukrainian tomoe_gal2_02a13554:
 
     # t "Her pussy... {w}is throbbing and emanating a very erotic heat..."
-    t "Her pussy... {w}is throbbing and emanating a very erotic heat..."
+    t "Її кицька... {w}пульсує та випромінює дуже еротичне тепло..."
 
 # game/game/tomoe_events.rpy:2714
 translate ukrainian tomoe_gal2_3dbac9e8:
 
     # mc "{size=-8}Gulp*"
-    mc "{size=-8}Gulp*"
+    mc "{size=-8}{i}*Ковть*{/i}"
 
 # game/game/tomoe_events.rpy:2716
 translate ukrainian tomoe_gal2_c2b93fb8:
 
     # to "Eeh?"
-    to "Eeh?"
+    to "Еех?"
 
 # game/game/tomoe_events.rpy:2717
 translate ukrainian tomoe_gal2_a7250001:
 
     # to "W-Why are you putting me on the table?"
-    to "W-Why are you putting me on the table?"
+    to "Н-Навіщо ти мене кладеш на стіл?"
 
 # game/game/tomoe_events.rpy:2719
 translate ukrainian tomoe_gal2_4be621fb:
 
     # to "A-Are you going to put it in...?"
-    to "A-Are you going to put it in...?"
+    to "Т-Ти збираєшся його вставити...?"
 
 # game/game/tomoe_events.rpy:2720
 translate ukrainian tomoe_gal2_36f272f4:
 
     # mc "That's what you want, isn't it? {w}I can see it in your face."
-    mc "That's what you want, isn't it? {w}I can see it in your face."
+    mc "Ти ж цього хотіла, хіба ні? {w}Я бачу це з твого обличчя."
 
 # game/game/tomoe_events.rpy:2722
 translate ukrainian tomoe_gal2_13c832c4:
 
     # to "Wow... {w}first time you guess what I think...{image=corazon}"
-    to "Wow... {w}first time you guess what I think...{image=corazon}"
+    to "Ого... {w}ти вперше вгадав мої думки...{image=corazon}"
 
 # game/game/tomoe_events.rpy:2723
 translate ukrainian tomoe_gal2_88a843fd:
 
     # to "B-But... {w}do it slowly... {w}if you make me feel bad you'll pay for it~"
-    to "B-But... {w}do it slowly... {w}if you make me feel bad you'll pay for it~"
+    to "А-Але... {w}роби повільно... {w}якщо мені буде неприємно, ти за це заплатиш~"
 
 # game/game/tomoe_events.rpy:2724
 translate ukrainian tomoe_gal2_e4338661:
 
     # mc "It's a deal."
-    mc "It's a deal."
+    mc "Домовилися."
 
 # game/game/tomoe_events.rpy:2726
 translate ukrainian tomoe_gal2_987dee0b:
 
     # to "{size=-8}Ghgn..."
-    to "{size=-8}Ghgn..."
+    to "{size=-8}{i}Гхгн...{/i}"
 
 # game/game/tomoe_events.rpy:2727
 translate ukrainian tomoe_gal2_5ba812ea:
 
     # t "S-She's very tight..."
-    t "S-She's very tight..."
+    t "В-Вона дуже туга..."
 
 # game/game/tomoe_events.rpy:2728
 translate ukrainian tomoe_gal2_c620499f:
 
     # t "No matter how calm Tomoe looks, {w}her body gives her away..."
-    t "No matter how calm Tomoe looks, {w}her body gives her away..."
+    t "Як Томое не намагається бути спокійною, {w}її тіло все видає..."
 
 # game/game/tomoe_events.rpy:2729
 translate ukrainian tomoe_gal2_8d44be8a:
 
     # t "B-But I feel like her pussy is sucking me in..."
-    t "B-But I feel like her pussy is sucking me in..."
+    t "А-Але я відчуваю, як її кицька мене засмоктує..."
 
 # game/game/tomoe_events.rpy:2732
 translate ukrainian tomoe_gal2_4709973a:
 
     # to "Hghhgnm!~"
-    to "Hghhgnm!~" with vpunch
+    to "{i}Хнххгнм!~{/i}" with vpunch
 
 # game/game/tomoe_events.rpy:2733
 translate ukrainian tomoe_gal2_5726ab13:
 
     # mc "Y-You are squeezing me a lot..."
-    mc "Y-You are squeezing me a lot..."
+    mc "Т-Ти мене дуже сильно стискаєш..."
 
 # game/game/tomoe_events.rpy:2734
 translate ukrainian tomoe_gal2_547ed7cd:
 
     # to "{size=-8}GHhn...."
-    to "{size=-8}GHhn...."
+    to "{size=-8}{i}ГХхн...{/i}"
 
 # game/game/tomoe_events.rpy:2735
 translate ukrainian tomoe_gal2_d505f6d4:
 
     # mc "I w-will do it slowly... {w}to make your pain go away..."
-    mc "I w-will do it slowly... {w}to make your pain go away..."
+    mc "Я п-почну повільно... {w}щоб біль минула..."
 
 # game/game/tomoe_events.rpy:2736
 translate ukrainian tomoe_gal2_1fa273f9:
 
     # to "{size=-8}Uhm..."
-    to "{size=-8}Uhm..."
+    to "{size=-8}Угу..."
 
 # game/game/tomoe_events.rpy:2739
 translate ukrainian tomoe_gal2_c72a9ccb:
 
     # to "{size=-8}Haaam~ {w}Mngmn~ {w}y-your penis... it's too big..."
-    to "{size=-8}Haaam~ {w}Mngmn~ {w}y-your penis... it's too big..."
+    to "{size=-8}{i}Хааам~{/i} {w}{i}Мнгмн~{/i} {w}т-твій член... він занадто великий..."
 
 # game/game/tomoe_events.rpy:2740
 translate ukrainian tomoe_gal2_0cb5aec3:
 
     # to "M-My first time is with a human, {w}how ironic..."
-    to "M-My first time is with a human, {w}how ironic..."
+    to "М-Мій перший раз буде з людиною, {w}як іронічно..."
 
 # game/game/tomoe_events.rpy:2741
 translate ukrainian tomoe_gal2_6bea90d7:
 
     # mc "I-If it hurts too much, I will stop immediately..."
-    mc "I-If it hurts too much, I will stop immediately..."
+    mc "Я-Якщо тобі сильно боляче, я одразу зупинюся..."
 
 # game/game/tomoe_events.rpy:2742
 translate ukrainian tomoe_gal2_848ffbda:
 
     # to "Hehehe~{image=corazon} {w}A-As if you could stop now when you are enjoying my virgin pussy too much~{image=corazon}{image=corazon}"
-    to "Hehehe~{image=corazon} {w}A-As if you could stop now when you are enjoying my virgin pussy too much~{image=corazon}{image=corazon}"
+    to "Хехехе~{image=corazon} {w}Н-Ніби ти зможеш зупинитися від нестримної насолоди моєю незайманою кицькою~{image=corazon}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2743
 translate ukrainian tomoe_gal2_1d82a7e7:
@@ -8079,379 +8079,379 @@ translate ukrainian tomoe_gal2_1d82a7e7:
 translate ukrainian tomoe_gal2_bd2ca1f4:
 
     # to "Aahn!~ {w}D-Don't worry, I can handle it..."
-    to "Aahn!~ {w}D-Don't worry, I can handle it..."
+    to "{i}Аахн!~{/i} {w}Н-Не хвилюйся, я впораюся..."
 
 # game/game/tomoe_events.rpy:2745
 translate ukrainian tomoe_gal2_25f5f4eb:
 
     # to "H-How strange to feel {w}Hmhnm~{image=corazon}{image=corazon} {w}s-something going so deep inside me."
-    to "H-How strange to feel {w}Hmhnm~{image=corazon}{image=corazon} {w}s-something going so deep inside me."
+    to "Я-Як дивно відчувати, {w}{i}Хмхнм~{/i}{image=corazon}{image=corazon} {w}к-коли щось залазить глибоко всередину мене."
 
 # game/game/tomoe_events.rpy:2746
 translate ukrainian tomoe_gal2_2b2c4abe:
 
     # to "Look at you fucking the shopkeeper... {w}Aahhnm~{image=corazon}{image=corazon} {w} aren't you out of your mind?~{image=corazon}"
-    to "Look at you fucking the shopkeeper... {w}Aahhnm~{image=corazon}{image=corazon} {w} aren't you out of your mind?~{image=corazon}"
+    to "Поглянь лише, як ти трахаєш цю крамарку... {w}{i}Ааххнм~{/i}{image=corazon}{image=corazon} {w} зовсім втратив будь-який глузд?~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2747
 translate ukrainian tomoe_gal2_328a248b:
 
     # mc "This... {w}t-this f-feels too good..."
-    mc "This... {w}t-this f-feels too good..."
+    mc "Як... {w}я-як же це приємно..."
 
 # game/game/tomoe_events.rpy:2748
 translate ukrainian tomoe_gal2_4c4206f8:
 
     # mc "Y-Your pussy gets wetter and wetter with every thrust I give it..."
-    mc "Y-Your pussy gets wetter and wetter with every thrust I give it..."
+    mc "Т-Твоя кицька стає все мокрішою, з кожним моїм поштовхом..."
 
 # game/game/tomoe_events.rpy:2749
 translate ukrainian tomoe_gal2_00b1f77d:
 
     # to "H-Hey, don't even think about cumming, {w}Ghghnm~{image=corazon} {w}I don't want my first time to end like this."
-    to "H-Hey, don't even think about cumming, {w}Ghghnm~{image=corazon} {w}I don't want my first time to end like this."
+    to "Г-Гей, тільки не здумай зараз кінчити, {w}{i}Гхгхнм~{/i}{image=corazon} {w}я не хочу, щоб мій перший раз так закінчився."
 
 # game/game/tomoe_events.rpy:2750
 translate ukrainian tomoe_gal2_38667c53:
 
     # mc "Don't worry, I'll make sure you enjoy it..."
-    mc "Don't worry, I'll make sure you enjoy it..."
+    mc "Не переймайся, я переконаюся, аби ти змогла насолодитися ним..."
 
 # game/game/tomoe_events.rpy:2751
 translate ukrainian tomoe_gal2_f3eae502:
 
     # to "W-What a confident man, {w}Aaahnm~ {w}d-does your abnormal penis give you that confidence?"
-    to "W-What a confident man, {w}Aaahnm~ {w}d-does your abnormal penis give you that confidence?"
+    to "Я-Який впевнений парубок, {w}{i}Ааахнм~{/i} {w}ц-це твій ненормальний член тобі дає стільки впевненості?"
 
 # game/game/tomoe_events.rpy:2752
 translate ukrainian tomoe_gal2_caa934d8:
 
     # mc "Ghngm!"
-    mc "Ghngm!" with cumflash
+    mc "{i}Гхнгм!{/i}" with cumflash
 
 # game/game/tomoe_events.rpy:2753
 translate ukrainian tomoe_gal2_9494e436:
 
     # to "Don't think I'll make it easy for you~{image=corazon}{image=corazon}"
-    to "Don't think I'll make it easy for you~{image=corazon}{image=corazon}"
+    to "Не сподівайся, що я полегшу тобі завдання~{image=corazon}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2755
 translate ukrainian tomoe_gal2_e3cd5391:
 
     # t "She a-almost made me cum with the squeeze she gave me..."
-    t "She a-almost made me cum with the squeeze she gave me..."
+    t "Вона л-ледь не змусила мене кінчити, коли так сильно стиснула..."
 
 # game/game/tomoe_events.rpy:2756
 translate ukrainian tomoe_gal2_be9c6923:
 
     # to "Anmhnm~~{image=corazon}{image=corazon} {w}Gghgnm~{image=corazon} {w}Haaa~{image=corazon}{image=corazon}"
-    to "Anmhnm~~{image=corazon}{image=corazon} {w}Gghgnm~{image=corazon} {w}Haaa~{image=corazon}{image=corazon}"
+    to "{i}Анмхнм~~{/i}{image=corazon}{image=corazon} {w}{i}Ггхгнм~{/i}{image=corazon} {w}Хааа~{image=corazon}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2757
 translate ukrainian tomoe_gal2_35ba2cb6:
 
     # mc "Tomoe has relaxed... {w}I can now move more easily."
-    mc "Tomoe has relaxed... {w}I can now move more easily."
+    mc "Томое розслабилася... {w}тепер я можу рухатися вільніше."
 
 # game/game/tomoe_events.rpy:2758
 translate ukrainian tomoe_gal2_587dfa4a:
 
     # to "Did you just say {w}Mhnhm~~{image=corazon}{image=corazon} {w}that out loud?"
-    to "Did you just say {w}Mhnhm~~{image=corazon}{image=corazon} {w}that out loud?" with cumflash
+    to "Ти це щойно {w}{i}Мхнхм~~{/i}{image=corazon}{image=corazon} {w}вголос сказав?" with cumflash
 
 # game/game/tomoe_events.rpy:2759
 translate ukrainian tomoe_gal2_dd7d0342:
 
     # mc "... {w}N-No..."
-    mc "... {w}N-No..."
+    mc "... {w}Н-Ні..."
 
 # game/game/tomoe_events.rpy:2760
 translate ukrainian tomoe_gal2_e6b5ca1c:
 
     # to "Hahaha~{image=corazon} {w}B-But you are right... {w}now it feels better...{image=corazon}{image=corazon}"
-    to "Hahaha~{image=corazon} {w}B-But you are right... {w}now it feels better...{image=corazon}{image=corazon}"
+    to "Хахаха~{image=corazon} {w}А-Але твоя правда... {w}мені вже значно краще...{image=corazon}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2761
 translate ukrainian tomoe_gal2_5d34ec41:
 
     # mc "It's amazing... how wet you are..."
-    mc "It's amazing... how wet you are..."
+    mc "Вражає... яка ти мокренька..."
 
 # game/game/tomoe_events.rpy:2762
 translate ukrainian tomoe_gal2_acfc20d4:
 
     # mc "Your juices gush out with each thrust."
-    mc "Your juices gush out with each thrust."
+    mc "Твої соки виплескують з кожним поштовхом."
 
 # game/game/tomoe_events.rpy:2763
 translate ukrainian tomoe_gal2_39679109:
 
     # to "Hnhgmn~{image=corazon}{image=corazon} {w} Haaanm~{image=corazon} {w}You didn't know?"
-    to "Hnhgmn~{image=corazon}{image=corazon} {w} Haaanm~{image=corazon} {w}You didn't know?"
+    to "{i}Хнхгмн~{/i}{image=corazon}{image=corazon} {w} {i}Хааанм~{/i}{image=corazon} {w}А ти не знав?"
 
 # game/game/tomoe_events.rpy:2764
 translate ukrainian tomoe_gal2_6829e952:
 
     # to "Elves' pussy are very wet... {w}Mhnhnm~~{image=corazon}{image=corazon}"
-    to "Elves' pussy are very wet... {w}Mhnhnm~~{image=corazon}{image=corazon}" with cumflash
+    to "Кицьки ельфійок надзвичайно мокрі... {w}{i}Мхнхнм~~{/i}{image=corazon}{image=corazon}" with cumflash
 
 # game/game/tomoe_events.rpy:2765
 translate ukrainian tomoe_gal2_07eba8ee:
 
     # mc "R-Really?"
-    mc "R-Really?"
+    mc "С-Справді?"
 
 # game/game/tomoe_events.rpy:2766
 translate ukrainian tomoe_gal2_0295ef33:
 
     # to "No silly~ {w}S-Stop believing everything I say~{image=corazon} {w}Hahahaha~{image=corazon}{image=corazon}"
-    to "No silly~ {w}S-Stop believing everything I say~{image=corazon} {w}Hahahaha~{image=corazon}{image=corazon}"
+    to "Ні, дурнику~ {w}П-Перестань уже вірити кожному моєму слову~{image=corazon} {w}Хахахаха~{image=corazon}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2767
 translate ukrainian tomoe_gal2_35bbe40c:
 
     # to "Haanm~{image=corazon}{image=corazon} {w}Mnnmn~{image=corazon} {w}[mc]~{image=corazon}{image=corazon}"
-    to "Haanm~{image=corazon}{image=corazon} {w}Mnnmn~{image=corazon} {w}[mc]~{image=corazon}{image=corazon}"
+    to "{i}Хаанм~{/i}{image=corazon}{image=corazon} {w}{i}Мннмн~{/i}{image=corazon} {w}[name_form('voc')]~{image=corazon}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2768
 translate ukrainian tomoe_gal2_e8ab83b1:
 
     # mc "Even in this situation you make fun of me?"
-    mc "Even in this situation you make fun of me?"
+    mc "Навіть за таких обставин тобі вдається кепкувати з мене?"
 
 # game/game/tomoe_events.rpy:2771
 translate ukrainian tomoe_gal2_2f1c4f95:
 
     # to "AaaHnMHM~{image=corazon}{image=corazon} {w}MhNHM~{image=corazon} {w}[mc]!~{image=corazon}"
-    to "AaaHnMHM~{image=corazon}{image=corazon} {w}MhNHM~{image=corazon} {w}[mc]!~{image=corazon}" with cumflash
+    to "{i}АааХнМХМ~{/i}{image=corazon}{image=corazon} {w}{i}МхНХМ~{/i}{image=corazon} {w}[name_form('voc')]!~{image=corazon}" with cumflash
 
 # game/game/tomoe_events.rpy:2772
 translate ukrainian tomoe_gal2_51591004:
 
     # mc "T-This... {w}feels too good!"
-    mc "T-This... {w}feels too good!" with vpunch
+    mc "Ц-Це... {w}занадто приємно!" with vpunch
 
 # game/game/tomoe_events.rpy:2773
 translate ukrainian tomoe_gal2_e299d953:
 
     # to "Have you already forgotten... {w}AahnhmM~{image=corazon} {w}t-that this is my first time?{image=corazon}{image=corazon}"
-    to "Have you already forgotten... {w}AahnhmM~{image=corazon} {w}t-that this is my first time?{image=corazon}{image=corazon}"
+    to "Хіба ти вже забув... {w}{i}АахнхмМ~{/i}{image=corazon} {w}щ-що це мій перший раз?{image=corazon}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2774
 translate ukrainian tomoe_gal2_c9513052:
 
     # to "Your thing is already numbing my hips!~{image=corazon}{image=corazon}"
-    to "Your thing is already numbing my hips!~{image=corazon}{image=corazon}"
+    to "Від твоєї штуковини в мене вже стегна німіють!~{image=corazon}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2775
 translate ukrainian tomoe_gal2_68a32dc7:
 
     # mc "Y-You said you wanted to feel a pleasure that would drive you crazy, right?"
-    mc "Y-You said you wanted to feel a pleasure that would drive you crazy, right?"
+    mc "Т-Ти ж казала, що хочеш відчути насолоду до самої нестями, правда?"
 
 # game/game/tomoe_events.rpy:2776
 translate ukrainian tomoe_gal2_22553a52:
 
     # to "Haaanm~{image=corazon} {w}HMnhm~{image=corazon} {w}That is nothing like what I said!~{image=corazon}{image=corazon}"
-    to "Haaanm~{image=corazon} {w}HMnhm~{image=corazon} {w}That is nothing like what I said!~{image=corazon}{image=corazon}" with cumflash
+    to "{i}Хааанм~{/i}{image=corazon} {w}{i}ХМнхм~{/i}{image=corazon} {w}Я зовсім не так казала!~{image=corazon}{image=corazon}" with cumflash
 
 # game/game/tomoe_events.rpy:2777
 translate ukrainian tomoe_gal2_55cefcc5:
 
     # mc "So I stop?"
-    mc "So I stop?"
+    mc "То мені зупинитися?"
 
 # game/game/tomoe_events.rpy:2778
 translate ukrainian tomoe_gal2_dd7fd8f6:
 
     # to "Don't even think about it... {w}Hmhnhm~{image=corazon}{image=corazon} {w}b-but we'll break the table if you keep this up~{image=corazon}"
-    to "Don't even think about it... {w}Hmhnhm~{image=corazon}{image=corazon} {w}b-but we'll break the table if you keep this up~{image=corazon}"
+    to "Навіть не думай про це... {w}{i}Хмхнхм~{/i}{image=corazon}{image=corazon} {w}а-але ми так зламаємо стіл, якщо продовжимо~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2779
 translate ukrainian tomoe_gal2_8f347c4f:
 
     # mc "I-I really can't calm down anymore, your pussy feels too good!"
-    mc "I-I really can't calm down anymore, your pussy feels too good!"
+    mc "Я-Я вже справді не зможу сповільнитися, твоя кицька надзвичайно приємна!"
 
 # game/game/tomoe_events.rpy:2780
 translate ukrainian tomoe_gal2_9ae20d21:
 
     # to "You don't care about anything... {w}Aaahnm~{image=corazon}{image=corazon} {w}m-my mind can't take this anymore.{image=corazon}"
-    to "You don't care about anything... {w}Aaahnm~{image=corazon}{image=corazon} {w}m-my mind can't take this anymore.{image=corazon}"
+    to "Тебе нічого не турбує... {w}{i}Ааахнм~{/i}{image=corazon}{image=corazon} {w}м-мій розум цього більше не витримає.{image=corazon}"
 
 # game/game/tomoe_events.rpy:2781
 translate ukrainian tomoe_gal2_1071e062:
 
     # to "You don't want me to walk again~{image=corazon}{image=corazon} {w}Hnhmmm~{image=corazon} {w}Aahnmm~~{image=corazon}{image=corazon}"
-    to "You don't want me to walk again~{image=corazon}{image=corazon} {w}Hnhmmm~{image=corazon} {w}Aahnmm~~{image=corazon}{image=corazon}" with cumflash
+    to "Хочеш, щоб я більше не змогла ходити~{image=corazon}{image=corazon} {w}{i}Хнхммм~{/i}{image=corazon} {w}{i}Аахнмм~~{/i}{image=corazon}{image=corazon}" with cumflash
 
 # game/game/tomoe_events.rpy:2782
 translate ukrainian tomoe_gal2_02353698:
 
     # mc "W-Wow... {w}h-how many times have you c-cum?"
-    mc "W-Wow... {w}h-how many times have you c-cum?"
+    mc "О-Ого... {w}с-скільки разів ти вже к-кінчила?"
 
 # game/game/tomoe_events.rpy:2783
 translate ukrainian tomoe_gal2_ba074b33:
 
     # to "Y-You don't need... {w}MHnhm~{image=corazon}{image=corazon} {w}to k-know~{image=corazon}"
-    to "Y-You don't need... {w}MHnhm~{image=corazon}{image=corazon} {w}to k-know~{image=corazon}"
+    to "Т-Тобі не треба... {w}{i}МХнхм~{/i}{image=corazon}{image=corazon} {w}з-знати~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2784
 translate ukrainian tomoe_gal2_1c3fc218:
 
     # mc "I'm about to cum!"
-    mc "I'm about to cum!" with vpunch
+    mc "Я теж скоро кінчу!" with vpunch
 
 # game/game/tomoe_events.rpy:2787
 translate ukrainian tomoe_gal2_d4866d18:
 
     # to "HAaaAAnm~{image=corazon} {w}Ggohmnm~{image=corazon}{image=corazon} {w}Ghgnmmm~{image=corazon}"
-    to "HAaaAAnm~{image=corazon} {w}Ggohmnm~{image=corazon}{image=corazon} {w}Ghgnmmm~{image=corazon}"
+    to "{i}ХАааААнм~{/i}{image=corazon} {w}{i}Ггохмнм~{/i}{image=corazon}{image=corazon} {w}{i}Гхгнммм~{/i}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2788
 translate ukrainian tomoe_gal2_76bdb619:
 
     # to "Hhnmm~{image=corazon} {w}y-you are doing it on purpose!~{image=corazon}{image=corazon}"
-    to "Hhnmm~{image=corazon} {w}y-you are doing it on purpose!~{image=corazon}{image=corazon}" with cumflash
+    to "{i}Ххнмм~{/i}{image=corazon} {w}т-ти це робиш навмисно!~{image=corazon}{image=corazon}" with cumflash
 
 # game/game/tomoe_events.rpy:2789
 translate ukrainian tomoe_gal2_1cd4f115:
 
     # t "Watching Tomoe surrender to pleasure just makes me want to be more aggressive."
-    t "Watching Tomoe surrender to pleasure just makes me want to be more aggressive."
+    t "Споглядати, як Томое піддається насолоді, лише змушує мене бути більш агресивним."
 
 # game/game/tomoe_events.rpy:2790
 translate ukrainian tomoe_gal2_b3c99ad0:
 
     # t "But I've been holding on for a while now."
-    t "But I've been holding on for a while now."
+    t "Але я вже певний час стримуюся."
 
 # game/game/tomoe_events.rpy:2791
 translate ukrainian tomoe_gal2_03f03014:
 
     # to "Your c-cock {w}NMhnGNm~{image=corazon}{image=corazon} {w}c-can it get bigger?"
-    to "Your c-cock {w}NMhnGNm~{image=corazon}{image=corazon} {w}c-can it get bigger?"
+    to "Твій п-прутень {w}{i}НМхнГХм~{/i}{image=corazon}{image=corazon} {w}м-може ще збільшитися?"
 
 # game/game/tomoe_events.rpy:2792
 translate ukrainian tomoe_gal2_5394b7c6:
 
     # to "N-No wait... {w}you said you were about to cum? {w}Aaahnm~{image=corazon}{image=corazon}"
-    to "N-No wait... {w}you said you were about to cum? {w}Aaahnm~{image=corazon}{image=corazon}"
+    to "Н-Ні, стій... {w}ти ж казав, що скоро кінчиш? {w}{i}Ааахнм~{/i}{image=corazon}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2793
 translate ukrainian tomoe_gal2_df2c1d67:
 
     # to "D-Don't even think about... {w}Hhnmnm~{image=corazon}{image=corazon} {w}c-cumming inside..."
-    to "D-Don't even think about... {w}Hhnmnm~{image=corazon}{image=corazon} {w}c-cumming inside..." with cumflash
+    to "Н-Навіть не думай... {w}{i}Ххнмнм~{/i}{image=corazon}{image=corazon} {w}к-кінчати всередину..." with cumflash
 
 # game/game/tomoe_events.rpy:2794
 translate ukrainian tomoe_gal2_8068af0b:
 
     # mc "I'll try... {w}to get it out before I cum."
-    mc "I'll try... {w}to get it out before I cum."
+    mc "Я спробую... {w}витягти його перед тим, як кінчу."
 
 # game/game/tomoe_events.rpy:2795
 translate ukrainian tomoe_gal2_7f3b6582:
 
     # to "Heck, I've never put anything in there before, {w}MghGNM~{image=corazon}{image=corazon} {w}and the first thing was a penis the size of my arm..."
-    to "Heck, I've never put anything in there before, {w}MghGNM~{image=corazon}{image=corazon} {w}and the first thing was a penis the size of my arm..."
+    to "Дідько, я ніколи нічого не сунула туди, {w}{i}МгхГНМ~{/i}{image=corazon}{image=corazon} {w}і першим виявився член, завдовжки з мою руку..."
 
 # game/game/tomoe_events.rpy:2796
 translate ukrainian tomoe_gal2_f6902121:
 
     # to "I-If I were human, {w}MgHGNM~{image=corazon}{image=corazon} {w}I w-wouldn't have been able to stand it~{image=corazon}{image=corazon}"
-    to "I-If I were human, {w}MgHGNM~{image=corazon}{image=corazon} {w}I w-wouldn't have been able to stand it~{image=corazon}{image=corazon}"
+    to "Я-Якби я була людиною, {w}{i}МгХГНМ~{/i}{image=corazon}{image=corazon} {w}не думаю, що змогла б це витримати~{image=corazon}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2797
 translate ukrainian tomoe_gal2_59d39af7:
 
     # mc "Y-You began to squeeze me tighter."
-    mc "Y-You began to squeeze me tighter." with cumflash
+    mc "Т-Ти почала мене сильніше стискати." with cumflash
 
 # game/game/tomoe_events.rpy:2798
 translate ukrainian tomoe_gal2_020cdadc:
 
     # to "I don't know... {w}My mind tells me I can't do it anymore, {w}but my body keeps enjoying it~{image=corazon}{image=corazon}"
-    to "I don't know... {w}My mind tells me I can't do it anymore, {w}but my body keeps enjoying it~{image=corazon}{image=corazon}"
+    to "Я не розумію... {w}Мій розум каже, що я більше не зможу, {w}але тіло продовжує насолоджуватися~{image=corazon}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2799
 translate ukrainian tomoe_gal2_ed0fd1ec:
 
     # to "I-I'm going to cum...!~{image=corazon} {w}i-if you keep fucking me hard~{image=corazon} {image=corazon}"
-    to "I-I'm going to cum...!~{image=corazon} {w}i-if you keep fucking me hard~{image=corazon} {image=corazon}" with cumflash
+    to "Я-Я зараз кінчу...!~{image=corazon} {w}я-якщо продовжиш мене так сильно трахати~{image=corazon} {image=corazon}" with cumflash
 
 # game/game/tomoe_events.rpy:2800
 translate ukrainian tomoe_gal2_130bbe9a:
 
     # mc "T-Tomoe!"
-    mc "T-Tomoe!" with vpunch
+    mc "Т-Томое!" with vpunch
 
 # game/game/tomoe_events.rpy:2807
 translate ukrainian tomoe_gal2_a7603fa8:
 
     # to "Gghgnoohgmmnghm~{image=corazon}{image=corazon}{image=corazon}"
-    to "Gghgnoohgmmnghm~{image=corazon}{image=corazon}{image=corazon}" with vpunch
+    to "{i}Ггхгноохгммнгхм~{/i}{image=corazon}{image=corazon}{image=corazon}" with vpunch
 
 # game/game/tomoe_events.rpy:2808
 translate ukrainian tomoe_gal2_c5608bb4:
 
     # mc "Ghnm!"
-    mc "Ghnm!" with cumflash
+    mc "{i}Гхнм!{/i}" with cumflash
 
 # game/game/tomoe_events.rpy:2812
 translate ukrainian tomoe_gal2_de31df4e:
 
     # mc "....!"
-    mc "....!" with hpunch
+    mc "...!" with hpunch
 
 # game/game/tomoe_events.rpy:2817
 translate ukrainian tomoe_gal2_156ed276:
 
     # to "{size=-8}Haaa....~{image=corazon}"
-    to "{size=-8}Haaa....~{image=corazon}"
+    to "{size=-8}Хааа...~{image=corazon}"
 
 # game/game/tomoe_events.rpy:2818
 translate ukrainian tomoe_gal2_bc5e7b5a:
 
     # to "{size=-8}Look how much you cum...~{image=corazon}{image=corazon}"
-    to "{size=-8}Look how much you cum...~{image=corazon}{image=corazon}"
+    to "{size=-8}Лише поглянь, як багато ти кінчив...~{image=corazon}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2819
 translate ukrainian tomoe_gal2_6f1d5ab4:
 
     # mc "{size=-8}I almost... {w}d-didn't get it out in time."
-    mc "{size=-8}I almost... {w}d-didn't get it out in time."
+    mc "{size=-8}Ще трохи... {w}і я б н-не встиг його витягти."
 
 # game/game/tomoe_events.rpy:2821
 translate ukrainian tomoe_gal2_27bb07ea:
 
     # to "{size=-8}T-Thank you for that~"
-    to "{size=-8}T-Thank you for that~"
+    to "{size=-8}Д-Дякую за це~"
 
 # game/game/tomoe_events.rpy:2822
 translate ukrainian tomoe_gal2_160873bd:
 
     # mc "H-How do you feel?"
-    mc "H-How do you feel?"
+    mc "Я-Як почуваєшся?"
 
 # game/game/tomoe_events.rpy:2823
 translate ukrainian tomoe_gal2_09d74f91:
 
     # to "{size=-8}Oh, r-right... {w}you pass this time."
-    to "{size=-8}Oh, r-right... {w}you pass this time."
+    to "{size=-8}О, с-справді... {w}цього разу ти впорався."
 
 # game/game/tomoe_events.rpy:2824
 translate ukrainian tomoe_gal2_27ca6ac7:
 
     # mc "Eeeh..."
-    mc "Eeeh..."
+    mc "Ееем..."
 
 # game/game/tomoe_events.rpy:2826
 translate ukrainian tomoe_gal2_7cce8ad6:
 
     # to "{size=-8}Hahahaha...{image=corazon}{image=corazon}"
-    to "{size=-8}Hahahaha...{image=corazon}{image=corazon}"
+    to "{size=-8}Хахахаха...{image=corazon}{image=corazon}"
 
 # game/game/tomoe_events.rpy:2840
 translate ukrainian tomoe_gal2_7421dcf4:
