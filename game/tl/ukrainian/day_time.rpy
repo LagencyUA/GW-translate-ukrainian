@@ -822,23 +822,23 @@ translate ukrainian strings:
 
     # game/day_time.rpy:2248
     old "{color=#FFFFFF}N{/color}-Event\nGo talk to {color=#919191}Mayu{/color} in the morning."
-    new "{color=#FFFFFF}N{/color}-Event\nGo talk to {color=#919191}Mayu{/color} in the morning."
+    new "{color=#FFFFFF}З{/color}-подія [[Завдання]\nПоговори з {color=#919191}Маю{/color} вранці."
 
     # game/day_time.rpy:2250
     old "{color=#FFFFFF}N{/color}-Event\nGo talk to {color=#919191}Mayu{/color} in the afternoon."
-    new "{color=#FFFFFF}N{/color}-Event\nGo talk to {color=#919191}Mayu{/color} in the afternoon."
+    new "{color=#FFFFFF}З{/color}-подія [[Завдання]\nПоговори з {color=#919191}Маю{/color} вдень."
 
     # game/day_time.rpy:2252
     old "{color=#FFFFFF}N{/color}-Event\nMeet {color=#919191}Mayu{/color} outside her house in the morning."
-    new "{color=#FFFFFF}N{/color}-Event\nMeet {color=#919191}Mayu{/color} outside her house in the morning."
+    new "{color=#FFFFFF}З{/color}-подія [[Завдання]\nЗустрінься з {color=#919191}Маю{/color} біля її дому вранці."
 
     # game/day_time.rpy:2254
     old "{color=#FF438D}H{/color}-Event\nEnter {color=#919191}Mayu's{/color} house in the morning."
-    new "{color=#FF438D}H{/color}-Event\nEnter {color=#919191}Mayu's{/color} house in the morning."
+    new "{color=#FF438D}Х{/color}-подія [[Завдання]\nЗавітай до {color=#919191}Маю{/color} вранці."
 
     # game/day_time.rpy:2256
     old "{color=#FF438D}H{/color}-Event\nGo look for {color=#919191}Mayu{/color} in the forest."
-    new "{color=#FF438D}H{/color}-Event\nGo look for {color=#919191}Mayu{/color} in the forest."
+    new "{color=#FF438D}Х{/color}-подія [[Завдання]\nПошукай {color=#919191}Маю{/color} в лісі."
 
     # game/day_time.rpy:2280
     old "{color=#FFFFFF}N{/color}-Event\nGo to {color=#919191}Mayu's{/color} house in the morning."

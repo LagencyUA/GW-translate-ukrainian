@@ -2542,133 +2542,133 @@ translate ukrainian karyn_room_build_6e52bc21:
 translate ukrainian mayu_eventuno_2f10d9f4:
 
     # ma "Did Ryoko already try the katana?"
-    ma "Did Ryoko already try the katana?"
+    ma "Рьоко вже спробувала катану?"
 
 # game/game/mayu_events.rpy:1593
 translate ukrainian mayu_eventuno_226f1646:
 
     # mc "Oh, how strange to see you interested in anything other than knowing if I have any new work for you."
-    mc "Oh, how strange to see you interested in anything other than knowing if I have any new work for you."
+    mc "О, як дивно бачити, що тебе цікавить щось інше, окрім того, чи приніс я тобі нову роботу."
 
 # game/game/mayu_events.rpy:1595
 translate ukrainian mayu_eventuno_1e967401:
 
     # ma "How would I not be interested in knowing how my baby is doing."
-    ma "How would I not be interested in knowing how my baby is doing."
+    ma "А як я можу не цікавитися, що там із моїм малюком."
 
 # game/game/mayu_events.rpy:1596
 translate ukrainian mayu_eventuno_68981a42:
 
     # mc "Eh."
-    mc "Eh."
+    mc "Ем."
 
 # game/game/mayu_events.rpy:1598
 translate ukrainian mayu_eventuno_8e42eac8:
 
     # ma "It was the first time I created something like that."
-    ma "It was the first time I created something like that."
+    ma "Це я вперше створила щось подібне."
 
 # game/game/mayu_events.rpy:1600
 translate ukrainian mayu_eventuno_44245481:
 
     # ma "What did Ryoko's face look like when she saw it?"
-    ma "What did Ryoko's face look like when she saw it?"
+    ma "Який вираз був на обличчі Рьоко, коли вона побачила її?"
 
 # game/game/mayu_events.rpy:1601
 translate ukrainian mayu_eventuno_a9b747fb:
 
     # mc "Well-"
-    mc "Well-"
+    mc "Ну-"
 
 # game/game/mayu_events.rpy:1603
 translate ukrainian mayu_eventuno_dfdb0d94:
 
     # ma "I bet she had no trouble wielding it!"
-    ma "I bet she had no trouble wielding it!"
+    ma "Закладаюся, вона без жодних труднощів її опанувала!"
 
 # game/game/mayu_events.rpy:1604
 translate ukrainian mayu_eventuno_6cf77824:
 
     # mc "She-"
-    mc "She-"
+    mc "Вона-"
 
 # game/game/mayu_events.rpy:1606
 translate ukrainian mayu_eventuno_dd744e60:
 
     # ma "There is room for improvement, right? {w}Oooh, of course there will be."
-    ma "There is room for improvement, right? {w}Oooh, of course there will be."
+    ma "Ще є над чим попрацювати, правда? {w}Ооо, звичайно, що є."
 
 # game/game/mayu_events.rpy:1608
 translate ukrainian mayu_eventuno_1f5d382b:
 
     # ma "Tell me, {w}I want to know all the details!"
-    ma "Tell me, {w}I want to know all the details!" with vpunch
+    ma "Розкажи, {w}я хочу знати всі деталі!" with vpunch
 
 # game/game/mayu_events.rpy:1609
 translate ukrainian mayu_eventuno_fd29105a:
 
     # mc "Mhm HNmn hn..."
-    mc "Mhm HNmn hn..."
+    mc "{i}Мхм ХНмх хн...{/i}"
 
 # game/game/mayu_events.rpy:1610
 translate ukrainian mayu_eventuno_645751e6:
 
     # ma "Yes!"
-    ma "Yes!" with vpunch
+    ma "Так!" with vpunch
 
 # game/game/mayu_events.rpy:1611
 translate ukrainian mayu_eventuno_d8efa309:
 
     # ma "That sounds very interesting! {w}Tell me more!"
-    ma "That sounds very interesting! {w}Tell me more!"
+    ma "Звучить неймовірно цікаво! {w}Розкажи ще!"
 
 # game/game/mayu_events.rpy:1613
 translate ukrainian mayu_eventuno_e9c6b78f:
 
     # mc "I can't talk if you don't take your face off mine."
-    mc "I can't talk if you don't take your face off mine."
+    mc "Я не зможу розказати, якщо не прибереш своє обличчя від мого."
 
 # game/game/mayu_events.rpy:1614
 translate ukrainian mayu_eventuno_027e2b3d:
 
     # mc "And what do you mean it was your first time? {w}Don't you make training weapons for Yui?"
-    mc "And what do you mean it was your first time? {w}Don't you make training weapons for Yui?"
+    mc "І як це розуміти — «вперше»? {w}Хіба ти не робила тренувальну зброю для Юї?"
 
 # game/game/mayu_events.rpy:1616
 translate ukrainian mayu_eventuno_fcdeacce:
 
     # ma "But they are quite simple! {w}Not as detailed as the one I made for you."
-    ma "But they are quite simple! {w}Not as detailed as the one I made for you."
+    ma "Але вона до біса проста! {w}Не така детальна, як ця катана, яку я зробила для тебе."
 
 # game/game/mayu_events.rpy:1617
 translate ukrainian mayu_eventuno_009e6465:
 
     # mc "Well, it was personalized for Ryoko after all."
-    mc "Well, it was personalized for Ryoko after all."
+    mc "Ну, зрештою, вона була спеціально для Рьоко."
 
 # game/game/mayu_events.rpy:1619
 translate ukrainian mayu_eventuno_64e72ed2:
 
     # mc "Although, it looked so good, I thought you were an expert at making weapons too."
-    mc "Although, it looked so good, I thought you were an expert at making weapons too."
+    mc "До того ж вона виглядала неймовірно. Я думав, що ти ще й талановита зброярка."
 
 # game/game/mayu_events.rpy:1621
 translate ukrainian mayu_eventuno_19bdfbbb:
 
     # ma "Oh, stop it~"
-    ma "Oh, stop it~"
+    ma "Ох, припини~"
 
 # game/game/mayu_events.rpy:1624
 translate ukrainian mayu_eventuno_8f437cd4:
 
     # mc "Eh-{w=0.3}{nw}"
-    mc "Eh-{w=0.3}{nw}"
+    mc "Ем-{w=0.3}{nw}"
 
 # game/game/mayu_events.rpy:1627
 translate ukrainian mayu_eventuno_74ee968c:
 
     # ma "It's a pretty mediocre job compared to what my mother does."
-    ma "It's a pretty mediocre job compared to what my mother does."
+    ma "Це досить посередня робота порівняно з тим, що створювала моя мама."
 
 # game/game/mayu_events.rpy:1628
 translate ukrainian mayu_eventuno_2b35b6fe:
@@ -2680,73 +2680,73 @@ translate ukrainian mayu_eventuno_2b35b6fe:
 translate ukrainian mayu_eventuno_1839c78e:
 
     # ma "Mmm?"
-    ma "Mmm?"
+    ma "Ммм?"
 
 # game/game/mayu_events.rpy:1632
 translate ukrainian mayu_eventuno_e050bf6e:
 
     # mc "Compared to your mother's?"
-    mc "Compared to your mother's?"
+    mc "З тим, що створювала твоя мама?"
 
 # game/game/mayu_events.rpy:1633
 translate ukrainian mayu_eventuno_0c8aefe5:
 
     # mc "So she taught you all this?"
-    mc "So she taught you all this?"
+    mc "Отже, це вона тебе всього навчила?"
 
 # game/game/mayu_events.rpy:1635
 translate ukrainian mayu_eventuno_1eeca148:
 
     # ma "Of course! {w}She taught me the way of the wood."
-    ma "Of course! {w}She taught me the way of the wood."
+    ma "Звісно! {w}Вона відкрила мені шлях осягнення дерева."
 
 # game/game/mayu_events.rpy:1636
 translate ukrainian mayu_eventuno_ea0f6982:
 
     # mc "Is she in the village?"
-    mc "Is she in the village?"
+    mc "Вона теж десь у цьому селищі?"
 
 # game/game/mayu_events.rpy:1640
 translate ukrainian mayu_eventuno_882508e7:
 
     # ma "No, she left a long time ago."
-    ma "No, she left a long time ago."
+    ma "Ні, вона вже давно його полишила."
 
 # game/game/mayu_events.rpy:1642
 translate ukrainian mayu_eventuno_7fc34aa3:
 
     # ma "According to her, she couldn't be limited to wood."
-    ma "According to her, she couldn't be limited to wood."
+    ma "З її слів, вона більше не могла обмежувати себе лише деревом."
 
 # game/game/mayu_events.rpy:1644
 translate ukrainian mayu_eventuno_ad8fa3c7:
 
     # ma "The last thing she told me was that she wanted to be the best blacksmith in the world."
-    ma "The last thing she told me was that she wanted to be the best blacksmith in the world."
+    ma "Останнє, що я від неї чула, так це те, що вона бажає стати найкращою ковалькою в усьому світі."
 
 # game/game/mayu_events.rpy:1645
 translate ukrainian mayu_eventuno_8e24edef:
 
     # mc "Blacksmith? {w}Going from making furniture to weapons and armor is an important change."
-    mc "Blacksmith? {w}Going from making furniture to weapons and armor is an important change."
+    mc "Ковалькою? {w}Перейти від виготовлення меблів до виробництва зброї та обладунків — це неабияка зміна."
 
 # game/game/mayu_events.rpy:1647
 translate ukrainian mayu_eventuno_3a4e3493:
 
     # ma "You are an adventurer, aren't you? {w}Maybe someday you'll meet her in a village full of them."
-    ma "You are an adventurer, aren't you? {w}Maybe someday you'll meet her in a village full of them."
+    ma "Ти ж пригодник, правильно? {w}Можливо, одного дня ти її зустрінеш в поселенні, сповненому ковалів."
 
 # game/game/mayu_events.rpy:1649
 translate ukrainian mayu_eventuno_2d436547:
 
     # ma "She is-"
-    ma "She is-"
+    ma "Вона-"
 
 # game/game/mayu_events.rpy:1651
 translate ukrainian mayu_eventuno_308737c8:
 
     # mc "Wait! {w}I bet if I get to meet her, I'll know immediately that she is your mother."
-    mc "Wait! {w}I bet if I get to meet her, I'll know immediately that she is your mother." with vpunch
+    mc "Не кажи! {w}Б'юся об заклад, якщо я її зустріну, то точно зрозумію, що вона — твоя мама." with vpunch
 
 # game/game/mayu_events.rpy:1653
 translate ukrainian mayu_eventuno_9ddc03d3:
@@ -2758,43 +2758,43 @@ translate ukrainian mayu_eventuno_9ddc03d3:
 translate ukrainian mayu_eventuno_d3d2d395:
 
     # ma "Now that you put it that way... it sounds more fun!"
-    ma "Now that you put it that way... it sounds more fun!"
+    ma "Коли вже ти це вигадав... звучить значно веселіше!"
 
 # game/game/mayu_events.rpy:1657
 translate ukrainian mayu_eventuno_a4af4b45:
 
     # ma "But at least let me give you a hint."
-    ma "But at least let me give you a hint."
+    ma "Але принаймні дозволь мені дати тобі підказку."
 
 # game/game/mayu_events.rpy:1659
 translate ukrainian mayu_eventuno_de55db6b:
 
     # ma "She is quite passionate about her work, even more so than I am."
-    ma "She is quite passionate about her work, even more so than I am."
+    ma "Вона дуже захоплена своєю роботою, навіть більше, ніж я."
 
 # game/game/mayu_events.rpy:1660
 translate ukrainian mayu_eventuno_ce2d7abf:
 
     # t "That's something I was already thinking."
-    t "That's something I was already thinking."
+    t "Я це вже й так здогадався."
 
 # game/game/mayu_events.rpy:1662
 translate ukrainian mayu_eventuno_683da337:
 
     # mc "I'll let you know if I ever see her."
-    mc "I'll let you know if I ever see her."
+    mc "Обов'язково тобі розкажу, якщо колись її зустріну."
 
 # game/game/mayu_events.rpy:1664
 translate ukrainian mayu_eventuno_ebe0aca5:
 
     # ma "You know where to find me!"
-    ma "You know where to find me!"
+    ma "Ти знаєш, де мене шукати!"
 
 # game/game/mayu_events.rpy:1665
 translate ukrainian mayu_eventuno_4ecb8a04:
 
     # mc "What are you doing now?"
-    mc "What are you doing now?"
+    mc "До речі, чим ти зараз зайнята?"
 
 # game/game/mayu_events.rpy:1666
 translate ukrainian mayu_eventuno_9ddc03d3_1:
@@ -2806,31 +2806,31 @@ translate ukrainian mayu_eventuno_9ddc03d3_1:
 translate ukrainian mayu_eventuno_e26238e8:
 
     # ma "Aaahhg~~"
-    ma "Aaahhg~~"
+    ma "{i}Аааххг~~{/i}"
 
 # game/game/mayu_events.rpy:1669
 translate ukrainian mayu_eventuno_e0432a3b:
 
     # ma "You reminded me how bored I was..."
-    ma "You reminded me how bored I was..."
+    ma "Ти мені нагадав, як же я знудилася..."
 
 # game/game/mayu_events.rpy:1670
 translate ukrainian mayu_eventuno_5db3b4aa:
 
     # mc "Don't you have anything to work on?"
-    mc "Don't you have anything to work on?"
+    mc "Невже в тебе немає жодної роботи для мене?"
 
 # game/game/mayu_events.rpy:1672
 translate ukrainian mayu_eventuno_e809037f:
 
     # ma "No, I've already finished everything I needed to do."
-    ma "No, I've already finished everything I needed to do."
+    ma "Ні, наразі з усіма справами покінчено."
 
 # game/game/mayu_events.rpy:1673
 translate ukrainian mayu_eventuno_6f7850d1:
 
     # mc "And you don't make furniture for yourself?"
-    mc "And you don't make furniture for yourself?"
+    mc "А ти не робиш меблі для себе?"
 
 # game/game/mayu_events.rpy:1674
 translate ukrainian mayu_eventuno_9ddc03d3_2:
@@ -2842,133 +2842,133 @@ translate ukrainian mayu_eventuno_9ddc03d3_2:
 translate ukrainian mayu_eventuno_22b7955b:
 
     # ma "What?!"
-    ma "What?!" with vpunch
+    ma "Шо?!" with vpunch
 
 # game/game/mayu_events.rpy:1677
 translate ukrainian mayu_eventuno_ae68216f:
 
     # mc "Well... {w}if I had your skills, I would make a lot of things for myself."
-    mc "Well... {w}if I had your skills, I would make a lot of things for myself."
+    mc "Ну... {w}Якби в мене були твої навички, я б створив купу речей для себе."
 
 # game/game/mayu_events.rpy:1679
 translate ukrainian mayu_eventuno_a34947f4:
 
     # ma "You're right, I have not built anything for myself during all this time and I have been left with the thought that everything must come from some request."
-    ma "You're right, I have not built anything for myself during all this time and I have been left with the thought that everything must come from some request."
+    ma "А й справді, за весь цей час я так нічого й не змайструвала для себе. І я чогось собі надумала, що все має робитися лише на замовлення."
 
 # game/game/mayu_events.rpy:1681
 translate ukrainian mayu_eventuno_51533169:
 
     # ma "No, but it would be inappropriate for me to take advantage of my great ability to indulge in such luxuries as wasting good material on things that will not serve the public good."
-    ma "No, but it would be inappropriate for me to take advantage of my great ability to indulge in such luxuries as wasting good material on things that will not serve the public good."
+    ma "Та ні, просто з моїм хистом якось негоже дозволяти собі таку розкіш — переводити добрий матеріал на речі, від яких людям жодної користі."
 
 # game/game/mayu_events.rpy:1683
 translate ukrainian mayu_eventuno_c1a5b29b:
 
     # ma "{size=-5}But he is right, why not take advantage of the good situation we are in right now and give myself those treats that any normal person could have, {w}I'm not doing anything wrong, {w}you're not doing anything wrong."
-    ma "{size=-5}But he is right, why not take advantage of the good situation we are in right now and give myself those treats that any normal person could have, {w}I'm not doing anything wrong, {w}you're not doing anything wrong."
+    ma "{size=-5}Але ж він має рацію: чому б не скористатися вдалою нагодою і не потішити себе тим, що може дозволити собі кожна звичайна людина? {w}Я ж не роблю нічого поганого, {w}так, ти нічого поганого не робиш."
 
 # game/game/mayu_events.rpy:1684
 translate ukrainian mayu_eventuno_80a943ac:
 
     # t "She is making me sick with so many words."
-    t "She is making me sick with so many words."
+    t "Мені вже погано від усієї кількості слів, які вона генерує."
 
 # game/game/mayu_events.rpy:1686
 translate ukrainian mayu_eventuno_aa82262f:
 
     # mc "Is it really something you have to think about a lot?"
-    mc "Is it really something you have to think about a lot?"
+    mc "Хіба це дійсно потребує такої кількості роздумів?"
 
 # game/game/mayu_events.rpy:1688
 translate ukrainian mayu_eventuno_284104b9:
 
     # ma "It's kind of tempting, but if I started with one, I wouldn't stop."
-    ma "It's kind of tempting, but if I started with one, I wouldn't stop."
+    ma "Це, звичайно, спокусливо, але варто мені почати, і мене вже не зупинити."
 
 # game/game/mayu_events.rpy:1690
 translate ukrainian mayu_eventuno_38d8cb57:
 
     # ma "And I shouldn't waste wood on something I may not use..."
-    ma "And I shouldn't waste wood on something I may not use..."
+    ma "І було б прикро переводити деревину на речі, якими я б не користувалася..."
 
 # game/game/mayu_events.rpy:1691
 translate ukrainian mayu_eventuno_fa45c8f0:
 
     # mc "That is the way of the wood?"
-    mc "That is the way of the wood?"
+    mc "І в цьому полягає шлях осягнення дерева?"
 
 # game/game/mayu_events.rpy:1693
 translate ukrainian mayu_eventuno_818c2b6e:
 
     # ma "I see you are catching on!"
-    ma "I see you are catching on!" with vpunch
+    ma "Бачу, ти починаєш розуміти!" with vpunch
 
 # game/game/mayu_events.rpy:1695
 translate ukrainian mayu_eventuno_b01c4992:
 
     # ma "M-Maybe you want to learn too?"
-    ma "M-Maybe you want to learn too?" with hpunch
+    ma "М-Можливо, ти теж бажаєш навчитися?" with hpunch
 
 # game/game/mayu_events.rpy:1696
 translate ukrainian mayu_eventuno_363f9e56:
 
     # mc "Mnnmn mnm!"
-    mc "Mnnmn mnm!" with vpunch
+    mc "Мннмн мнм!" with vpunch
 
 # game/game/mayu_events.rpy:1697
 translate ukrainian mayu_eventuno_7d4d0abf:
 
     # ma "Humn, I see!"
-    ma "Humn, I see!" with hpunch
+    ma "Хммн, ясно!" with hpunch
 
 # game/game/mayu_events.rpy:1699
 translate ukrainian mayu_eventuno_0644956f:
 
     # mc "I told you I can't talk if you get like this."
-    mc "I told you I can't talk if you get like this."
+    mc "Я вже тобі казав, що мені так важко розмовляти."
 
 # game/game/mayu_events.rpy:1701
 translate ukrainian mayu_eventuno_62492fab:
 
     # ma "I'll show you!"
-    ma "I'll show you!" with vpunch
+    ma "Я тобі покажу!" with vpunch
 
 # game/game/mayu_events.rpy:1702
 translate ukrainian mayu_eventuno_bf897540:
 
     # mc "But I didn't say ye-"
-    mc "But I didn't say ye-"
+    mc "Але я ще не пого-"
 
 # game/game/mayu_events.rpy:1704
 translate ukrainian mayu_eventuno_32037e15:
 
     # ma "First let me show you my life partner!"
-    ma "First let me show you my life partner!" with vpunch
+    ma "Спершу дозволь мені представити мого супутника по життю!" with vpunch
 
 # game/game/mayu_events.rpy:1705
 translate ukrainian mayu_eventuno_2d952a70:
 
     # t "She looks so excited that I don't want to stop her..."
-    t "She looks so excited that I don't want to stop her..."
+    t "Вона така радісна, що я не хочу її зупиняти..."
 
 # game/game/mayu_events.rpy:1707
 translate ukrainian mayu_eventuno_abc387e5:
 
     # ma "Without my best friend, I couldn't do all this."
-    ma "Without my best friend, I couldn't do all this."
+    ma "Я б нічого цього не змогла зробити, якби не мій найкращий друг."
 
 # game/game/mayu_events.rpy:1709
 translate ukrainian mayu_eventuno_dac98717:
 
     # ma "It has been with me for as long as I can remember."
-    ma "It has been with me for as long as I can remember."
+    ma "Він був зі мною, відколи я себе пам'ятаю."
 
 # game/game/mayu_events.rpy:1711
 translate ukrainian mayu_eventuno_261bc530:
 
     # ma "I could never be far from my ham-"
-    ma "I could never be far from my ham-"
+    ma "Я ніколи не залишу свого моло-"
 
 # game/game/mayu_events.rpy:1713
 translate ukrainian mayu_eventuno_9ddc03d3_3:
@@ -2980,19 +2980,19 @@ translate ukrainian mayu_eventuno_9ddc03d3_3:
 translate ukrainian mayu_eventuno_66dce30f:
 
     # mc "Ah?"
-    mc "Ah?"
+    mc "Ах?"
 
 # game/game/mayu_events.rpy:1716
 translate ukrainian mayu_eventuno_421f286d:
 
     # mc "Oh, it's a little caterpillar."
-    mc "Oh, it's a little caterpillar."
+    mc "О, це ж маленька гусінь."
 
 # game/game/mayu_events.rpy:1718
 translate ukrainian mayu_eventuno_8734c77d:
 
     # mc "Haha, it's waving at you."
-    mc "Haha, it's waving at you."
+    mc "Хаха, вона тобі махає."
 
 # game/game/mayu_events.rpy:1719
 translate ukrainian mayu_eventuno_9ddc03d3_4:
@@ -3004,19 +3004,19 @@ translate ukrainian mayu_eventuno_9ddc03d3_4:
 translate ukrainian mayu_eventuno_e21a9f96:
 
     # mc "Ma-"
-    mc "Ma-"
+    mc "Ма-"
 
 # game/game/mayu_events.rpy:1722
 translate ukrainian mayu_eventuno_fb2e5377:
 
     # mc "Eh?"
-    mc "Eh?"
+    mc "Е?"
 
 # game/game/mayu_events.rpy:1724
 translate ukrainian mayu_eventuno_6355b9db:
 
     # mc "Mayu!"
-    mc "Mayu!" with vpunch
+    mc "Маю!" with vpunch
 
 # game/game/mayu_events.rpy:1730
 translate ukrainian mayu_eventuno_a0c826f8:
@@ -3028,7 +3028,7 @@ translate ukrainian mayu_eventuno_a0c826f8:
 translate ukrainian mayu_eventuno_6093e3a8:
 
     # mc "Hey! {w}Answer me!"
-    mc "Hey! {w}Answer me!" with vpunch
+    mc "Агов! {w}Відповідай мені!" with vpunch
 
 # game/game/mayu_events.rpy:1742
 translate ukrainian mayu_eventdos_9ddc03d3:
@@ -3040,55 +3040,55 @@ translate ukrainian mayu_eventdos_9ddc03d3:
 translate ukrainian mayu_eventdos_fc656565:
 
     # ma "Why are you looking at me like that?"
-    ma "Why are you looking at me like that?"
+    ma "Чому ти на мене так дивишся?"
 
 # game/game/mayu_events.rpy:1745
 translate ukrainian mayu_eventdos_f55e6501:
 
     # mc "Wha-"
-    mc "Wha-"
+    mc "Що-"
 
 # game/game/mayu_events.rpy:1747
 translate ukrainian mayu_eventdos_c88e723e:
 
     # ma "I admit it! {w}You are very insistent!"
-    ma "I admit it! {w}You are very insistent!" with hpunch
+    ma "Я це визнаю! {w}Ти дуже наполегливий!" with hpunch
 
 # game/game/mayu_events.rpy:1748
 translate ukrainian mayu_eventdos_e0715dbc:
 
     # mc "But-"
-    mc "But-"
+    mc "Але-"
 
 # game/game/mayu_events.rpy:1750
 translate ukrainian mayu_eventdos_26f033e2:
 
     # ma "Yes it is true! {w}I'm afraid of insects!"
-    ma "Yes it is true! {w}I'm afraid of insects!" with vpunch
+    ma "Так, це правда! {w}Я боюся комах!" with vpunch
 
 # game/game/mayu_events.rpy:1752
 translate ukrainian mayu_eventdos_d9b0568f:
 
     # ma "That's what you wanted to hear?"
-    ma "That's what you wanted to hear?"
+    ma "Ти це хотів почути?"
 
 # game/game/mayu_events.rpy:1753
 translate ukrainian mayu_eventdos_8c6f79c8:
 
     # mc "But I just came to-"
-    mc "But I just came to-"
+    mc "Але я просто зайшов, щоб-"
 
 # game/game/mayu_events.rpy:1755
 translate ukrainian mayu_eventdos_43d2a669:
 
     # ma "I know you are now suspicious of my capabilities!"
-    ma "I know you are now suspicious of my capabilities!"
+    ma "Я знаю, що ти тепер сумніваєшся в моїх здібностях!"
 
 # game/game/mayu_events.rpy:1758
 translate ukrainian mayu_eventdos_aa74a9ef:
 
     # ma "But don't stop giving me jobs!"
-    ma "But don't stop giving me jobs!" with hpunch
+    ma "Але, будь ласка, не припиняй давати мені роботу!" with hpunch
 
 # game/game/mayu_events.rpy:1759
 translate ukrainian mayu_eventdos_2b35b6fe:
@@ -3100,265 +3100,265 @@ translate ukrainian mayu_eventdos_2b35b6fe:
 translate ukrainian mayu_eventdos_c0a426d5:
 
     # ma "I promise I will change, don't leave me for another!"
-    ma "I promise I will change, don't leave me for another!" with hpunch
+    ma "Я обіцяю, що змінюся, не залишай мене заради іншої!" with hpunch
 
 # game/game/mayu_events.rpy:1762
 translate ukrainian mayu_eventdos_1f8b91f4:
 
     # mc "Nnmm nnm!"
-    mc "Nnmm nnm!"
+    mc "Ннмм ннм!"
 
 # game/game/mayu_events.rpy:1764
 translate ukrainian mayu_eventdos_8eca21db:
 
     # ma "Don't tell me that!"
-    ma "Don't tell me that!" with vpunch
+    ma "Не кажи мені цього!" with vpunch
 
 # game/game/mayu_events.rpy:1766
 translate ukrainian mayu_eventdos_7b43dc7c:
 
     # mc "Thank you for your work!"
-    mc "Thank you for your work!" with vpunch
+    mc "Дякую тобі за роботу!" with vpunch
 
 # game/game/mayu_events.rpy:1767
 translate ukrainian mayu_eventdos_01ad9f50:
 
     # ma "NooOo!"
-    ma "NooOo!"
+    ma "НііІі!"
 
 # game/game/mayu_events.rpy:1769
 translate ukrainian mayu_eventdos_39765797:
 
     # ma "Ah?"
-    ma "Ah?"
+    ma "А?"
 
 # game/game/mayu_events.rpy:1770
 translate ukrainian mayu_eventdos_3cda9d5f:
 
     # t "This girl doesn't know what personal space is."
-    t "This girl doesn't know what personal space is."
+    t "Вона взагалі не чула про «особистий простір»."
 
 # game/game/mayu_events.rpy:1771
 translate ukrainian mayu_eventdos_a9b519c6:
 
     # mc "You did a good job at my house."
-    mc "You did a good job at my house."
+    mc "Ти гарно впоралася в моєму домі."
 
 # game/game/mayu_events.rpy:1773
 translate ukrainian mayu_eventdos_8a9f760b:
 
     # ma "Weren't you coming to cut my contract because I'm afraid of insects?"
-    ma "Weren't you coming to cut my contract because I'm afraid of insects?"
+    ma "Хіба ти не приходив порвати зі мною всі зв'язки тому, що я боюся комах?"
 
 # game/game/mayu_events.rpy:1774
 translate ukrainian mayu_eventdos_ccd74bbf:
 
     # mc "We never made any contract! {w}And why would your fear of insects influence anything?"
-    mc "We never made any contract! {w}And why would your fear of insects influence anything?"
+    mc "У нас ще не було жодних зв'язків! {w}І до чого взагалі тут твій страх комах?"
 
 # game/game/mayu_events.rpy:1776
 translate ukrainian mayu_eventdos_d13cfd5b:
 
     # ma "Because you would be wary of someone who is afraid of those tiny things with thousands of legs."
-    ma "Because you would be wary of someone who is afraid of those tiny things with thousands of legs."
+    ma "Бо ти б із пересторогою дивився на того, хто боїться цих крихітних істот із тисячею лапок."
 
 # game/game/mayu_events.rpy:1778
 translate ukrainian mayu_eventdos_f2e9da5b:
 
     # ma "Just thinking about them makes my skin crawl."
-    ma "Just thinking about them makes my skin crawl."
+    ma "Від однієї лише думки про них у мене мурашки по шкірі."
 
 # game/game/mayu_events.rpy:1779
 translate ukrainian mayu_eventdos_96fc7381:
 
     # mc "I don't care if you are afraid of insects."
-    mc "I don't care if you are afraid of insects."
+    mc "Для мене немає жодного значення твій страх перед комахами."
 
 # game/game/mayu_events.rpy:1781
 translate ukrainian mayu_eventdos_b1de81d7:
 
     # ma "Of those who have many legs and crawl!"
-    ma "Of those who have many legs and crawl!" with hpunch
+    ma "Перед повзучими багатоногими створіннями!" with hpunch
 
 # game/game/mayu_events.rpy:1782
 translate ukrainian mayu_eventdos_119ee040:
 
     # mc "S-Sure... {w}everyone is afraid of something."
-    mc "S-Sure... {w}everyone is afraid of something."
+    mc "З-Звісно... {w}кожен має певні страхи."
 
 # game/game/mayu_events.rpy:1784
 translate ukrainian mayu_eventdos_31d0debf:
 
     # ma "So you won't break our contract?"
-    ma "So you won't break our contract?"
+    ma "То ти не збираєшся розривати наші зв'язки?"
 
 # game/game/mayu_events.rpy:1785
 translate ukrainian mayu_eventdos_01524534:
 
     # mc "How much longer are you going to be on the table?"
-    mc "How much longer are you going to be on the table?"
+    mc "Скільки ще ти плануєш сидіти на тому столі?"
 
 # game/game/mayu_events.rpy:1787
 translate ukrainian mayu_eventdos_e4be6021:
 
     # mc "Sigh*"
-    mc "Sigh*"
+    mc "{i}*Хааах*{/i}"
 
 # game/game/mayu_events.rpy:1788
 translate ukrainian mayu_eventdos_38ad8495:
 
     # mc "No... {w}and what do you mean by that?"
-    mc "No... {w}and what do you mean by that?"
+    mc "Ні... {w}і про що ти взагалі?"
 
 # game/game/mayu_events.rpy:1790
 translate ukrainian mayu_eventdos_57a2709d:
 
     # ma "Don't play dumb, every builder knows that when she finds the right one, she must make a contract immediately!"
-    ma "Don't play dumb, every builder knows that when she finds the right one, she must make a contract immediately!"
+    ma "Не прикидайся — кожна майстриня знає: коли вона знайде того самого, треба негайно вкласти контракт!"
 
 # game/game/mayu_events.rpy:1791
 translate ukrainian mayu_eventdos_b83ea99c:
 
     # ma "Or so my mother used to say."
-    ma "Or so my mother used to say."
+    ma "Ну, або так казала моя мама."
 
 # game/game/mayu_events.rpy:1792
 translate ukrainian mayu_eventdos_4698326e:
 
     # mc "Eh-"
-    mc "Eh-"
+    mc "Е-"
 
 # game/game/mayu_events.rpy:1794
 translate ukrainian mayu_eventdos_f8a9f5df:
 
     # ma "She didn't explain anything else, but I think she was referring to you, because you make me work so hard!"
-    ma "She didn't explain anything else, but I think she was referring to you, because you make me work so hard!"
+    ma "Вона більше нічого не пояснювала. Але ти гарно підходиш під цей опис, адже змушуєш мене так старанно працювати!"
 
 # game/game/mayu_events.rpy:1796
 translate ukrainian mayu_eventdos_8605fc13:
 
     # ma "And that time we went in search of the tree, you saw me more than I can see myself."
-    ma "And that time we went in search of the tree, you saw me more than I can see myself."
+    ma "А ще, коли ми тоді ходили на пошуки дерева, ти побачив у мені більше, ніж я сама здатна розгледіти."
 
 # game/game/mayu_events.rpy:1797
 translate ukrainian mayu_eventdos_08997cd7:
 
     # ma "It could be said that you signed it differently~"
-    ma "It could be said that you signed it differently~"
+    ma "Можна вважати, що ти вже підписався, але трохи інакше~"
 
 # game/game/mayu_events.rpy:1798
 translate ukrainian mayu_eventdos_6dfcda7f:
 
     # mc "But that was because we were both affected by the spores!"
-    mc "But that was because we were both affected by the spores!" with vpunch
+    mc "Але це все трапилося через ефект від спор!" with vpunch
 
 # game/game/mayu_events.rpy:1799
 translate ukrainian mayu_eventdos_854619ad:
 
     # mc "And it was you who didn't tell me about that!"
-    mc "And it was you who didn't tell me about that!"
+    mc "І це ти не попередила мене про таке!"
 
 # game/game/mayu_events.rpy:1801
 translate ukrainian mayu_eventdos_06dacd32:
 
     # ma "Owa~ {w}Don't remind me!~"
-    ma "Owa~ {w}Don't remind me!~"
+    ma "Овва~ {w}Не нагадуй мені!~"
 
 # game/game/mayu_events.rpy:1802
 translate ukrainian mayu_eventdos_5505c4fc:
 
     # mc "But you said it was an accident."
-    mc "But you said it was an accident."
+    mc "Але ти сама сказала, що це просто випадковість."
 
 # game/game/mayu_events.rpy:1804
 translate ukrainian mayu_eventdos_69fee2b6:
 
     # ma "I said that? {w}Well, she just doesn't have to know."
-    ma "I said that? {w}Well, she just doesn't have to know."
+    ma "Справді казала? {w}Ну, їй не обов'язково про це знати."
 
 # game/game/mayu_events.rpy:1806
 translate ukrainian mayu_eventdos_4f96fe64:
 
     # ma "If she found out we did it before signing the contract, {w}she'd shove a piece of furniture up your ass."
-    ma "If she found out we did it before signing the contract, {w}she'd shove a piece of furniture up your ass."
+    ma "Якщо вона дізнається, що ми це зробили ще до підписання контракту, {w}вона тобі меблі в саму дупу засуне."
 
 # game/game/mayu_events.rpy:1807
 translate ukrainian mayu_eventdos_4934eeac:
 
     # mc "U-Up my ass?"
-    mc "U-Up my ass?"
+    mc "У с-саму дупу?"
 
 # game/game/mayu_events.rpy:1808
 translate ukrainian mayu_eventdos_e25ade84:
 
     # ma "Or something like that, {w}well, she just doesn't have to know."
-    ma "Or something like that, {w}well, she just doesn't have to know."
+    ma "Ну чи щось таке. {w}Тож їй не треба знати."
 
 # game/game/mayu_events.rpy:1809
 translate ukrainian mayu_eventdos_c83c5925:
 
     # t "What?!"
-    t "What?!" with vpunch
+    t "Якого?!" with vpunch
 
 # game/game/mayu_events.rpy:1810
 translate ukrainian mayu_eventdos_6e2afaeb:
 
     # t "I don't want to meet her mother anymore!"
-    t "I don't want to meet her mother anymore!"
+    t "Я більше не хочу зустрітися з її мамою!"
 
 # game/game/mayu_events.rpy:1812
 translate ukrainian mayu_eventdos_d432d7b3:
 
     # ma "But don't worry, all I care about is that you keep giving me jobs and let me take care of your house and everything else you can think of that I can do."
-    ma "But don't worry, all I care about is that you keep giving me jobs and let me take care of your house and everything else you can think of that I can do."
+    ma "Але не хвилюйся. Усе, що мене турбує, — аби ти продовжував давати мені роботу, і дозволяв дбати про твій будинок та все інше, якщо впевнений, що я з цим впораюся."
 
 # game/game/mayu_events.rpy:1813
 translate ukrainian mayu_eventdos_fc9850bb:
 
     # mc "That's... {w}good to know..."
-    mc "That's... {w}good to know..."
+    mc "Матиму... {w}на увазі..."
 
 # game/game/mayu_events.rpy:1814
 translate ukrainian mayu_eventdos_914c34cd:
 
     # t "I don't want to talk about this anymore."
-    t "I don't want to talk about this anymore."
+    t "Я більше не хочу чіпати цю тему."
 
 # game/game/mayu_events.rpy:1816
 translate ukrainian mayu_eventdos_6355b9db:
 
     # mc "Mayu!"
-    mc "Mayu!" with vpunch
+    mc "Маю!" with vpunch
 
 # game/game/mayu_events.rpy:1817
 translate ukrainian mayu_eventdos_a4c2b178:
 
     # ma "Uhm?"
-    ma "Uhm?"
+    ma "Угм?"
 
 # game/game/mayu_events.rpy:1818
 translate ukrainian mayu_eventdos_1b3e3181:
 
     # mc "I remember you were going to explain something about your hammer that time."
-    mc "I remember you were going to explain something about your hammer that time."
+    mc "Я згадав, що ти хотіла мені розповісти щось про свій молоток минулого разу."
 
 # game/game/mayu_events.rpy:1820
 translate ukrainian mayu_eventdos_849dc57c:
 
     # ma "Oooh!"
-    ma "Oooh!"
+    ma "Ооо!"
 
 # game/game/mayu_events.rpy:1822
 translate ukrainian mayu_eventdos_d7eb10df:
 
     # ma "Are you really interested in the world of wood?"
-    ma "Are you really interested in the world of wood?" with vpunch
+    ma "Тебе справді так зацікавив світ роботи з деревом?" with vpunch
 
 # game/game/mayu_events.rpy:1823
 translate ukrainian mayu_eventdos_d138ffa1:
 
     # mc "Get off the ta-"
-    mc "Get off the ta-"
+    mc "Злізь зі стол-"
 
 # game/game/mayu_events.rpy:1831
 translate ukrainian mayu_eventdos_2b35b6fe_1:
@@ -3382,223 +3382,223 @@ translate ukrainian mayu_eventdos_2b35b6fe_2:
 translate ukrainian mayu_eventdos_1520624d:
 
     # t "To think that this is the only way to see her so quiet and calm."
-    t "To think that this is the only way to see her so quiet and calm."
+    t "Подумати тільки, що це єдиний спосіб побачити її такою спокійною та тихою."
 
 # game/game/mayu_events.rpy:1837
 translate ukrainian mayu_eventdos_e050523a:
 
     # t "Ah, I mustn't think like that, I should help her."
-    t "Ah, I mustn't think like that, I should help her."
+    t "Ах, зараз не про це я маю думати, треба їй допомогти."
 
 # game/game/mayu_events.rpy:1838
 translate ukrainian mayu_eventdos_69c5c581:
 
     # ma "I'll show you!"
-    ma "I'll show you!"
+    ma "Я тобі покажу!"
 
 # game/game/mayu_events.rpy:1839
 translate ukrainian mayu_eventdos_2c3ad820:
 
     # t "Eh?"
-    t "Eh?"
+    t "Е?"
 
 # game/game/mayu_events.rpy:1841
 translate ukrainian mayu_eventdos_b2ade748:
 
     # ma "My mother gave it to me when I was little."
-    ma "My mother gave it to me when I was little."
+    ma "Моя мама подарувала мені його, коли я була малою."
 
 # game/game/mayu_events.rpy:1842
 translate ukrainian mayu_eventdos_e1a5bd64:
 
     # t "She wants me to ignore what just happened...?"
-    t "She wants me to ignore what just happened...?"
+    t "Вона хоче, аби я заплющив очі на все, що щойно трапилося...?"
 
 # game/game/mayu_events.rpy:1844
 translate ukrainian mayu_eventdos_33b7cbd1:
 
     # ma "She made it with her own hands."
-    ma "She made it with her own hands."
+    ma "Вона зробила його власними руками."
 
 # game/game/mayu_events.rpy:1845
 translate ukrainian mayu_eventdos_24ed5bcf:
 
     # mc "Your mother sounds like she can do anything."
-    mc "Your mother sounds like she can do anything."
+    mc "Враження, ніби твоя мама може створити геть усе."
 
 # game/game/mayu_events.rpy:1847
 translate ukrainian mayu_eventdos_79f65865:
 
     # ma "That's how she is!"
-    ma "That's how she is!"
+    ma "Така вже вона!"
 
 # game/game/mayu_events.rpy:1849
 translate ukrainian mayu_eventdos_ddabc3b7:
 
     # y "Mayu?"
-    y "Mayu?"
+    y "Маю?"
 
 # game/game/mayu_events.rpy:1850
 translate ukrainian mayu_eventdos_03fb3e88:
 
     # mc "Mmm?"
-    mc "Mmm?"
+    mc "Гмм?"
 
 # game/game/mayu_events.rpy:1852
 translate ukrainian mayu_eventdos_b504092a:
 
     # y "Are you ok? Why is everything so messy?"
-    y "Are you ok? Why is everything so messy?"
+    y "Ти як? Чому тут такий безлад?"
 
 # game/game/mayu_events.rpy:1853
 translate ukrainian mayu_eventdos_56fb1647:
 
     # mc "Yui?"
-    mc "Yui?"
+    mc "Юї?"
 
 # game/game/mayu_events.rpy:1854
 translate ukrainian mayu_eventdos_91a05ea1:
 
     # ma "Yui!"
-    ma "Yui!" with vpunch
+    ma "Юї!" with vpunch
 
 # game/game/mayu_events.rpy:1856
 translate ukrainian mayu_eventdos_95cc3ba1:
 
     # y "[mc]? {w}Do you also need something from Mayu?"
-    y "[mc]? {w}Do you also need something from Mayu?"
+    y "[name_form('voc')]? {w}У тебе теж справи до Маю?"
 
 # game/game/mayu_events.rpy:1857
 translate ukrainian mayu_eventdos_8040ee70:
 
     # mc "Oh no, we're just having a chat."
-    mc "Oh no, we're just having a chat."
+    mc "О, ні, ми просто спілкуємося."
 
 # game/game/mayu_events.rpy:1858
 translate ukrainian mayu_eventdos_09a6896e:
 
     # ma "What do you need?!"
-    ma "What do you need?!" with vpunch
+    ma "То що тобі потрібно?!" with vpunch
 
 # game/game/mayu_events.rpy:1860
 translate ukrainian mayu_eventdos_47ed8202:
 
     # y "I need to ask you to build something for me."
-    y "I need to ask you to build something for me."
+    y "Я хотіла попросити тебе дещо збудувати для мене."
 
 # game/game/mayu_events.rpy:1861
 translate ukrainian mayu_eventdos_aacfb591:
 
     # ma "Yeees!"
-    ma "Yeees!" with vpunch
+    ma "Тааак!" with vpunch
 
 # game/game/mayu_events.rpy:1863
 translate ukrainian mayu_eventdos_02d06073:
 
     # y "But I have not yet gathered the materials."
-    y "But I have not yet gathered the materials."
+    y "Але я ще не встигла зібрати всі матеріали."
 
 # game/game/mayu_events.rpy:1864
 translate ukrainian mayu_eventdos_dd1ebb7b:
 
     # ma "NOoooO!"
-    ma "NOoooO!"
+    ma "НІіііІ!"
 
 # game/game/mayu_events.rpy:1866
 translate ukrainian mayu_eventdos_c678de5d:
 
     # y "That's why I wanted to show you a drawing so you can tell me how much material I need."
-    y "That's why I wanted to show you a drawing so you can tell me how much material I need."
+    y "І саме тому я хочу показати тобі нарис, аби ти оцінила, скільки матеріалів знадобиться."
 
 # game/game/mayu_events.rpy:1867
 translate ukrainian mayu_eventdos_b610a38e:
 
     # ma "Oh sure!"
-    ma "Oh sure!"
+    ma "О, звісно!"
 
 # game/game/mayu_events.rpy:1869
 translate ukrainian mayu_eventdos_ef85615f:
 
     # t "Mayu's personality is completely carried away by the excitement of building something."
-    t "Mayu's personality is completely carried away by the excitement of building something."
+    t "Захват від створення чогось своїми руками повністю поглинає Маю."
 
 # game/game/mayu_events.rpy:1871
 translate ukrainian mayu_eventdos_04c6d01b:
 
     # ma "{size=-10}Mmm... {w}I see, {w}I see."
-    ma "{size=-10}Mmm... {w}I see, {w}I see."
+        ma "{size=-10}Ммм... {w}Ясненько, {w}ясненько."
 
 # game/game/mayu_events.rpy:1872
 translate ukrainian mayu_eventdos_97feb645:
 
     # y "And why were you here?"
-    y "And why were you here?"
+    y "І навіщо ж ти приходив?"
 
 # game/game/mayu_events.rpy:1873
 translate ukrainian mayu_eventdos_a8254f98:
 
     # mc "I just came to thank Mayu for how she has helped my with my house."
-    mc "I just came to thank Mayu for how she has helped my with my house."
+    mc "Просто прийшов подякувати Маю за те, що вона допомогла з моїм домом."
 
 # game/game/mayu_events.rpy:1875
 translate ukrainian mayu_eventdos_a8c1995a:
 
     # y "I'm glad to hear that you appreciate her work."
-    y "I'm glad to hear that you appreciate her work."
+    y "Рада чути, що ти цінуєш її роботу."
 
 # game/game/mayu_events.rpy:1876
 translate ukrainian mayu_eventdos_0952947c:
 
     # y "She always wanted to repair that house."
-    y "She always wanted to repair that house."
+    y "Вона завжди хотіла полагодити той будинок."
 
 # game/game/mayu_events.rpy:1877
 translate ukrainian mayu_eventdos_8bc7476c:
 
     # ma "{size=-10}Yes... this amount would be enough."
-    ma "{size=-10}Yes... this amount would be enough."
+    ma "{size=-10}Так... цього має вистачити."
 
 # game/game/mayu_events.rpy:1878
 translate ukrainian mayu_eventdos_f1931e66:
 
     # mc "What do you need to build?"
-    mc "What do you need to build?"
+    mc "А що ти хочеш збудувати?"
 
 # game/game/mayu_events.rpy:1880
 translate ukrainian mayu_eventdos_b5a50ec0:
 
     # y "Just reinforcing some walls and replacing others."
-    y "Just reinforcing some walls and replacing others."
+    y "Треба укріпити кілька стін та замінити інші."
 
 # game/game/mayu_events.rpy:1882
 translate ukrainian mayu_eventdos_402edb39:
 
     # ma "Okay, I know how much wood you will need."
-    ma "Okay, I know how much wood you will need."
+    ma "Готово, я знаю, скільки деревини знадобиться."
 
 # game/game/mayu_events.rpy:1884
 translate ukrainian mayu_eventdos_c16390b7:
 
     # y "Perfect, I'll tell my girls that-"
-    y "Perfect, I'll tell my girls that-"
+    y "Чудово, я скажу своїм дівчатам-"
 
 # game/game/mayu_events.rpy:1886
 translate ukrainian mayu_eventdos_f8265560:
 
     # ma "But I have one condition!"
-    ma "But I have one condition!" with vpunch
+    ma "Але в мене є одна умова!" with vpunch
 
 # game/game/mayu_events.rpy:1887
 translate ukrainian mayu_eventdos_e66330e6:
 
     # y "A c-condition...?"
-    y "A c-condition...?"
+    y "У-Умова...?"
 
 # game/game/mayu_events.rpy:1890
 translate ukrainian mayu_eventdos_f7b7ac46:
 
     # ma "[mc] and I will be in charge of collecting the wood."
-    ma "[mc] and I will be in charge of collecting the wood."
+    ma "[name_form('nom')] та я будемо відповідальні за збір."
 
 # game/game/mayu_events.rpy:1891
 translate ukrainian mayu_eventdos_2b35b6fe_3:
@@ -3610,67 +3610,67 @@ translate ukrainian mayu_eventdos_2b35b6fe_3:
 translate ukrainian mayu_eventdos_d00cec0f:
 
     # mc "Wha-"
-    mc "Wha-" with vpunch
+    mc "Га-" with vpunch
 
 # game/game/mayu_events.rpy:1894
 translate ukrainian mayu_eventdos_10f7424c:
 
     # ma "Is that okay with you?"
-    ma "Is that okay with you?"
+    ma "Ти не проти?"
 
 # game/game/mayu_events.rpy:1895
 translate ukrainian mayu_eventdos_91b47e6c:
 
     # y "W-Well... {w}if that's what you want, I have no problem with it."
-    y "W-Well... {w}if that's what you want, I have no problem with it."
+    y "Н-Ну... {w}якщо ти цього хочеш, не бачу причин відмовляти."
 
 # game/game/mayu_events.rpy:1897
 translate ukrainian mayu_eventdos_92043898:
 
     # ma "Perfect, I'll let you know when I have everything ready!"
-    ma "Perfect, I'll let you know when I have everything ready!" with vpunch
+    ma "Домовилися. Я тобі повідомлю, коли все буде готово!" with vpunch
 
 # game/game/mayu_events.rpy:1898
 translate ukrainian mayu_eventdos_11db820a:
 
     # y "Thanks, I should get back to the others."
-    y "Thanks, I should get back to the others."
+    y "Дякую. Мені вже час повертатися до інших."
 
 # game/game/mayu_events.rpy:1900
 translate ukrainian mayu_eventdos_6aa46875:
 
     # y "Bye [mc], byebye Mayu."
-    y "Bye [mc], byebye Mayu."
+    y "Бувай, [name_form('voc')], бувай, Маю."
 
 # game/game/mayu_events.rpy:1901
 translate ukrainian mayu_eventdos_85d5993d:
 
     # ma "Seeya!"
-    ma "Seeya!"
+    ma "Побачимось!"
 
 # game/game/mayu_events.rpy:1902
 translate ukrainian mayu_eventdos_5ad7782b:
 
     # mc "Bye..."
-    mc "Bye..."
+    mc "Бувай..."
 
 # game/game/mayu_events.rpy:1904
 translate ukrainian mayu_eventdos_9e61188b:
 
     # ma "Hehehe~"
-    ma "Hehehe~"
+    ma "Хехехе~"
 
 # game/game/mayu_events.rpy:1906
 translate ukrainian mayu_eventdos_756dd913:
 
     # mc "Hey-{w=0.4}{nw}"
-    mc "Hey-{w=0.4}{nw}"
+    mc "Гей-{w=0.4}{nw}"
 
 # game/game/mayu_events.rpy:1910
 translate ukrainian mayu_eventdos_181a2c42:
 
     # ma "Pleeeease!"
-    ma "Pleeeease!" with vpunch
+    ma "Прошууууу!" with vpunch
 
 # game/game/mayu_events.rpy:1911
 translate ukrainian mayu_eventdos_1d82a7e7:
@@ -3682,67 +3682,67 @@ translate ukrainian mayu_eventdos_1d82a7e7:
 translate ukrainian mayu_eventdos_860e7546:
 
     # ma "I don't want to wait another second doing nothing!"
-    ma "I don't want to wait another second doing nothing!" with hpunch
+    ma "Я ні секунди більше не хочу чекати ще, нічого не роблячи!" with hpunch
 
 # game/game/mayu_events.rpy:1914
 translate ukrainian mayu_eventdos_a4915298:
 
     # mc "I'm going to fall!"
-    mc "I'm going to fall!"
+    mc "Я так упаду!"
 
 # game/game/mayu_events.rpy:1916
 translate ukrainian mayu_eventdos_fab6a566:
 
     # ma "I'll do whatever you want!"
-    ma "I'll do whatever you want!" with vpunch
+    ma "Я зроблю все, що захочеш!" with vpunch
 
 # game/game/mayu_events.rpy:1918
 translate ukrainian mayu_eventdos_482414e8:
 
     # ma "Let's do this work!"
-    ma "Let's do this work!" with vpunch
+    ma "Тільки візьмімося за цю роботу!" with vpunch
 
 # game/game/mayu_events.rpy:1919
 translate ukrainian mayu_eventdos_8018920b:
 
     # mc "Okay! {w}Okay!"
-    mc "Okay! {w}Okay!" with vpunch
+    mc "Добре! {w}Добре!" with vpunch
 
 # game/game/mayu_events.rpy:1921
 translate ukrainian mayu_eventdos_3f6ceaf1:
 
     # ma "Perfect."
-    ma "Perfect."
+    ma "Чудово."
 
 # game/game/mayu_events.rpy:1922
 translate ukrainian mayu_eventdos_3d8f9aab:
 
     # mc "You..."
-    mc "You..."
+    mc "От уже..."
 
 # game/game/mayu_events.rpy:1924
 translate ukrainian mayu_eventdos_e94ac3ba:
 
     # ma "Let's meet outside my house in the morning."
-    ma "Let's meet outside my house in the morning."
+    ma "Зустрінемося біля мого будинку зранку."
 
 # game/game/mayu_events.rpy:1925
 translate ukrainian mayu_eventdos_47032bd8:
 
     # t "I was completely fooled..."
-    t "I was completely fooled..."
+    t "Мене обвели довкола пальця..."
 
 # game/game/mayu_events.rpy:1930
 translate ukrainian mayu_eventdos_5f2b1bdf:
 
     # ma "Don't be late~ {w}I'll be waiting for you."
-    ma "Don't be late~ {w}I'll be waiting for you."
+    ma "Не запізнюйся~ {w}Я чекатиму на тебе."
 
 # game/game/mayu_events.rpy:1931
 translate ukrainian mayu_eventdos_e4be6021_1:
 
     # mc "Sigh*"
-    mc "Sigh*"
+    mc "{i}*Хааах*{/i}"
 
 # game/game/mayu_events.rpy:1937
 translate ukrainian mayu_eventdos_a0c826f8:
@@ -3754,13 +3754,13 @@ translate ukrainian mayu_eventdos_a0c826f8:
 translate ukrainian mayu_eventtres_ba0905c1:
 
     # ma "Heeey!"
-    ma "Heeey!"
+    ma "Привіііт!"
 
 # game/game/mayu_events.rpy:1950
 translate ukrainian mayu_eventtres_49188cdd:
 
     # ma "What took you so long?"
-    ma "What took you so long?"
+    ma "Чому ти так довго?"
 
 # game/game/mayu_events.rpy:1951
 translate ukrainian mayu_eventtres_2b35b6fe:
@@ -3772,181 +3772,181 @@ translate ukrainian mayu_eventtres_2b35b6fe:
 translate ukrainian mayu_eventtres_582936c7:
 
     # mc "I got here earlier than I thought I would..."
-    mc "I got here earlier than I thought I would..."
+    mc "Я прийшов раніше, ніж гадав..."
 
 # game/game/mayu_events.rpy:1957
 translate ukrainian mayu_eventtres_e98886e2:
 
     # mc "How long have you been here?"
-    mc "How long have you been here?"
+    mc "А як довго ти тут стоїш?"
 
 # game/game/mayu_events.rpy:1959
 translate ukrainian mayu_eventtres_6c6e7ed7:
 
     # ma "Does that even matter at this point?"
-    ma "Does that even matter at this point?"
+    ma "Хіба це зараз має значення?"
 
 # game/game/mayu_events.rpy:1961
 translate ukrainian mayu_eventtres_da654b06:
 
     # ma "We're going on an adventure together!"
-    ma "We're going on an adventure together!" with vpunch
+    ma "Ми з тобою вирушаємо на пригоду!" with vpunch
 
 # game/game/mayu_events.rpy:1962
 translate ukrainian mayu_eventtres_806cac47:
 
     # mc "But we are only going to collect wood..."
-    mc "But we are only going to collect wood..."
+    mc "Але ми лише йдемо зібрати деревину..."
 
 # game/game/mayu_events.rpy:1964
 translate ukrainian mayu_eventtres_9caf8194:
 
     # mc "You know what, {w}yes, {w}let's go for that adventure!"
-    mc "You know what, {w}yes, {w}let's go for that adventure!"
+    mc "А знаєш, {w}добре. {w}Уперед, назустріч пригодам!"
 
 # game/game/mayu_events.rpy:1966
 translate ukrainian mayu_eventtres_8fc41a41:
 
     # ma "Oooh!!"
-    ma "Oooh!!"
+    ma "Ооо!!"
 
 # game/game/mayu_events.rpy:1968
 translate ukrainian mayu_eventtres_aacfb591:
 
     # ma "Yeees!"
-    ma "Yeees!" with vpunch
+    ma "Тааак!" with vpunch
 
 # game/game/mayu_events.rpy:1969
 translate ukrainian mayu_eventtres_a68b8ede:
 
     # t "I should try to think like Mayu today and have fun like she does."
-    t "I should try to think like Mayu today and have fun like she does."
+    t "Сьогодні мені варто спробувати думати як Маю та повеселитися так само, як і вона."
 
 # game/game/mayu_events.rpy:1971
 translate ukrainian mayu_eventtres_b957505b:
 
     # ma "I don't know what happened, but you took off that gloomy aura you always have!"
-    ma "I don't know what happened, but you took off that gloomy aura you always have!"
+    ma "Не знаю, що сталося, але ти позбувся тієї похмурої аури, яка завжди тебе оточувала!"
 
 # game/game/mayu_events.rpy:1972
 translate ukrainian mayu_eventtres_34bea7e8:
 
     # mc "{size=-10}G-Gloomy aura?"
-    mc "{size=-10}G-Gloomy aura?"
+    mc "{size=-10}П-Похмурої аури?"
 
 # game/game/mayu_events.rpy:1974
 translate ukrainian mayu_eventtres_f7f402c2:
 
     # ma "Although I'd like to see you smile more often..."
-    ma "Although I'd like to see you smile more often..."
+    ma "До того ж мені хотілося б частіше бачити, як ти посміхаєшся..."
 
 # game/game/mayu_events.rpy:1976
 translate ukrainian mayu_eventtres_85b006ff:
 
     # ma "Let's gooo!"
-    ma "Let's gooo!" with vpunch
+    ma "Ходімооо!" with vpunch
 
 # game/game/mayu_events.rpy:1977
 translate ukrainian mayu_eventtres_a41ab6f8:
 
     # mc "{size=-10}Y-Yees..."
-    mc "{size=-10}Y-Yees..."
+    mc "{size=-10}Т-Таак..."
 
 # game/game/mayu_events.rpy:1978
 translate ukrainian mayu_eventtres_dc21d083:
 
     # t "But I always smile... don't I?"
-    t "But I always smile... don't I?"
+    t "Але ж я завжди посміхаюся... хіба ні?"
 
 # game/game/mayu_events.rpy:1980
 translate ukrainian mayu_eventtres_bbadb004:
 
     # ma "Yaa hooo~~"
-    ma "Yaa hooo~~"
+    ma "Юхууу~~"
 
 # game/game/mayu_events.rpy:1981
 translate ukrainian mayu_eventtres_0f5d2f17:
 
     # mc "Hey! {w}Where are you going!?"
-    mc "Hey! {w}Where are you going!?" with vpunch
+    mc "Гей! {w}Куди ти побігла!?" with vpunch
 
 # game/game/mayu_events.rpy:1983
 translate ukrainian mayu_eventtres_1009f894:
 
     # ma "Come on, there are good trees around here!"
-    ma "Come on, there are good trees around here!"
+    ma "Ти лишень поглянь скільки тут чудових дерев!"
 
 # game/game/mayu_events.rpy:1984
 translate ukrainian mayu_eventtres_50c889e5:
 
     # mc "But we are leaving the safe zone."
-    mc "But we are leaving the safe zone."
+    mc "Але ми виходимо за межі безпечної території."
 
 # game/game/mayu_events.rpy:1986
 translate ukrainian mayu_eventtres_26660d2f:
 
     # ma "Wasn't this supposed to be an adventure?"
-    ma "Wasn't this supposed to be an adventure?" with vpunch
+    ma "Хіба це не мало би бути пригодою?" with vpunch
 
 # game/game/mayu_events.rpy:1987
 translate ukrainian mayu_eventtres_2e35d03a:
 
     # ma "Let's go!"
-    ma "Let's go!"
+    ma "Ходімо!"
 
 # game/game/mayu_events.rpy:1989
 translate ukrainian mayu_eventtres_e083f9d6:
 
     # t "I hope nothing goes wrong..."
-    t "I hope nothing goes wrong..."
+    t "Сподіваюся, нічого не трапиться..."
 
 # game/game/mayu_events.rpy:1991
 translate ukrainian mayu_eventtres_3533a42c:
 
     # mc "How much do we need?"
-    mc "How much do we need?"
+    mc "То скільки нам треба деревини?"
 
 # game/game/mayu_events.rpy:1996
 translate ukrainian mayu_eventtres_1c437523:
 
     # ma "I'll tell you when we have enough wood!"
-    ma "I'll tell you when we have enough wood!"
+    ma "Я скажу, коли в нас буде вдосталь!"
 
 # game/game/mayu_events.rpy:1998
 translate ukrainian mayu_eventtres_a49ed4f8:
 
     # mc "Okay."
-    mc "Okay."
+    mc "Гаразд."
 
 # game/game/mayu_events.rpy:2000
 translate ukrainian mayu_eventtres_71be0169:
 
     # mc "Don't go too far away from me."
-    mc "Don't go too far away from me."
+    mc "Тільки не відходь надто далеко від мене."
 
 # game/game/mayu_events.rpy:2001
 translate ukrainian mayu_eventtres_6c56a3d2:
 
     # ma "This is fun!"
-    ma "This is fun!" with vpunch
+    ma "Як же весело!" with vpunch
 
 # game/game/mayu_events.rpy:2002
 translate ukrainian mayu_eventtres_e4be6021:
 
     # mc "Sigh*"
-    mc "Sigh*"
+    mc "{i}*Хааах*{/i}"
 
 # game/game/mayu_events.rpy:2004
 translate ukrainian mayu_eventtres_92668bf6:
 
     # ma "Come on! {w}That tree will not fall by itself!"
-    ma "Come on! {w}That tree will not fall by itself!"
+    ma "Сюди! {w}Те дерево само себе не повалить!"
 
 # game/game/mayu_events.rpy:2005
 translate ukrainian mayu_eventtres_401f7b31:
 
     # mc "How I wish I had your energy."
-    mc "How I wish I had your energy."
+    mc "Хотів би я теж мати стільки енергії."
 
 # game/game/mayu_events.rpy:2007
 translate ukrainian mayu_eventtres_1bb01731:
@@ -3958,73 +3958,73 @@ translate ukrainian mayu_eventtres_1bb01731:
 translate ukrainian mayu_eventtres_0ecae59a:
 
     # t "And to think she's afraid of bugs..."
-    t "And to think she's afraid of bugs..."
+    t "Подумати тільки, що вона боїться комах..."
 
 # game/game/mayu_events.rpy:2010
 translate ukrainian mayu_eventtres_6e7cde3c:
 
     # t "If I hadn't seen her react that way, I would still be in the mindset that she is just a very cheerful NPC..."
-    t "If I hadn't seen her react that way, I would still be in the mindset that she is just a very cheerful NPC..."
+    t "Якби я не побачив ту її реакцію, я б досі вважав, що вона просто дуже життєрадісний {rb}НІП{/rb}{rt}не ігровий персонаж{/rt}..." (what_style="ukr_say_ruby_top")
 
 # game/game/mayu_events.rpy:2011
 translate ukrainian mayu_eventtres_1839c78e:
 
     # ma "Mmm?"
-    ma "Mmm?"
+    ma "Ммм?"
 
 # game/game/mayu_events.rpy:2013
 translate ukrainian mayu_eventtres_cc1794c1:
 
     # ma "What's wrong? {w}Do you feel bad?"
-    ma "What's wrong? {w}Do you feel bad?"
+    ma "Що таке? {w}Тобі не добре?"
 
 # game/game/mayu_events.rpy:2015
 translate ukrainian mayu_eventtres_dacf681f:
 
     # mc "O-Oh, I was just looking for the best place to start."
-    mc "O-Oh, I was just looking for the best place to start."
+    mc "О-Ох, я просто шукав найкраще місце для старту."
 
 # game/game/mayu_events.rpy:2016
 translate ukrainian mayu_eventtres_7e322c67:
 
     # t "I think I've played too many video games..."
-    t "I think I've played too many video games..."
+    t "Гадаю, я забагато переграв в ігри..."
 
 # game/game/mayu_events.rpy:2018
 translate ukrainian mayu_eventtres_735c7457:
 
     # mc "All right! {w}I'll show you what I'm capable of!"
-    mc "All right! {w}I'll show you what I'm capable of!"
+    mc "Гаразд! {w}Час тобі показати, на що я здатний!"
 
 # game/game/mayu_events.rpy:2019
 translate ukrainian mayu_eventtres_cd3a3067:
 
     # ma "Ohh!"
-    ma "Ohh!" with vpunch
+    ma "Оо!" with vpunch
 
 # game/game/mayu_events.rpy:2020
 translate ukrainian mayu_eventtres_533d6a7d:
 
     # mc "I call this technique {w}\"Click Spamming\"!."
-    mc "I call this technique {w}\"Click Spamming\"!."
+    mc "Я називаю цю техніку {w}«Спам натиском»!."
 
 # game/game/mayu_events.rpy:2025
 translate ukrainian ma_start_69b8d8c4:
 
     # ma "Hahaha~ What a strange name!"
-    ma "Hahaha~ What a strange name!"
+    ma "Хахаха~ Яка дивна назва!"
 
 # game/game/mayu_events.rpy:2091
 translate ukrainian wolf_mayu_7d664cfd:
 
     # mc "Maaayu!!"
-    mc "Maaayu!!" with vpunch
+    mc "Мааюю!!" with vpunch
 
 # game/game/mayu_events.rpy:2106
 translate ukrainian mayu_etresconti_fb823729:
 
     # mc "Mayu!{w=0.3}{nw}"
-    mc "Mayu!{w=0.3}{nw}" with vpunch
+    mc "Маю!{w=0.3}{nw}" with vpunch
 
 # game/game/mayu_events.rpy:2108
 translate ukrainian mayu_etresconti_b6fd7541:
@@ -4036,85 +4036,85 @@ translate ukrainian mayu_etresconti_b6fd7541:
 translate ukrainian mayu_etresconti_39765797:
 
     # ma "Ah?"
-    ma "Ah?"
+    ma "А?"
 
 # game/game/mayu_events.rpy:2118
 translate ukrainian mayu_etresconti_2069d854:
 
     # ma "What-"
-    ma "What-"
+    ma "Що-"
 
 # game/game/mayu_events.rpy:2120
 translate ukrainian mayu_etresconti_6242e3ac:
 
     # ma "What's the ma-"
-    ma "What's the ma-"
+    ma "Що трап-"
 
 # game/game/mayu_events.rpy:2126
 translate ukrainian mayu_etresconti_f9ebf833:
 
     # mc "Mayu! {w}Are you okay?!"
-    mc "Mayu! {w}Are you okay?!" with vpunch
+    mc "Маю! {w}Ти як?!" with vpunch
 
 # game/game/mayu_events.rpy:2131
 translate ukrainian mayu_etresconti_a817f497:
 
     # mc "Hey! {w}Look at me, are you okay?"
-    mc "Hey! {w}Look at me, are you okay?"
+    mc "Агов! {w}Поглянь на мене, з тобою все гаразд?"
 
 # game/game/mayu_events.rpy:2133
 translate ukrainian mayu_etresconti_32669ce3:
 
     # ma "{size=-10}I-Is it... {w}dead?"
-    ma "{size=-10}I-Is it... {w}dead?"
+    ma "{size=-10}В-Він... {w}мертвий?"
 
 # game/game/mayu_events.rpy:2134
 translate ukrainian mayu_etresconti_0d8742d8:
 
     # mc "Damn it, how could I have been so careless!"
-    mc "Damn it, how could I have been so careless!"
+    mc "Чорт забирай, як тільки я міг бути таким неуважним!"
 
 # game/game/mayu_events.rpy:2136
 translate ukrainian mayu_etresconti_761b7da3:
 
     # mc "What a relief, this blood isn't yours."
-    mc "What a relief, this blood isn't yours."
+    mc "Яке полегшення — ця кров не твоя."
 
 # game/game/mayu_events.rpy:2137
 translate ukrainian mayu_etresconti_b776e4d5:
 
     # ma "...[mc]?"
-    ma "...[mc]?"
+    ma "...[name_form('voc')]?"
 
 # game/game/mayu_events.rpy:2139
 translate ukrainian mayu_etresconti_9dde2771:
 
     # mc "Yes, tell me, did he hurt you anywhere else?"
-    mc "Yes, tell me, did he hurt you anywhere else?"
+    mc "Так, скажи, в тебе ніде не болить?"
 
 # game/game/mayu_events.rpy:2140
 translate ukrainian mayu_etresconti_c2c8b38f:
 
     # ma "I-I don't know... {w}I don't think so."
-    ma "I-I don't know... {w}I don't think so."
+    ma "Н-Не знаю... {w}я б не сказала."
 
 # game/game/mayu_events.rpy:2141
 translate ukrainian mayu_etresconti_f9c1a303:
 
     # mc "Forgive me, this is my fault."
-    mc "Forgive me, this is my fault."
+    mc "Пробач, це моя провина."
 
 # game/game/mayu_events.rpy:2143
 translate ukrainian mayu_etresconti_d1510e91:
 
     # ma "Hahaha! {w}That was pretty crazy!"
-    ma "Hahaha! {w}That was pretty crazy!" with vpunch
+    ma "Хахаха! {w}Це було шалено!" with vpunch
 
 # game/game/mayu_events.rpy:2144
 translate ukrainian mayu_etresconti_a9f8425b:
 
     # ma "I-I knew how much fun it would be to have an adventure!"
-    ma "I-I knew how much fun it would be to have an adventure!"
+    ma "Я-Я знала як весело буде відправитися в пригоду!"
 
 # game/game/mayu_events.rpy:2145
 translate ukrainian mayu_etresconti_2b35b6fe:
@@ -4126,121 +4126,121 @@ translate ukrainian mayu_etresconti_2b35b6fe:
 translate ukrainian mayu_etresconti_9679a8f6:
 
     # ma "I've never been so close to a beast! {w}Hahaha!"
-    ma "I've never been so close to a beast! {w}Hahaha!"
+    ma "Я ще ніколи не була так близько зі звіром! {w}Хахаха!"
 
 # game/game/mayu_events.rpy:2148
 translate ukrainian mayu_etresconti_95d886c9:
 
     # mc "Mayu..."
-    mc "Mayu..."
+    mc "Маю..."
 
 # game/game/mayu_events.rpy:2150
 translate ukrainian mayu_etresconti_e4e87b4a:
 
     # ma "H-Ha {size=-6}haha.."
-    ma "H-Ha {size=-6}haha.."
+    ma "Х-ха {size=-6}хаха.."
 
 # game/game/mayu_events.rpy:2152
 translate ukrainian mayu_etresconti_2ab88d62:
 
     # ma "Waaah! {w}{size=+5}I was so scared!!"
-    ma "Waaah! {w}{size=+5}I was so scared!!" with vpunch
+    ma "Ваааа! {w}{size=+5}Я так злякалася!!" with vpunch
 
 # game/game/mayu_events.rpy:2154
 translate ukrainian mayu_etresconti_2e25d1e9:
 
     # mc "Come, let's go back to your home."
-    mc "Come, let's go back to your home."
+    mc "Ну все, ходімо до тебе додому."
 
 # game/game/mayu_events.rpy:2156
 translate ukrainian mayu_etresconti_6c3e6d9f:
 
     # ma "[mc]!~~"
-    ma "[mc]!~~" with vpunch
+    ma "[name_form('voc')]!~~" with vpunch
 
 # game/game/mayu_events.rpy:2158
 translate ukrainian mayu_etresconti_05ceb2ad:
 
     # mc "Okay, okay, it's all over now."
-    mc "Okay, okay, it's all over now."
+    mc "Тихо, тихо, все вже минуло."
 
 # game/game/mayu_events.rpy:2159
 translate ukrainian mayu_etresconti_98053ef5:
 
     # mc "Let's get out of here, it's still dangerous."
-    mc "Let's get out of here, it's still dangerous."
+    mc "Нам треба забиратися звідси, тут досі небезпечно."
 
 # game/game/mayu_events.rpy:2160
 translate ukrainian mayu_etresconti_4c1d041b:
 
     # ma "Waaah! Caaarry me!"
-    ma "Waaah! Caaarry me!" with vpunch
+    ma "Ваааа! Понесиии мене!" with vpunch
 
 # game/game/mayu_events.rpy:2162
 translate ukrainian mayu_etresconti_f9a0a209:
 
     # mc "All right, come here."
-    mc "All right, come here."
+    mc "Гаразд, ходи сюди."
 
 # game/game/mayu_events.rpy:2163
 translate ukrainian mayu_etresconti_32ba4d3b:
 
     # ma "Help me clean myself!"
-    ma "Help me clean myself!" with vpunch
+    ma "Допоможи мені витерти це!" with vpunch
 
 # game/game/mayu_events.rpy:2164
 translate ukrainian mayu_etresconti_753fa76c:
 
     # mc "Yes, yes."
-    mc "Yes, yes."
+    mc "Так, так."
 
 # game/game/mayu_events.rpy:2165
 translate ukrainian mayu_etresconti_2b5b37eb:
 
     # ma "Give me more work!"
-    ma "Give me more work!" with vpunch
+    ma "Дай мені більше роботи!" with vpunch
 
 # game/game/mayu_events.rpy:2166
 translate ukrainian mayu_etresconti_59c7ae71:
 
     # mc "Okay, don't take advantage of the situation."
-    mc "Okay, don't take advantage of the situation."
+    mc "Ну все, годі користуватися ситуацією."
 
 # game/game/mayu_events.rpy:2167
 translate ukrainian mayu_etresconti_70777003:
 
     # ma "{size=-8}Tsk*"
-    ma "{size=-8}Tsk*"
+    ma "{size=-8}{i}*Тц*{/i}"
 
 # game/game/mayu_events.rpy:2168
 translate ukrainian mayu_etresconti_f2121907:
 
     # mc "Did you just..."
-    mc "Did you just..."
+    mc "Це ти щойно..."
 
 # game/game/mayu_events.rpy:2173
 translate ukrainian mayu_etresconti_449716d9:
 
     # ma "Mhnm~"
-    ma "Mhnm~"
+    ma "{i}Мхнм~{/i}"
 
 # game/game/mayu_events.rpy:2175
 translate ukrainian mayu_etresconti_e08c160b:
 
     # ma "I'm already clean?"
-    ma "I'm already clean?"
+    ma "Я вже чиста?"
 
 # game/game/mayu_events.rpy:2176
 translate ukrainian mayu_etresconti_997efd7c:
 
     # mc "Hey, don't move."
-    mc "Hey, don't move."
+    mc "Стій, не рухайся."
 
 # game/game/mayu_events.rpy:2178
 translate ukrainian mayu_etresconti_5f6f1604:
 
     # ma "How interesting how strong you are."
-    ma "How interesting how strong you are."
+    ma "Цікаво, який же ти сильний."
 
 # game/game/mayu_events.rpy:2179
 translate ukrainian mayu_etresconti_2b35b6fe_1:
@@ -4252,73 +4252,73 @@ translate ukrainian mayu_etresconti_2b35b6fe_1:
 translate ukrainian mayu_etresconti_90efeeb9:
 
     # ma "It was amazing to see you fight from the front row."
-    ma "It was amazing to see you fight from the front row."
+    ma "Було неймовірно — зблизька спостерігати, як ти б'єшся."
 
 # game/game/mayu_events.rpy:2182
 translate ukrainian mayu_etresconti_7f71ca7f:
 
     # t "I made someone as cheerful as Mayu cry..."
-    t "I made someone as cheerful as Mayu cry..."
+    t "Через мене життєрадісна Маю заплакала..."
 
 # game/game/mayu_events.rpy:2184
 translate ukrainian mayu_etresconti_32dbed3e:
 
     # t "And now she's acting as happy as ever..."
-    t "And now she's acting as happy as ever..."
+    t "А зараз вона знову така ж весела, як і завжди..."
 
 # game/game/mayu_events.rpy:2186
 translate ukrainian mayu_etresconti_70f63d2f:
 
     # ma "What's wrong?"
-    ma "What's wrong?"
+    ma "Що таке?"
 
 # game/game/mayu_events.rpy:2187
 translate ukrainian mayu_etresconti_5838d841:
 
     # mc "Are you sure you're okay?"
-    mc "Are you sure you're okay?"
+    mc "Ти впевнена, що все добре?"
 
 # game/game/mayu_events.rpy:2189
 translate ukrainian mayu_etresconti_f759c322:
 
     # ma "I told you nothing happened to me, thanks to you."
-    ma "I told you nothing happened to me, thanks to you."
+    ma "Я вже сказала, що нічого не трапилося завдяки тобі."
 
 # game/game/mayu_events.rpy:2190
 translate ukrainian mayu_etresconti_77110fac:
 
     # mc "And it was thanks to me that we were attacked by that wolf."
-    mc "And it was thanks to me that we were attacked by that wolf."
+    mc "Але це через мене, на нас напав вовк."
 
 # game/game/mayu_events.rpy:2192
 translate ukrainian mayu_etresconti_ac11921e:
 
     # ma "I was the one who told you to get out of the safe zone!"
-    ma "I was the one who told you to get out of the safe zone!"
+    ma "Це я змусила тебе піти поза безпечну територію!"
 
 # game/game/mayu_events.rpy:2194
 translate ukrainian mayu_etresconti_3738ac41:
 
     # ma "Well, now we are both here!"
-    ma "Well, now we are both here!"
+    ma "Ну, принаймні ми вже разом повернулися!"
 
 # game/game/mayu_events.rpy:2196
 translate ukrainian mayu_etresconti_d949a84d:
 
     # ma "Although... {w}we still have to collect wood..."
-    ma "Although... {w}we still have to collect wood..."
+    ma "Хоча... {w}нам досі треба зібрати деревину..."
 
 # game/game/mayu_events.rpy:2198
 translate ukrainian mayu_etresconti_9ddfa8b5:
 
     # ma "But it was a very exciting day!"
-    ma "But it was a very exciting day!"
+    ma "Але це досі був дуже дивовижний день!"
 
 # game/game/mayu_events.rpy:2200
 translate ukrainian mayu_etresconti_f9d1074b:
 
     # mc "I'm so glad you are okay..."
-    mc "I'm so glad you are okay..."
+    mc "Я такий радий, що з тобою нічого не трапилося..."
 
 # game/game/mayu_events.rpy:2201
 translate ukrainian mayu_etresconti_9ddc03d3:
@@ -4330,31 +4330,31 @@ translate ukrainian mayu_etresconti_9ddc03d3:
 translate ukrainian mayu_etresconti_8d89c839:
 
     # y "Mayu! {w}Are you ok? {w}They just told me what happened to you."
-    y "Mayu! {w}Are you ok? {w}They just told me what happened to you." with vpunch
+    y "Маю! {w}Ти як? {w}Мені щойно розповіли про те, що трапилося." with vpunch
 
 # game/game/mayu_events.rpy:2205
 translate ukrainian mayu_etresconti_e33c47a5:
 
     # mc "Yui."
-    mc "Yui."
+    mc "Юї."
 
 # game/game/mayu_events.rpy:2206
 translate ukrainian mayu_etresconti_d30ee922:
 
     # mc "Sorry, this was my fault."
-    mc "Sorry, this was my fault."
+    mc "Пробач, я в цьому винен."
 
 # game/game/mayu_events.rpy:2207
 translate ukrainian mayu_etresconti_2c4353f0:
 
     # y "Are you both well?"
-    y "Are you both well?"
+    y "З вами все добре?"
 
 # game/game/mayu_events.rpy:2208
 translate ukrainian mayu_etresconti_eda7d942:
 
     # mc "Yes... {size=-10}Mayu got a little bit stained but..."
-    mc "Yes... {size=-10}Mayu got a little bit stained but..."
+    mc "Так... {size=-10}Маю трохи забруднилася, але..."
 
 # game/game/mayu_events.rpy:2210
 translate ukrainian mayu_etresconti_a20cefa7:
@@ -4366,7 +4366,7 @@ translate ukrainian mayu_etresconti_a20cefa7:
 translate ukrainian mayu_etresconti_202488ba:
 
     # ma "Eh?"
-    ma "Eh?"
+    ma "Ем?"
 
 # game/game/mayu_events.rpy:2217
 translate ukrainian mayu_etresconti_a0c826f8:
@@ -4378,157 +4378,157 @@ translate ukrainian mayu_etresconti_a0c826f8:
 translate ukrainian mayu_nothome_4d162500:
 
     # t "I should go look for Mayu in the forest."
-    t "I should go look for Mayu in the forest."
+    t "Я мушу пошукати Маю в лісі."
 
 # game/game/mayu_events.rpy:2230
 translate ukrainian mayu_nothome_03fb3e88:
 
     # mc "Mmm?"
-    mc "Mmm?"
+    mc "Ммм?"
 
 # game/game/mayu_events.rpy:2232
 translate ukrainian mayu_nothome_6da5f034:
 
     # t "It seems to be closed."
-    t "It seems to be closed."
+    t "Здається, зачинено."
 
 # game/game/mayu_events.rpy:2234
 translate ukrainian mayu_nothome_2d277d4b:
 
     # t "It's very strange for Mayu not to be home..."
-    t "It's very strange for Mayu not to be home..."
+    t "Дуже дивно, щоб Маю не було дома..."
 
 # game/game/mayu_events.rpy:2236
 translate ukrainian mayu_nothome_ff6cd890:
 
     # t "Where could she be?"
-    t "Where could she be?"
+    t "Куди вона могла піти?"
 
 # game/game/mayu_events.rpy:2238
 translate ukrainian mayu_nothome_298c2ad9:
 
     # t "Maybe that soldier knows something..."
-    t "Maybe that soldier knows something..."
+    t "Можливо, солдатка її бачила..."
 
 # game/game/mayu_events.rpy:2241
 translate ukrainian mayu_nothome_378fb470:
 
     # mc "Hey, excuse me."
-    mc "Hey, excuse me."
+    mc "Привіт, перепрошую."
 
 # game/game/mayu_events.rpy:2243
 translate ukrainian mayu_nothome_2e52cb52:
 
     # so "Yes!"
-    so "Yes!"
+    so "Так!"
 
 # game/game/mayu_events.rpy:2244
 translate ukrainian mayu_nothome_36c015da:
 
     # mc "I just noticed that Mayu isn't home."
-    mc "I just noticed that Mayu isn't home."
+    mc "Я помітив, що Маю не дома."
 
 # game/game/mayu_events.rpy:2245
 translate ukrainian mayu_nothome_70785362:
 
     # mc "Did you see where she went, by any chance?"
-    mc "Did you see where she went, by any chance?"
+    mc "Можливо, ти бачила, куди вона пішла?"
 
 # game/game/mayu_events.rpy:2247
 translate ukrainian mayu_nothome_13c20159:
 
     # so "Oh Mayu."
-    so "Oh Mayu."
+    so "О, Маю."
 
 # game/game/mayu_events.rpy:2248
 translate ukrainian mayu_nothome_46507a48:
 
     # so "She just left in the direction of the sawmill."
-    so "She just left in the direction of the sawmill."
+    so "Вона нещодавно пішла в напрямку лісозаготівлі."
 
 # game/game/mayu_events.rpy:2249
 translate ukrainian mayu_nothome_1a5c7a15:
 
     # so "At least I guess it was the sawmill, since she was carrying an axe."
-    so "At least I guess it was the sawmill, since she was carrying an axe."
+    so "Принаймні я так вважаю, адже вона понесла з собою сокиру."
 
 # game/game/mayu_events.rpy:2250
 translate ukrainian mayu_nothome_45cd9261:
 
     # mc "Was she alone?"
-    mc "Was she alone?"
+    mc "Вона пішла сама?"
 
 # game/game/mayu_events.rpy:2252
 translate ukrainian mayu_nothome_71b9069d:
 
     # so "Yes."
-    so "Yes."
+    so "Так."
 
 # game/game/mayu_events.rpy:2253
 translate ukrainian mayu_nothome_358c8934:
 
     # mc "Oh shoot, thank you."
-    mc "Oh shoot, thank you."
+    mc "От чорт. Дякую."
 
 # game/game/mayu_events.rpy:2255
 translate ukrainian mayu_nothome_a6f467a0:
 
     # so "No problem!"
-    so "No problem!"
+    so "Звертайся!"
 
 # game/game/mayu_events.rpy:2257
 translate ukrainian mayu_nothome_02ef2f3f:
 
     # t "She said she just left, maybe I can still catch her on the way."
-    t "She said she just left, maybe I can still catch her on the way."
+    t "Вона сказала, що Маю пішла нещодавно. Можливо, я досі встигну її наздогнати."
 
 # game/game/mayu_events.rpy:2258
 translate ukrainian mayu_nothome_e110885f:
 
     # t "I know we didn't agree to meet today, but why is she going on her own?"
-    t "I know we didn't agree to meet today, but why is she going on her own?"
+    t "Знаю, що ми не домовлялися зустрітися сьогодні. Але чому вона пішла сама?"
 
 # game/game/mayu_events.rpy:2266
 translate ukrainian mayu_eventcuatro_a0a4a2e4:
 
     # t "How lucky, she's still here."
-    t "How lucky, she's still here."
+    t "Пощастило, вона досі тут."
 
 # game/game/mayu_events.rpy:2271
 translate ukrainian mayu_eventcuatro_dde11c39:
 
     # ma "Ah!"
-    ma "Ah!"
+    ma "Ах!"
 
 # game/game/mayu_events.rpy:2273
 translate ukrainian mayu_eventcuatro_2069d854:
 
     # ma "What-"
-    ma "What-"
+    ma "Що-"
 
 # game/game/mayu_events.rpy:2275
 translate ukrainian mayu_eventcuatro_c89b5719:
 
     # ma "[mc]!!"
-    ma "[mc]!!" with vpunch
+    ma "[name_form('voc')]!!" with vpunch
 
 # game/game/mayu_events.rpy:2277
 translate ukrainian mayu_eventcuatro_80175b61:
 
     # ma "What are you doing here?"
-    ma "What are you doing here?"
+    ma "Що ти тут робиш?"
 
 # game/game/mayu_events.rpy:2278
 translate ukrainian mayu_eventcuatro_8a99f6dc:
 
     # mc "I was wondering the same thing."
-    mc "I was wondering the same thing."
+    mc "Мене теж це цікавить."
 
 # game/game/mayu_events.rpy:2279
 translate ukrainian mayu_eventcuatro_fcc00044:
 
     # mc "What brings you here alone?"
-    mc "What brings you here alone?"
+    mc "Чому ти прийшла сюди сама?"
 
 # game/game/mayu_events.rpy:2281
 translate ukrainian mayu_eventcuatro_9ddc03d3:
@@ -4540,61 +4540,61 @@ translate ukrainian mayu_eventcuatro_9ddc03d3:
 translate ukrainian mayu_eventcuatro_19b71454:
 
     # ma "I didn't want to bother you."
-    ma "I didn't want to bother you."
+    ma "Я не хотіла тебе турбувати."
 
 # game/game/mayu_events.rpy:2284
 translate ukrainian mayu_eventcuatro_11455b53:
 
     # mc "What?"
-    mc "What?"
+    mc "Що?"
 
 # game/game/mayu_events.rpy:2286
 translate ukrainian mayu_eventcuatro_3ec3800c:
 
     # ma "I got to thinking a lot about last time."
-    ma "I got to thinking a lot about last time."
+    ma "Мені довелося багато чого обдумати."
 
 # game/game/mayu_events.rpy:2288
 translate ukrainian mayu_eventcuatro_6349a0ad:
 
     # ma "I know that when it comes to what I like, I can be very annoying."
-    ma "I know that when it comes to what I like, I can be very annoying."
+    ma "Я знаю, що коли справа стосується того, що мені подобається, я можу бути дуже набридливою."
 
 # game/game/mayu_events.rpy:2290
 translate ukrainian mayu_eventcuatro_212172e8:
 
     # ma "So don't worry, {w}I can take care of it!"
-    ma "So don't worry, {w}I can take care of it!"
+    ma "Тож не переймайся, {w}я впораюся з усім сама!"
 
 # game/game/mayu_events.rpy:2291
 translate ukrainian mayu_eventcuatro_736a6252:
 
     # mc "But you told Yui that we would both-"
-    mc "But you told Yui that we would both-"
+    mc "Але ти сказала Юї, що ми разом-"
 
 # game/game/mayu_events.rpy:2296
 translate ukrainian mayu_eventcuatro_a4d424ed:
 
     # ma "Don't worry, I can do it!"
-    ma "Don't worry, I can do it!"
+    ma "Не переймайся, я впораюся!"
 
 # game/game/mayu_events.rpy:2298
 translate ukrainian mayu_eventcuatro_823afe43:
 
     # ma "This time I won't leave the safe zone, and I will stop..."
-    ma "This time I won't leave the safe zone, and I will stop..."
+    ma "Цього разу я не полишу безпечну територію, й перестану..."
 
 # game/game/mayu_events.rpy:2300
 translate ukrainian mayu_eventcuatro_3f1b1fea:
 
     # ma "Getting so excited..."
-    ma "Getting so excited..."
+    ma "Сильно захоплюватися..."
 
 # game/game/mayu_events.rpy:2302
 translate ukrainian mayu_eventcuatro_4335d7a3:
 
     # ma "You just keep on giving me jobs! {w}Hahaha!"
-    ma "You just keep on giving me jobs! {w}Hahaha!" with vpunch
+    ma "А ти продовжуй давати мені роботу! {w}Хахаха!" with vpunch
 
 # game/game/mayu_events.rpy:2304
 translate ukrainian mayu_eventcuatro_2b35b6fe:
@@ -4606,19 +4606,19 @@ translate ukrainian mayu_eventcuatro_2b35b6fe:
 translate ukrainian mayu_eventcuatro_17ec16e0:
 
     # mc "Ok! {w}Then I'll go fishing or something."
-    mc "Ok! {w}Then I'll go fishing or something."
+    mc "Гаразд! {w}Тоді я, певно, схожу порибалити."
 
 # game/game/mayu_events.rpy:2308
 translate ukrainian mayu_eventcuatro_b32e8497:
 
     # mc "See you later!"
-    mc "See you later!"
+    mc "Побачимося!"
 
 # game/game/mayu_events.rpy:2310
 translate ukrainian mayu_eventcuatro_645751e6:
 
     # ma "Yes!"
-    ma "Yes!" with vpunch
+    ma "Так!" with vpunch
 
 # game/game/mayu_events.rpy:2319
 translate ukrainian mayu_eventcuatro_9ddc03d3_1:
@@ -4630,13 +4630,13 @@ translate ukrainian mayu_eventcuatro_9ddc03d3_1:
 translate ukrainian mayu_eventcuatro_8f91cf4f:
 
     # ma "Eeehh?"
-    ma "Eeehh?" with vpunch
+    ma "Ееехх?" with vpunch
 
 # game/game/mayu_events.rpy:2327
 translate ukrainian mayu_eventcuatro_e9871d3a:
 
     # mc "If you really believed that, {w}you still don't know me at all."
-    mc "If you really believed that, {w}you still don't know me at all."
+    mc "Якщо ти дійсно повірила в це, {w}то ти досі мене не знаєш."
 
 # game/game/mayu_events.rpy:2328
 translate ukrainian mayu_eventcuatro_9ddc03d3_2:
@@ -4648,19 +4648,19 @@ translate ukrainian mayu_eventcuatro_9ddc03d3_2:
 translate ukrainian mayu_eventcuatro_12810a05:
 
     # ma "But it's dangerous!"
-    ma "But it's dangerous!"
+    ma "Але це небезпечно!"
 
 # game/game/mayu_events.rpy:2331
 translate ukrainian mayu_eventcuatro_11455b53_1:
 
     # mc "What?"
-    mc "What?"
+    mc "Що?"
 
 # game/game/mayu_events.rpy:2333
 translate ukrainian mayu_eventcuatro_13dedf07:
 
     # mc "Wasn't this an adventure?"
-    mc "Wasn't this an adventure?"
+    mc "Хіба це не було пригодою?"
 
 # game/game/mayu_events.rpy:2334
 translate ukrainian mayu_eventcuatro_b6fd7541:
@@ -4672,13 +4672,13 @@ translate ukrainian mayu_eventcuatro_b6fd7541:
 translate ukrainian mayu_eventcuatro_8fca12c7:
 
     # mc "Unless you're scared."
-    mc "Unless you're scared."
+    mc "Хіба що ти злякалася."
 
 # game/game/mayu_events.rpy:2338
 translate ukrainian mayu_eventcuatro_86771d17:
 
     # ma "Adventure!!"
-    ma "Adventure!!" with hpunch
+    ma "Пригода!!" with hpunch
 
 # game/game/mayu_events.rpy:2339
 translate ukrainian mayu_eventcuatro_2b35b6fe_1:
@@ -4690,73 +4690,73 @@ translate ukrainian mayu_eventcuatro_2b35b6fe_1:
 translate ukrainian mayu_eventcuatro_50b4b726:
 
     # t "This time I will be twice as alert."
-    t "This time I will be twice as alert."
+    t "Цього разу я буду вдвічі обачнішим."
 
 # game/game/mayu_events.rpy:2342
 translate ukrainian mayu_eventcuatro_010868fb:
 
     # mc "Don't go so far away from me!"
-    mc "Don't go so far away from me!"
+    mc "Не відходь так далеко від мене!"
 
 # game/game/mayu_events.rpy:2344
 translate ukrainian mayu_eventcuatro_a780270d:
 
     # ma "Quickly! {w}We have to finish this job!"
-    ma "Quickly! {w}We have to finish this job!" with vpunch
+    ma "Хутчіше! {w}Ми маємо завершити цю роботу!" with vpunch
 
 # game/game/mayu_events.rpy:2345
 translate ukrainian mayu_eventcuatro_333eea17:
 
     # mc "But there is no need to run so carelessly!"
-    mc "But there is no need to run so carelessly!"
+    mc "Але нема потреби бігти стрімголов!"
 
 # game/game/mayu_events.rpy:2347
 translate ukrainian mayu_eventcuatro_5779adfa:
 
     # mc "Let's start looking for trees for-"
-    mc "Let's start looking for trees for-"
+    mc "Почнімо вже шукати дере-"
 
 # game/game/mayu_events.rpy:2350
 translate ukrainian mayu_eventcuatro_0cdf9b5f:
 
     # ma "A frog!"
-    ma "A frog!" with hpunch
+    ma "Жабеня!" with hpunch
 
 # game/game/mayu_events.rpy:2351
 translate ukrainian mayu_eventcuatro_e4be6021:
 
     # mc "Sigh*"
-    mc "Sigh*"
+    mc "{i}*Хааах*{/i}"
 
 # game/game/mayu_events.rpy:2353
 translate ukrainian mayu_eventcuatro_86ef58b4:
 
     # ma "What are you doing in the middle of the forest?"
-    ma "What are you doing in the middle of the forest?"
+    ma "Що ти робиш посеред лісу?"
 
 # game/game/mayu_events.rpy:2355
 translate ukrainian mayu_eventcuatro_1374ab45:
 
     # mc "Perhaps that frog has wandered too far from where it came from."
-    mc "Perhaps that frog has wandered too far from where it came from."
+    mc "Можливо, це жабеня задалеко заблукало від своєї місцини."
 
 # game/game/mayu_events.rpy:2357
 translate ukrainian mayu_eventcuatro_bbe28218:
 
     # ma "I don't want to bother Mr. Frog."
-    ma "I don't want to bother Mr. Frog."
+    ma "Не буду вас турбувати, пане жабеня."
 
 # game/game/mayu_events.rpy:2358
 translate ukrainian mayu_eventcuatro_18d288ea:
 
     # mc "Come on, I think that's a safe place to start."
-    mc "Come on, I think that's a safe place to start."
+    mc "Ходімо, гадаю, там безпечно для початку."
 
 # game/game/mayu_events.rpy:2360
 translate ukrainian mayu_eventcuatro_46c16671:
 
     # ma "Okay~!"
-    ma "Okay~!" with vpunch
+    ma "Гаразд~!" with vpunch
 
 # game/game/mayu_events.rpy:2361
 translate ukrainian mayu_eventcuatro_a20cefa7:
@@ -4768,121 +4768,121 @@ translate ukrainian mayu_eventcuatro_a20cefa7:
 translate ukrainian mayu_eventcuatro_79075311:
 
     # ma "[mc]! {w}[mc]!!"
-    ma "[mc]! {w}[mc]!!"
+    ma "[name_form('nom')]! {w}[name_form('nom')]!!"
 
 # game/game/mayu_events.rpy:2373
 translate ukrainian mayu_eventcuatro_6f81382e:
 
     # ma "Those will be enough."
-    ma "Those will be enough."
+    ma "Цього буде вдосталь."
 
 # game/game/mayu_events.rpy:2374
 translate ukrainian mayu_eventcuatro_0b4b07d8:
 
     # mc "Okay, let's take them to your house."
-    mc "Okay, let's take them to your house."
+    mc "Гаразд, тепер віднесемо їх до твого дому."
 
 # game/game/mayu_events.rpy:2375
 translate ukrainian mayu_eventcuatro_46c16671_1:
 
     # ma "Okay~!"
-    ma "Okay~!" with vpunch
+    ma "Так~!" with vpunch
 
 # game/game/mayu_events.rpy:2380
 translate ukrainian mayu_eventcuatro_30c1ef00:
 
     # ma "Aaah~"
-    ma "Aaah~"
+    ma "Ааах~"
 
 # game/game/mayu_events.rpy:2381
 translate ukrainian mayu_eventcuatro_405d7104:
 
     # ma "The smell of freshly cut wood is in the air."
-    ma "The smell of freshly cut wood is in the air."
+    ma "Запах свіжозрубаного дерева розвіюється в повітрі."
 
 # game/game/mayu_events.rpy:2386
 translate ukrainian mayu_eventcuatro_ccae466a:
 
     # mc "I thought you would get to work as soon as we arrived."
-    mc "I thought you would get to work as soon as we arrived."
+    mc "Я думав, що ти одразу приймешся за роботу, щойно ми повернемося."
 
 # game/game/mayu_events.rpy:2388
 translate ukrainian mayu_eventcuatro_76b377a9:
 
     # ma "Hey, I have to enjoy the process too!"
-    ma "Hey, I have to enjoy the process too!"
+    ma "Агов, я маю насолодитися також процесом!"
 
 # game/game/mayu_events.rpy:2389
 translate ukrainian mayu_eventcuatro_596b537c:
 
     # mc "It's good to know that at least you have some humanity in that wooden mind of yours."
-    mc "It's good to know that at least you have some humanity in that wooden mind of yours."
+    mc "Добре знати, що ще залишилася людяність у твоєму схибленому на дереві розумі."
 
 # game/game/mayu_events.rpy:2391
 translate ukrainian mayu_eventcuatro_092d09fb:
 
     # ma "Stop it~~"
-    ma "Stop it~~"
+    ma "Припини~~"
 
 # game/game/mayu_events.rpy:2392
 translate ukrainian mayu_eventcuatro_e4be6021_1:
 
     # mc "Sigh*"
-    mc "Sigh*"
+    mc "*Хааах*"
 
 # game/game/mayu_events.rpy:2394
 translate ukrainian mayu_eventcuatro_5c18cb8c:
 
     # ma "Well, let's get to work!"
-    ma "Well, let's get to work!"
+    ma "Ну, за роботу!"
 
 # game/game/mayu_events.rpy:2396
 translate ukrainian mayu_eventcuatro_02d4a4c5:
 
     # mc "Stop right there."
-    mc "Stop right there."
+    mc "Ану стояти."
 
 # game/game/mayu_events.rpy:2398
 translate ukrainian mayu_eventcuatro_2d5965c8:
 
     # ma "What's wrong! {w}Are we under attack?"
-    ma "What's wrong! {w}Are we under attack?" with vpunch
+    ma "Що таке! {w}На нас напали?" with vpunch
 
 # game/game/mayu_events.rpy:2399
 translate ukrainian mayu_eventcuatro_40e211c0:
 
     # mc "What are you talking about, nothing is happening."
-    mc "What are you talking about, nothing is happening."
+    mc "Про що ти говориш? Нічого такого."
 
 # game/game/mayu_events.rpy:2401
 translate ukrainian mayu_eventcuatro_fe965f95:
 
     # ma "Then why are you stopping me from working with all those fresh logs!"
-    ma "Then why are you stopping me from working with all those fresh logs!"
+    ma "Тоді чому ти мене зупиняєш від роботи з усіма тими свіжими колодами!"
 
 # game/game/mayu_events.rpy:2402
 translate ukrainian mayu_eventcuatro_45d941f9:
 
     # mc "Tell me why you were planning to go alone to do this."
-    mc "Tell me why you were planning to go alone to do this."
+    mc "Розказуй мені, чому ти планувала піти самотужки це робити."
 
 # game/game/mayu_events.rpy:2404
 translate ukrainian mayu_eventcuatro_4e26dd3b:
 
     # ma "No!"
-    ma "No!"
+    ma "Ні!"
 
 # game/game/mayu_events.rpy:2406
 translate ukrainian mayu_eventcuatro_6af986a7:
 
     # ma "Now I have to work-"
-    ma "Now I have to work-"
+    ma "Я мушу вже працюва-"
 
 # game/game/mayu_events.rpy:2407
 translate ukrainian mayu_eventcuatro_b2a22c91:
 
     # mc "I'll have to look for another person to make a contract with..."
-    mc "I'll have to look for another person to make a contract with..."
+    mc "Доведеться мені шукати іншу людину, аби вкласти контракт..."
 
 # game/game/mayu_events.rpy:2408
 translate ukrainian mayu_eventcuatro_b6fd7541_1:
@@ -4894,109 +4894,109 @@ translate ukrainian mayu_eventcuatro_b6fd7541_1:
 translate ukrainian mayu_eventcuatro_ea3f9cc2:
 
     # ma "Noooo!"
-    ma "Noooo!" with vpunch
+    ma "Ніііі!" with vpunch
 
 # game/game/mayu_events.rpy:2411
 translate ukrainian mayu_eventcuatro_be6b572a:
 
     # mc "Mmn hnm!"
-    mc "Mmn hnm!"
+    mc "{i}Ммн хнм{/i}!"
 
 # game/game/mayu_events.rpy:2413
 translate ukrainian mayu_eventcuatro_613816a4:
 
     # ma "I felt guilty about what happened last time and I didn't want you to stay away from me because of my recklessness!"
-    ma "I felt guilty about what happened last time and I didn't want you to stay away from me because of my recklessness!"
+    ma "Я відчувала провину через те, що трапилося минулого разу, і не хотіла, аби ти відсторонився через мою необачність!"
 
 # game/game/mayu_events.rpy:2415
 translate ukrainian mayu_eventcuatro_92874542:
 
     # mc "Don't you realize that you were the one who went through the worst?"
-    mc "Don't you realize that you were the one who went through the worst?"
+    mc "Хіба тебе не турбує, що це ти пройшла через найгірше?"
 
 # game/game/mayu_events.rpy:2416
 translate ukrainian mayu_eventcuatro_affa8e7b:
 
     # mc "Besides, it's my fault too for not stopping y-"
-    mc "Besides, it's my fault too for not stopping y-"
+    mc "До того ж це я винен теж, що не зупинив теб-"
 
 # game/game/mayu_events.rpy:2418
 translate ukrainian mayu_eventcuatro_fcdfd905:
 
     # ma "Don't change me!!"
-    ma "Don't change me!!" with vpunch
+    ma "Не змінюй мене!!" with vpunch
 
 # game/game/mayu_events.rpy:2419
 translate ukrainian mayu_eventcuatro_0ecc8623:
 
     # mc "Mhmng?!"
-    mc "Mhmng?!"
+    mc "{i}Мхмнг?!{/i}"
 
 # game/game/mayu_events.rpy:2420
 translate ukrainian mayu_eventcuatro_91d294a0:
 
     # ma "Why are you talking like that!"
-    ma "Why are you talking like that!" with hpunch
+    ma "Чому ти так говориш?!" with hpunch
 
 # game/game/mayu_events.rpy:2421
 translate ukrainian mayu_eventcuatro_5f4f1449:
 
     # t "I can't get her out of my face like this!"
-    t "I can't get her out of my face like this!"
+    t "Я не можу її так зняти з обличчя!"
 
 # game/game/mayu_events.rpy:2423
 translate ukrainian mayu_eventcuatro_0c638115:
 
     # ma "I have to do something to stop you from being so aggressive!"
-    ma "I have to do something to stop you from being so aggressive!"
+    ma "Мені треба щось зробити, аби ти перестав бути таким злим!"
 
 # game/game/mayu_events.rpy:2424
 translate ukrainian mayu_eventcuatro_8207811d:
 
     # mc "Why are you sitting on me-?"
-    mc "Why are you sitting on me-?"
+    mc "Чому ти сіла на мене-?"
 
 # game/game/mayu_events.rpy:2425
 translate ukrainian mayu_eventcuatro_603ebcd2:
 
     # ma "I remember when you rubbed against my butt you immediately calmed down!"
-    ma "I remember when you rubbed against my butt you immediately calmed down!"
+    ma "Я пригадую, що коли ти терся об мою дупу, то одразу заспокоївся!"
 
 # game/game/mayu_events.rpy:2428
 translate ukrainian mayu_gal2_9025117a:
 
     # ma "I just have to do the same again!"
-    ma "I just have to do the same again!"
+    ma "Мені треба лише зробити те саме!"
 
 # game/game/mayu_events.rpy:2429
 translate ukrainian mayu_gal2_310a602b:
 
     # mc "Wait! {w}What are you doing? {w}I'm not mad or anything!"
-    mc "Wait! {w}What are you doing? {w}I'm not mad or anything!"
+    mc "Стоп! {w}Що ти робиш? {w}Я зовсім не злюся!"
 
 # game/game/mayu_events.rpy:2431
 translate ukrainian mayu_gal2_45c569ca:
 
     # ma "Don't move!"
-    ma "Don't move!" with vpunch
+    ma "Не рухайся!" with vpunch
 
 # game/game/mayu_events.rpy:2432
 translate ukrainian mayu_gal2_a2ffcb86:
 
     # mc "What are you grabbing?!"
-    mc "What are you grabbing?!"
+    mc "За що ти мене хапаєш?!"
 
 # game/game/mayu_events.rpy:2434
 translate ukrainian mayu_gal2_50ce3de2:
 
     # ma "Why isn't this working?!"
-    ma "Why isn't this working?!"
+    ma "Чому це не працює?!"
 
 # game/game/mayu_events.rpy:2435
 translate ukrainian mayu_gal2_fca123a4:
 
     # mc "Mayu! {w}Think carefully about what-"
-    mc "Mayu! {w}Think carefully about what-"
+    mc "Маю! {w}Ретельно обміркуй, що саме-"
 
 # game/game/mayu_events.rpy:2437
 translate ukrainian mayu_gal2_b6fd7541:
@@ -5008,7 +5008,7 @@ translate ukrainian mayu_gal2_b6fd7541:
 translate ukrainian mayu_gal2_51cf7665:
 
     # ma "Maybe it's because I have to take my clothes off like last time!"
-    ma "Maybe it's because I have to take my clothes off like last time!"
+    ma "Мабуть, тому що я маю роздягтися, як і минулого разу!"
 
 # game/game/mayu_events.rpy:2441
 translate ukrainian mayu_gal2_2b35b6fe:
@@ -5020,13 +5020,13 @@ translate ukrainian mayu_gal2_2b35b6fe:
 translate ukrainian mayu_gal2_0884c63e:
 
     # mc "O-On second thought... {w}I guess... {w}I'm a little angry..."
-    mc "O-On second thought... {w}I guess... {w}I'm a little angry..."
+    mc "Я-Якщо подумати... {w}гадаю... {w}я трохи злий..."
 
 # game/game/mayu_events.rpy:2445
 translate ukrainian mayu_gal2_532846b1:
 
     # ma "NooOo! {w}Relax, I know you will think with a clearer mind later!"
-    ma "NooOo! {w}Relax, I know you will think with a clearer mind later!" with vpunch
+    ma "НііІі! {w}Розслабся, впевнена, що ти пізніше зможеш усе тверезо обмислити!" with vpunch
 
 # game/game/mayu_events.rpy:2446
 translate ukrainian mayu_gal2_2b35b6fe_1:
@@ -5038,49 +5038,49 @@ translate ukrainian mayu_gal2_2b35b6fe_1:
 translate ukrainian mayu_gal2_6998786a:
 
     # ma "As your official builder I have to take care of everything!"
-    ma "As your official builder I have to take care of everything!"
+    ma "Як твоя офіційна майстриня, я мушу про все подбати!"
 
 # game/game/mayu_events.rpy:2449
 translate ukrainian mayu_gal2_358d80c7:
 
     # mc "I don't know what one thing has to do with the other but who am I to refuse..."
-    mc "I don't know what one thing has to do with the other but who am I to refuse..."
+    mc "Не розумію, як одне пов'язане з іншим, але хто я, аби відмовлятися..."
 
 # game/game/mayu_events.rpy:2450
 translate ukrainian mayu_gal2_3925ff2b:
 
     # ma "Oh, are you calming down now?"
-    ma "Oh, are you calming down now?"
+    ma "О, ти починаєш заспокоюватися?"
 
 # game/game/mayu_events.rpy:2451
 translate ukrainian mayu_gal2_520f7fb8:
 
     # ma "So it is no longer necessary for me to conti-"
-    ma "So it is no longer necessary for me to conti-"
+    ma "Отже, мені вже не потрібно продовж-"
 
 # game/game/mayu_events.rpy:2452
 translate ukrainian mayu_gal2_a048007b:
 
     # mc "I-I will destroy everything!"
-    mc "I-I will destroy everything!" with hpunch
+    mc "Я-Я зараз почну все трощити!" with hpunch
 
 # game/game/mayu_events.rpy:2453
 translate ukrainian mayu_gal2_2efd3e5b:
 
     # ma "NoOOooo!"
-    ma "NoOOooo!" with vpunch
+    ma "НіІІііі!" with vpunch
 
 # game/game/mayu_events.rpy:2454
 translate ukrainian mayu_gal2_10eaf863:
 
     # ma "Use my butt! {w}Like that time!"
-    ma "Use my butt! {w}Like that time!"
+    ma "Скористайся моєю дупою! {w}Як і тоді!"
 
 # game/game/mayu_events.rpy:2455
 translate ukrainian mayu_gal2_08217904:
 
     # mc "That's what I will do!"
-    mc "That's what I will do!"
+    mc "Це я й зроблю!"
 
 # game/game/mayu_events.rpy:2458
 translate ukrainian mayu_gal2_472d12b7:
@@ -5092,43 +5092,43 @@ translate ukrainian mayu_gal2_472d12b7:
 translate ukrainian mayu_gal2_1654845e:
 
     # ma "Oh! You're right, you took off my panties too!"
-    ma "Oh! You're right, you took off my panties too!"
+    ma "О! Справді, треба було зняти й трусики!"
 
 # game/game/mayu_events.rpy:2460
 translate ukrainian mayu_gal2_076af8fb:
 
     # t "When I was under the influence of the spores, my mind was clearly elsewhere..."
-    t "When I was under the influence of the spores, my mind was clearly elsewhere..."
+    t "Коли на мене вплинули спори, я був явно не при тямі..."
 
 # game/game/mayu_events.rpy:2461
 translate ukrainian mayu_gal2_10d805db:
 
     # t "Because I would have remembered such a beautiful ass..."
-    t "Because I would have remembered such a beautiful ass..."
+    t "Адже я б точно запам'ятав таку гарну дупцю..."
 
 # game/game/mayu_events.rpy:2463
 translate ukrainian mayu_gal2_48196841:
 
     # ma "Let me take them off."
-    ma "Let me take them off."
+    ma "Дозволь, я їх зніму."
 
 # game/game/mayu_events.rpy:2465
 translate ukrainian mayu_gal2_53dbb164:
 
     # ma "This should get rid of any ideas about switching your favorite builder!"
-    ma "This should get rid of any ideas about switching your favorite builder!"
+    ma "Це має розвіяти будь-які думки про те, щоб змінити свою улюблену майстриню!"
 
 # game/game/mayu_events.rpy:2466
 translate ukrainian mayu_gal2_f93b3dea:
 
     # mc "I think it's working..."
-    mc "I think it's working..."
+    mc "Гадаю, воно працює..."
 
 # game/game/mayu_events.rpy:2467
 translate ukrainian mayu_gal2_85b006ff:
 
     # ma "Let's gooo!"
-    ma "Let's gooo!" with vpunch
+    ma "Чудовооо!" with vpunch
 
 # game/game/mayu_events.rpy:2469
 translate ukrainian mayu_gal2_9ddc03d3:
@@ -5140,31 +5140,31 @@ translate ukrainian mayu_gal2_9ddc03d3:
 translate ukrainian mayu_gal2_fc0d7d33:
 
     # ma "{size=-10}So big... {w}so I didn't imagine it that time..."
-    ma "{size=-10}So big... {w}so I didn't imagine it that time..."
+    ma "{size=-10}Такий великий... {w}то мені не привиділося минулого разу..."
 
 # game/game/mayu_events.rpy:2471
 translate ukrainian mayu_gal2_3dccbbce:
 
     # mc "You are staring at my penis very closely..."
-    mc "You are staring at my penis very closely..."
+    mc "Ти так пильно дивишся на мій член..."
 
 # game/game/mayu_events.rpy:2473
 translate ukrainian mayu_gal2_9c979c4f:
 
     # ma "Of course! {w}I had never seen one, {w}and that time you attacked me so fast that I couldn't even move!"
-    ma "Of course! {w}I had never seen one, {w}and that time you attacked me so fast that I couldn't even move!"
+    ma "Звісно! {w}Я ще ніколи їх не бачила. {w}А тоді ти так швидко на мене накинувся, що я не могла навіть поворухнутися!"
 
 # game/game/mayu_events.rpy:2475
 translate ukrainian mayu_gal2_d58c4be2:
 
     # ma "But don't worry, I will show you why I'm your best choice!"
-    ma "But don't worry, I will show you why I'm your best choice!" with vpunch
+    ma "Але не хвилюйся, я покажу тобі чому я — найкращий вибір!" with vpunch
 
 # game/game/mayu_events.rpy:2476
 translate ukrainian mayu_gal2_b966c03d:
 
     # mc "Gulp*"
-    mc "Gulp*"
+    mc "{i}*Ковть{/i}*"
 
 # game/game/mayu_events.rpy:2478
 translate ukrainian mayu_gal2_30c5147c:
@@ -5176,997 +5176,997 @@ translate ukrainian mayu_gal2_30c5147c:
 translate ukrainian mayu_gal2_cb00d3ad:
 
     # ma "Wow, It's really hot..."
-    ma "Wow, It's really hot..."
+    ma "Ого, він справді гарячий..."
 
 # game/game/mayu_events.rpy:2481
 translate ukrainian mayu_gal2_366a6753:
 
     # ma "Hmm... {w}It's not very difficult for me to do this..."
-    ma "Hmm... {w}It's not very difficult for me to do this..."
+    ma "Гмм... {w}Мені не дуже важко так робити..."
 
 # game/game/mayu_events.rpy:2482
 translate ukrainian mayu_gal2_61590107:
 
     # mc "I know it's late to ask this but..."
-    mc "I know it's late to ask this but..."
+    mc "Знаю, що вже пізно про це питати..."
 
 # game/game/mayu_events.rpy:2483
 translate ukrainian mayu_gal2_e9979de4:
 
     # mc "Do you realize what you are doing?"
-    mc "Do you realize what you are doing?"
+    mc "А ти взагалі розумієш, чим ми займаємося?"
 
 # game/game/mayu_events.rpy:2484
 translate ukrainian mayu_gal2_d1c14a97:
 
     # ma "Rubbing your penis with my ass?"
-    ma "Rubbing your penis with my ass?"
+    ma "Тремо твій член об мою дупу?"
 
 # game/game/mayu_events.rpy:2485
 translate ukrainian mayu_gal2_2b54428a:
 
     # mc "W-Well... {w}at least we are in the same world."
-    mc "W-Well... {w}at least we are in the same world."
+    mc "Н-Ну... {w}принаймні ми ще в одній реальності."
 
 # game/game/mayu_events.rpy:2486
 translate ukrainian mayu_gal2_243dd609:
 
     # ma "Am I doing it right?"
-    ma "Am I doing it right?"
+    ma "Я правильно роблю?"
 
 # game/game/mayu_events.rpy:2487
 translate ukrainian mayu_gal2_2e3665a7:
 
     # mc "P-Perfectly, I think too well..."
-    mc "P-Perfectly, I think too well..."
+    mc "І-Ідеально, гадаю, що навіть занадто..."
 
 # game/game/mayu_events.rpy:2488
 translate ukrainian mayu_gal2_3488efee:
 
     # ma "Haha! {w}All my creations have made me a perfectionist!"
-    ma "Haha! {w}All my creations have made me a perfectionist!" with vpunch
+    ma "Хаха! {w}Всі мої творіння зробили з мене перфекціоністку!" with vpunch
 
 # game/game/mayu_events.rpy:2489
 translate ukrainian mayu_gal2_8833fda8:
 
     # ma "With this you won't be able to think about leaving a construction to anyone else but me!"
-    ma "With this you won't be able to think about leaving a construction to anyone else but me!"
+    ma "Завдяки цьому ти й подумати не зможеш про те, щоб доручити будівництво комусь іншому, крім мене!"
 
 # game/game/mayu_events.rpy:2490
 translate ukrainian mayu_gal2_ec463f0b:
 
     # t "Ah right that's why she's doing this."
-    t "Ah right that's why she's doing this."
+    t "А, так, саме тому вона це робить."
 
 # game/game/mayu_events.rpy:2491
 translate ukrainian mayu_gal2_41b22119:
 
     # mc "You're right... but I think I still need a little more convincing."
-    mc "You're right... but I think I still need a little more convincing."
+    mc "Твоя правда... але, гадаю, мені треба більше переконань."
 
 # game/game/mayu_events.rpy:2492
 translate ukrainian mayu_gal2_dbe78bf3:
 
     # ma "What? {w}And what would that be!"
-    ma "What? {w}And what would that be!" with vpunch
+    ma "Що? {w}І якими вони мають бути!" with vpunch
 
 # game/game/mayu_events.rpy:2494
 translate ukrainian mayu_gal2_d30b262f:
 
     # ma "Iah~{image=corazon}"
-    ma "Iah~{image=corazon}"
+    ma "{i}Яах~{/i}{image=corazon}"
 
 # game/game/mayu_events.rpy:2495
 translate ukrainian mayu_gal2_8ea6a7bf:
 
     # ma "No, wait! {w}You're taking control again!"
-    ma "No, wait! {w}You're taking control again!"
+    ma "Ні, стій! {w}Ти знову береш верх!"
 
 # game/game/mayu_events.rpy:2497
 translate ukrainian mayu_gal2_5b798930:
 
     # mc "I don't like to be the only one who feels good, but..."
-    mc "I don't like to be the only one who feels good, but..."
+    mc "Не люблю бути єдиним, кому приємно, але..."
 
 # game/game/mayu_events.rpy:2498
 translate ukrainian mayu_gal2_6109a14c:
 
     # ma "B-But?"
-    ma "B-But?"
+    ma "А-Але?"
 
 # game/game/mayu_events.rpy:2500
 translate ukrainian mayu_gal2_90ddab25:
 
     # mc "But nothing, {w}your ass just invites me to use it."
-    mc "But nothing, {w}your ass just invites me to use it."
+    mc "Але байдуже, {w}твоя дупця просто запрошує мене скористатися нею."
 
 # game/game/mayu_events.rpy:2501
 translate ukrainian mayu_gal2_7b36fca7:
 
     # ma "I see, so that's how my ass works..."
-    ma "I see, so that's how my ass works..."
+    ma "Ясно, то ось як працює моя дупця..."
 
 # game/game/mayu_events.rpy:2503
 translate ukrainian mayu_gal2_977b6c3e:
 
     # ma "It's already spilling something hot..."
-    ma "It's already spilling something hot..."
+    ma "Він вже випускає щось гаряче..."
 
 # game/game/mayu_events.rpy:2504
 translate ukrainian mayu_gal2_26007c07:
 
     # mc "This is the ultimate proof that you will be my only builder."
-    mc "This is the ultimate proof that you will be my only builder."
+    mc "Це найпереконливіший доказ того, що ти будеш моєю єдиною майстринею."
 
 # game/game/mayu_events.rpy:2506
 translate ukrainian mayu_gal2_9536a379:
 
     # ma "Really!?"
-    ma "Really!?"
+    ma "Справді!?"
 
 # game/game/mayu_events.rpy:2507
 translate ukrainian mayu_gal2_7526e216:
 
     # ma "Hey! {w}But you're making my ass all sticky!"
-    ma "Hey! {w}But you're making my ass all sticky!" with vpunch
+    ma "Гей! {w}Але ти зробиш липкою всю мою дупцю!" with vpunch
 
 # game/game/mayu_events.rpy:2508
 translate ukrainian mayu_gal2_0fc70dbc:
 
     # ma "I won't be able to work like this!"
-    ma "I won't be able to work like this!"
+    ma "Я так не зможу працювати!"
 
 # game/game/mayu_events.rpy:2509
 translate ukrainian mayu_gal2_376abd17:
 
     # mc "Don't worry, I'll help you clean up afterwards."
-    mc "Don't worry, I'll help you clean up afterwards."
+    mc "Не переймайся, я допоможу тобі прибратися потім."
 
 # game/game/mayu_events.rpy:2510
 translate ukrainian mayu_gal2_8950788a:
 
     # ma "Hmm... {w}I'll take your word for it."
-    ma "Hmm... {w}I'll take your word for it."
+    ma "Гмм... {w}Ловлю тебе на слові."
 
 # game/game/mayu_events.rpy:2512
 translate ukrainian mayu_gal2_0b719df3:
 
     # ma "Your balls are tickling me down there..."
-    ma "Your balls are tickling me down there..."
+    ma "Твої яйця мене там лоскочуть..."
 
 # game/game/mayu_events.rpy:2513
 translate ukrainian mayu_gal2_61e4ddde:
 
     # mc "Have you ever been told that your butt feels great?"
-    mc "Have you ever been told that your butt feels great?"
+    mc "Тобі колись казали, що твоя дупа дуже приємна?"
 
 # game/game/mayu_events.rpy:2514
 translate ukrainian mayu_gal2_7bdad69f:
 
     # ma "You're the only one who has done this to me or seen me like this!"
-    ma "You're the only one who has done this to me or seen me like this!" with vpunch
+    ma "Ти єдиний, хто таке робив зі мною та бачив мене такою!" with vpunch
 
 # game/game/mayu_events.rpy:2515
 translate ukrainian mayu_gal2_0bf35f30:
 
     # ma "And you're still thinking about breaking our contract!"
-    ma "And you're still thinking about breaking our contract!"
+    ma "І ти досі думаєш розірвати наш контракт!"
 
 # game/game/mayu_events.rpy:2516
 translate ukrainian mayu_gal2_87c04bcb:
 
     # mc "What are you talking about? {w}I was never going to do that."
-    mc "What are you talking about? {w}I was never going to do that."
+    mc "Що ти таке кажеш? {w}Я б ніколи такого не зробив."
 
 # game/game/mayu_events.rpy:2518
 translate ukrainian mayu_gal2_d01aff90:
 
     # ma "What!?"
-    ma "What!?" with vpunch
+    ma "Що!?" with vpunch
 
 # game/game/mayu_events.rpy:2519
 translate ukrainian mayu_gal2_aa57bf86:
 
     # mc "It's your fault for jumping to conclusions, I just played along."
-    mc "It's your fault for jumping to conclusions, I just played along."
+    mc "Це ти винна, що так швидко приходиш до висновків — я лише підіграв."
 
 # game/game/mayu_events.rpy:2520
 translate ukrainian mayu_gal2_c20b8f8a:
 
     # ma "I was deceived! {w}I could be working now!"
-    ma "I was deceived! {w}I could be working now!"
+    ma "Мене надурили! {w}Я б могла зараз працювати!"
 
 # game/game/mayu_events.rpy:2521
 translate ukrainian mayu_gal2_2b2de197:
 
     # ma "{size=-10}Ahn~ {image=corazon}"
-    ma "{size=-10}Ahn~ {image=corazon}"
+    ma "{size=-10}{i}Ахн~{/i} {image=corazon}"
 
 # game/game/mayu_events.rpy:2522
 translate ukrainian mayu_gal2_2815ffbe:
 
     # mc "Come on don't be like that, didn't you say you'd be fine as long as you could do anything I could think of?"
-    mc "Come on don't be like that, didn't you say you'd be fine as long as you could do anything I could think of?"
+    mc "Та годі, не будь такою — хіба ти сама не казала, що будеш на все згодна, аби тільки робити все, що мені спаде на думку?"
 
 # game/game/mayu_events.rpy:2523
 translate ukrainian mayu_gal2_aba8650b:
 
     # ma "Legal contract loopholes!"
-    ma "Legal contract loopholes!"
+    ma "Прогалини в контракті!"
 
 # game/game/mayu_events.rpy:2524
 translate ukrainian mayu_gal2_1fd3e686:
 
     # ma "I must admit, you're smart!"
-    ma "I must admit, you're smart!"
+    ma "Мушу визнати, ти розумний!"
 
 # game/game/mayu_events.rpy:2525
 translate ukrainian mayu_gal2_20739fda:
 
     # mc "And besides, you said you would do anything when you asked me to go with you to get wood."
-    mc "And besides, you said you would do anything when you asked me to go with you to get wood."
+    mc "І до того ж ти пообіцяла, що зробиш усе, коли просила мене піти з тобою по деревину."
 
 # game/game/mayu_events.rpy:2526
 translate ukrainian mayu_gal2_ad6ba5ef:
 
     # ma "Objection!"
-    ma "Objection!" with vpunch
+    ma "Заперечую!" with vpunch
 
 # game/game/mayu_events.rpy:2527
 translate ukrainian mayu_gal2_8aa8ec17:
 
     # mc "I beat you at your own game."
-    mc "I beat you at your own game."
+    mc "Я переграв тебе у твоїй же грі."
 
 # game/game/mayu_events.rpy:2528
 translate ukrainian mayu_gal2_7c60bc6e:
 
     # mc "But don't worry, I'll make it easy for you just by doing this and besides, I'll make you feel good."
-    mc "But don't worry, I'll make it easy for you just by doing this and besides, I'll make you feel good."
+    mc "Але не хвилюйся, обійдемося лише цим, і, крім того, я зроблю тобі приємно."
 
 # game/game/mayu_events.rpy:2530
 translate ukrainian mayu_gal2_c486d4c5:
 
     # ma "M-Make me feel good...?"
-    ma "M-Make me feel good...?"
+    ma "З-Зробиш мені приємно...?"
 
 # game/game/mayu_events.rpy:2531
 translate ukrainian mayu_gal2_6097051b:
 
     # mc "Well, I think it's lubricated enough."
-    mc "Well, I think it's lubricated enough."
+    mc "Ну, гадаю все достатньо змащене."
 
 # game/game/mayu_events.rpy:2533
 translate ukrainian mayu_gal2_77d5b3d0:
 
     # ma "Lubricated? {w}You're not thinking of-"
-    ma "Lubricated? {w}You're not thinking of-"
+    ma "Змащене? {w}Ти ж не думаєш-"
 
 # game/game/mayu_events.rpy:2534
 translate ukrainian mayu_gal2_d24bc72b:
 
     # mc "Let's see..."
-    mc "Let's see..."
+    mc "Подивимося..."
 
 # game/game/mayu_events.rpy:2536
 translate ukrainian mayu_gal2_0e7ec5be:
 
     # t "I will go for..."
-    t "I will go for..."
+    t "Спробую в..."
 
 # game/game/mayu_events.rpy:2545
 translate ukrainian mayu_anal_224db34f:
 
     # mc "Here we go."
-    mc "Here we go."
+    mc "Почнімо."
 
 # game/game/mayu_events.rpy:2546
 translate ukrainian mayu_anal_d17f9a84:
 
     # ma "Wait, what?! {w}Why that hole?!"
-    ma "Wait, what?! {w}Why that hole?!" with vpunch
+    ma "Стривай, що?! {w}Чому в ту дірку?!" with vpunch
 
 # game/game/mayu_events.rpy:2547
 translate ukrainian mayu_anal_71f33913:
 
     # mc "It seems that ever since we had that accident, my mind has been racing with the desire to use this hole."
-    mc "It seems that ever since we had that accident, my mind has been racing with the desire to use this hole."
+    mc "Здається, відтоді як сталася та випадковість, у мене в голові тільки й думок, як би скористатися цією діркою."
 
 # game/game/mayu_events.rpy:2549
 translate ukrainian mayu_anal_7bb0da1e:
 
     # ma "B-But I don't think it will fit!"
-    ma "B-But I don't think it will fit!"
+    ma "А-Але я не думаю, що він поміститься!"
 
 # game/game/mayu_events.rpy:2550
 translate ukrainian mayu_anal_8b86674c:
 
     # mc "W-What are you talking about, look how nicely it's sliding in."
-    mc "W-What are you talking about, look how nicely it's sliding in."
+    mc "П-Про що ти кажеш? Лише поглянь, як гарно він входить."
 
 # game/game/mayu_events.rpy:2553
 translate ukrainian mayu_anal_68839925:
 
     # mc "Damn, it feels so tight..."
-    mc "Damn, it feels so tight..."
+    mc "Чорт, як же туго..."
 
 # game/game/mayu_events.rpy:2554
 translate ukrainian mayu_anal_5ccc9712:
 
     # ma "S-See! {w}T-That feels veeery strange..."
-    ma "S-See! {w}T-That feels veeery strange..."
+    ma "Б-Бачиш! {w}Д-Дуууже дивні відчуття..."
 
 # game/game/mayu_events.rpy:2556
 translate ukrainian mayu_anal_1c9d95e9:
 
     # t "She seems to be liking it more than I thought she would..."
-    t "She seems to be liking it more than I thought she would..."
+    t "Видно, їй це більше сподобалося, ніж я думав..."
 
 # game/game/mayu_events.rpy:2557
 translate ukrainian mayu_anal_255aec36:
 
     # mc "to start moving, {w}okay?"
-    mc "to start moving, {w}okay?"
+    mc "Я почну рухатися, {w}гаразд?"
 
 # game/game/mayu_events.rpy:2558
 translate ukrainian mayu_anal_48e9306e:
 
     # ma "{size=-10}It's inside my butt... {w}but why does it feel good...?"
-    ma "{size=-10}It's inside my butt... {w}but why does it feel good...?"
+    ma "{size=-10}Він усередині моєї дупи... {w}але чому так приємно...?"
 
 # game/game/mayu_events.rpy:2559
 translate ukrainian mayu_anal_5ce2a0de:
 
     # mc "I'll take that as a yes."
-    mc "I'll take that as a yes."
+    mc "Прийму це за «так»."
 
 # game/game/mayu_events.rpy:2562
 translate ukrainian mayu_anal_85d889fa:
 
     # ma "Ghnm~"
-    ma "Ghnm~"
+    ma "{i}Гхнм~{/i}"
 
 # game/game/mayu_events.rpy:2563
 translate ukrainian mayu_anal_328e9930:
 
     # mc "I-It feels so good!"
-    mc "I-It feels so good!"
+    mc "Я-Як же добре!"
 
 # game/game/mayu_events.rpy:2564
 translate ukrainian mayu_anal_2518ac37:
 
     # ma "I-I'll end up making {w}Uhm-{image=corazon} {w}w-weird noises if I don't restrain myself..."
-    ma "I-I'll end up making {w}Uhm-{image=corazon} {w}w-weird noises if I don't restrain myself..."
+    ma "Я-Я почну видавати {w}{i}Ухм-{/i}{image=corazon} {w}д-дивні звуки, якщо не буду стримуватися..."
 
 # game/game/mayu_events.rpy:2565
 translate ukrainian mayu_anal_95b64418:
 
     # mc "You should relax, you'll feel even better."
-    mc "You should relax, you'll feel even better."
+    mc "Тобі варто розслабитися — одразу стане значно приємніше."
 
 # game/game/mayu_events.rpy:2566
 translate ukrainian mayu_anal_bd4c5ec3:
 
     # ma "N-No, as your official builder I {w}Gnm...{image=corazon} {w}must pass this test by any means ne- {w}Mhn~{image=corazon} {w}n-necessary..."
-    ma "N-No, as your official builder I {w}Gnm...{image=corazon} {w}must pass this test by any means ne- {w}Mhn~{image=corazon} {w}n-necessary..."
+    ma "Н-Ні, як твоя офіційна майстриня, я {w}{i}Гнм{/i}...{image=corazon} {w}маю пройти це випробування будь-якою ці- {w}{i}Мхн~{/i}{image=corazon} {w}ц-ціною..."
 
 # game/game/mayu_events.rpy:2567
 translate ukrainian mayu_anal_674cde3b:
 
     # mc "You're still thinking about that?"
-    mc "You're still thinking about that?"
+    mc "Ти досі про це думаєш?"
 
 # game/game/mayu_events.rpy:2568
 translate ukrainian mayu_anal_65c9785e:
 
     # ma "I m-must stop {w}Agn-{image=corazon} {w}t-thinking about how it enters me and warms my insides even more...."
-    ma "I m-must stop {w}Agn-{image=corazon} {w}t-thinking about how it enters me and warms my insides even more...."
+    ma "Я м-мушу перестати {w}{i}Агн-{/i}{image=corazon} {w}д-думати, як він входить в мене та ще більше зігріває мене зсередини..."
 
 # game/game/mayu_events.rpy:2569
 translate ukrainian mayu_anal_163b0c20:
 
     # ma "I-I feel you are{w}Guhmn~{image=corazon} {w} giving me currents..."
-    ma "I-I feel you are{w}Guhmn~{image=corazon} {w} giving me currents..."
+    ma "У-У мене від тебе {w}{i}Гухмн~{/i}{image=corazon} {w} мурахи по тілу..."
 
 # game/game/mayu_events.rpy:2570
 translate ukrainian mayu_anal_665c6083:
 
     # mc "Hmm... {w}never played with your ass before?"
-    mc "Hmm... {w}never played with your ass before?"
+    mc "Гмм... {w}ніколи раніше не гралася зі своєю дупцьою?"
 
 # game/game/mayu_events.rpy:2571
 translate ukrainian mayu_anal_164dee4a:
 
     # ma "S-Stop {w}AAahnm~{image=corazon} {w}messing with my mind!"
-    ma "S-Stop {w}AAahnm~{image=corazon} {w}messing with my mind!" with vpunch
+    ma "П-Перестань {w}{i}ААахнм~{/i}{image=corazon} {w}затуманювати мені розум!" with vpunch
 
 # game/game/mayu_events.rpy:2572
 translate ukrainian mayu_anal_c044179d:
 
     # ma "I-I must get back {w}Gnhmn~{image=corazon} {w}to work!"
-    ma "I-I must get back {w}Gnhmn~{image=corazon} {w}to work!"
+    ma "Я-Я мушу вернутися {w}{i}Гнхмн~{/i}{image=corazon} {w}до роботи!"
 
 # game/game/mayu_events.rpy:2573
 translate ukrainian mayu_anal_571a5a5b:
 
     # t "This has become personal."
-    t "This has become personal."
+    t "Це вже особисте."
 
 # game/game/mayu_events.rpy:2574
 translate ukrainian mayu_anal_bdb13ec4:
 
     # mc "You do nothing but think about work."
-    mc "You do nothing but think about work."
+    mc "Ти лише думаєш про свою роботу."
 
 # game/game/mayu_events.rpy:2576
 translate ukrainian mayu_anal_eb096a46:
 
     # mc "I'll have to make you like sex as much as work!"
-    mc "I'll have to make you like sex as much as work!" with vpunch
+    mc "Я змушу тебе полюбити секс так само, як і роботу!" with vpunch
 
 # game/game/mayu_events.rpy:2578
 translate ukrainian mayu_anal_836ad0d6:
 
     # ma "W-What!?"
-    ma "W-What!?" with vpunch
+    ma "Щ-Що!?" with vpunch
 
 # game/game/mayu_events.rpy:2579
 translate ukrainian mayu_anal_d39e7022:
 
     # ma "My clothes!"
-    ma "My clothes!" with hpunch
+    ma "Мій одяг!" with hpunch
 
 # game/game/mayu_events.rpy:2582
 translate ukrainian mayu_anal_16719f55:
 
     # ma "Ghnm!!"
-    ma "Ghnm!!" with vpunch
+    ma "{i}Гхнм!!{/i}" with vpunch
 
 # game/game/mayu_events.rpy:2583
 translate ukrainian mayu_anal_081f19ab:
 
     # mc "Tell me, {w}do you still want to work?"
-    mc "Tell me, {w}do you still want to work?"
+    mc "Скажи, {w}ти досі хочеш працювати?"
 
 # game/game/mayu_events.rpy:2584
 translate ukrainian mayu_anal_3ef3430d:
 
     # ma "Ghnmnm~~{image=corazon}{image=corazon} {w}W-What {w}Ahnm~~ {image=corazon} {w}i-is this?"
-    ma "Ghnmnm~~{image=corazon}{image=corazon} {w}W-What {w}Ahnm~~ {image=corazon} {w}i-is this?"
+    ma "{i}Гхнмнм~~{/i}{image=corazon}{image=corazon} {w}Я-Як {w}{i}Ахнм~~{/i} {image=corazon} {w}ц-це взагалі?"
 
 # game/game/mayu_events.rpy:2585
 translate ukrainian mayu_anal_4dd7c43a:
 
     # ma "I-I didn't know {w}Mnhnmm~{image=corazon} {w}I had so much space there!{image=corazon}{image=corazon}{image=corazon}"
-    ma "I-I didn't know {w}Mnhnmm~{image=corazon} {w}I had so much space there!{image=corazon}{image=corazon}{image=corazon}"
+    ma "Я-Я й не знала, {w}{i}Мнхнмм~{/i}{image=corazon} {w}що в мене там стільки місця!{image=corazon}{image=corazon}{image=corazon}"
 
 # game/game/mayu_events.rpy:2586
 translate ukrainian mayu_anal_11fe64a7:
 
     # t "Shit, I'm going to come at any moment!"
-    t "Shit, I'm going to come at any moment!" with vpunch
+    t "Лайно, я в будь-який момент можу кінчити!" with vpunch
 
 # game/game/mayu_events.rpy:2587
 translate ukrainian mayu_anal_a159b817:
 
     # ma "I-I will not {w}MHnnnm~~{image=corazon}{image=corazon} {w}b-be able to finish the walls today..."
-    ma "I-I will not {w}MHnnnm~~{image=corazon}{image=corazon} {w}b-be able to finish the walls today..."
+    ma "Я-Я не зможу {w}{i}МХнннм~~{/i}{image=corazon}{image=corazon} {w}з-закінчити сьогодні зі стінами..."
 
 # game/game/mayu_events.rpy:2588
 translate ukrainian mayu_anal_9d3b9837:
 
     # mc "So you keep thinking about that."
-    mc "So you keep thinking about that."
+    mc "То ти досі про неї думаєш."
 
 # game/game/mayu_events.rpy:2589
 translate ukrainian mayu_anal_c48199f9:
 
     # ma "Do-{w}Don't push harder... {w}I'll go crazy~~{image=corazon}{image=corazon}"
-    ma "Do-{w}Don't push harder... {w}I'll go crazy~~{image=corazon}{image=corazon}" with cumflash
+    ma "Н-{w}Не тисни щосили... {w}Я так збожеволію~~{image=corazon}{image=corazon}" with cumflash
 
 # game/game/mayu_events.rpy:2590
 translate ukrainian mayu_anal_4f5d6f46:
 
     # mc "F-Fuck.."
-    mc "F-Fuck.."
+    mc "Ї-Їбать..."
 
 # game/game/mayu_events.rpy:2591
 translate ukrainian mayu_anal_d59153c8:
 
     # ma "I-It just got bigger!?"
-    ma "I-It just got bigger!?" with vpunch
+    ma "В-Він іще збільшився!?" with vpunch
 
 # game/game/mayu_events.rpy:2592
 translate ukrainian mayu_anal_7b1d8be6:
 
     # mc "I'm going to cum!"
-    mc "I'm going to cum!" with vpunch
+    mc "Я зараз кінчу!" with vpunch
 
 # game/game/mayu_events.rpy:2593
 translate ukrainian mayu_anal_28e31c28:
 
     # ma "No!~{image=corazon}{image=corazon} {w}I-I'm not prepared!{image=corazon}{image=corazon}{image=corazon}"
-    ma "No!~{image=corazon}{image=corazon} {w}I-I'm not prepared!{image=corazon}{image=corazon}{image=corazon}" with cumflash
+    ma "Ні!~{image=corazon}{image=corazon} {w}Я-Я не готова!{image=corazon}{image=corazon}{image=corazon}" with cumflash
 
 # game/game/mayu_events.rpy:2595
 translate ukrainian mayu_anal_6355b9db:
 
     # mc "Mayu!"
-    mc "Mayu!" with vpunch
+    mc "Маю!" with vpunch
 
 # game/game/mayu_events.rpy:2600
 translate ukrainian mayu_anal_c4b5575b:
 
     # ma "GHghhnmnmnmn~~{image=corazon}{image=corazon}{image=corazon}"
-    ma "GHghhnmnmnmn~~{image=corazon}{image=corazon}{image=corazon}"
+    ma "{i}ГХгххнмнмнмн~~{/i}{image=corazon}{image=corazon}{image=corazon}"
 
 # game/game/mayu_events.rpy:2604
 translate ukrainian mayu_anal_c9901a8e:
 
     # ma "My ass is being filled!!"
-    ma "My ass is being filled!!" with cumflash
+    ma "Мою дупу наповнюють!!" with cumflash
 
 # game/game/mayu_events.rpy:2606
 translate ukrainian mayu_anal_b2a162c6:
 
     # ma "It's very hot... {w}{size=-10}breath*~ {w}i-it's completely overflowing..."
-    ma "It's very hot... {w}{size=-10}breath*~ {w}i-it's completely overflowing..."
+    ma "Воно дуже гаряче... {w}{size=-10}{i}*Хааа*~{/i} {w}в-вона повністю переповнена..."
 
 # game/game/mayu_events.rpy:2607
 translate ukrainian mayu_anal_cbb14cc9:
 
     # ma "{size=-10}My body... {w}i-is not responding..."
-    ma "{size=-10}My body... {w}i-is not responding..."
+    ma "{size=-10}Моє тіло... {w}м-мене не слухається..."
 
 # game/game/mayu_events.rpy:2608
 translate ukrainian mayu_anal_ca50a7c0:
 
     # mc "Your ass... {w}is dangerous..."
-    mc "Your ass... {w}is dangerous..."
+    mc "Твоя дупа... {w}небезпечна..."
 
 # game/game/mayu_events.rpy:2610
 translate ukrainian mayu_anal_8e3acd19:
 
     # ma "{size=-10}This is nothing like the last time..."
-    ma "{size=-10}This is nothing like the last time..."
+    ma "{size=-10}Це не зрівняється з минулим разом..."
 
 # game/game/mayu_events.rpy:2623
 translate ukrainian mayu_pussy_6ccdc52e:
 
     # mc "Woah... {w}You're very wet..."
-    mc "Woah... {w}You're very wet..."
+    mc "Овва... {w}Ти дуже мокренька..."
 
 # game/game/mayu_events.rpy:2624
 translate ukrainian mayu_pussy_bfedde1d:
 
     # ma "Did you just open what I think you opened...?"
-    ma "Did you just open what I think you opened...?"
+    ma "Ти щойно роздвинув те, про що я думаю...?"
 
 # game/game/mayu_events.rpy:2626
 translate ukrainian mayu_pussy_f1d554f1:
 
     # mc "I'm sure it will feel good..."
-    mc "I'm sure it will feel good..."
+    mc "Упевнений, що буде приємно..."
 
 # game/game/mayu_events.rpy:2627
 translate ukrainian mayu_pussy_e289904e:
 
     # ma "W-Wait! {w}My heart is not ready!"
-    ma "W-Wait! {w}My heart is not ready!"
+    ma "С-Стій! {w}Моє серце не готове!"
 
 # game/game/mayu_events.rpy:2629
 translate ukrainian mayu_pussy_4717a114:
 
     # mc "Your body says otherwise..."
-    mc "Your body says otherwise..."
+    mc "Але твоє тіло каже інакше..."
 
 # game/game/mayu_events.rpy:2630
 translate ukrainian mayu_pussy_54e07c51:
 
     # ma "At least let me get ready mentally!"
-    ma "At least let me get ready mentally!" with vpunch
+    ma "Принаймні дозволь приготуватися морально!" with vpunch
 
 # game/game/mayu_events.rpy:2632
 translate ukrainian mayu_pussy_08b5df7f:
 
     # mc "Ok."
-    mc "Ok."
+    mc "Добре."
 
 # game/game/mayu_events.rpy:2633
 translate ukrainian mayu_pussy_a0f87973:
 
     # ma "Oh... {w}how nice that you are understanding."
-    ma "Oh... {w}how nice that you are understanding."
+    ma "О... {w}як добре, що ти розумієш."
 
 # game/game/mayu_events.rpy:2634
 translate ukrainian mayu_pussy_c02de42c:
 
     # ma "Well, I just need to breathe a little and-"
-    ma "Well, I just need to breathe a little and-"
+    ma "Ну, мені лише треба трохи подихати і-"
 
 # game/game/mayu_events.rpy:2637
 translate ukrainian mayu_pussy_440b158a:
 
     # ma "Ghn!~"
-    ma "Ghn!~" with cumflash
+    ma "{i}Гхн!~{/i}" with cumflash
 
 # game/game/mayu_events.rpy:2638
 translate ukrainian mayu_pussy_206b3b9d:
 
     # mc "Whoops."
-    mc "Whoops."
+    mc "Упс."
 
 # game/game/mayu_events.rpy:2639
 translate ukrainian mayu_pussy_6d13dd8d:
 
     # ma "W-Why does it feel.. {w}so hot..."
-    ma "W-Why does it feel.. {w}so hot..."
+    ma "Ч-Чому він такий... {w}гарячий..."
 
 # game/game/mayu_events.rpy:2640
 translate ukrainian mayu_pussy_7624093e:
 
     # mc "It's... {w}t-taking me in by itself..."
-    mc "It's... {w}t-taking me in by itself..."
+    mc "Вона... {w}с-сама мене засмоктує..."
 
 # game/game/mayu_events.rpy:2642
 translate ukrainian mayu_pussy_c9298fc2:
 
     # t "The face she made... {w}So Mayu can also make those faces..."
-    t "The face she made... {w}So Mayu can also make those faces..."
+    t "Вираз, який вона зробила... {w}Отже, Маю теж може робити таке обличчя..."
 
 # game/game/mayu_events.rpy:2645
 translate ukrainian mayu_pussy_7f0c322e:
 
     # ma "Ahnm~"
-    ma "Ahnm~"
+    ma "Ахнм~"
 
 # game/game/mayu_events.rpy:2646
 translate ukrainian mayu_pussy_3de671de:
 
     # ma "W-What is this feeling..."
-    ma "W-What is this feeling..."
+    ma "Щ-Що це за відчуття..."
 
 # game/game/mayu_events.rpy:2647
 translate ukrainian mayu_pussy_ea90208f:
 
     # mc "Y-You have a very lewd pussy..."
-    mc "Y-You have a very lewd pussy..."
+    mc "У т-тебе дуже хтива кицька..."
 
 # game/game/mayu_events.rpy:2648
 translate ukrainian mayu_pussy_ef0b3921:
 
     # mc "I-I thought you were nervous but you seemed to relax immediately..."
-    mc "I-I thought you were nervous but you seemed to relax immediately..."
+    mc "Г-Гадав, ти нервуєш, але, здається, ти одразу розслабилася..."
 
 # game/game/mayu_events.rpy:2649
 translate ukrainian mayu_pussy_f06b192b:
 
     # ma "Ghnm~{image=corazon} {w}M-My voice is {w}Ahn!{image=corazon} {w}coming out..."
-    ma "Ghnm~{image=corazon} {w}M-My voice is {w}Ahn!{image=corazon} {w}coming out..."
+    ma "{i}Гхнм~{/i}{image=corazon} {w}Н-Не можу стримувати {w}{i}Ахн!{/i}{image=corazon} {w}свій голос..."
 
 # game/game/mayu_events.rpy:2650
 translate ukrainian mayu_pussy_7205d33a:
 
     # ma "That p-penis is {w}GHnm!{image=corazon} {w}d-dangerous!"
-    ma "That p-penis is {w}GHnm!{image=corazon} {w}d-dangerous!"
+    ma "Цей ч-член {w}{i}ГХнм!{/i}{image=corazon} {w}н-небезпечний!"
 
 # game/game/mayu_events.rpy:2651
 translate ukrainian mayu_pussy_6f6f64c4:
 
     # mc "Tell me if I am too rough."
-    mc "Tell me if I am too rough."
+    mc "Скажи мені, якщо я занадто грубий."
 
 # game/game/mayu_events.rpy:2652
 translate ukrainian mayu_pussy_738687b0:
 
     # ma "N-No... {w}Aahm~{image=corazon} {w}i-it feels pretty go-"
-    ma "N-No... {w}Aahm~{image=corazon} {w}i-it feels pretty go-"
+    ma "Н-Не грубий... {w}{i}Аахм~{/i}{image=corazon} {w}ц-це досить приє-"
 
 # game/game/mayu_events.rpy:2653
 translate ukrainian mayu_pussy_e48c04e9:
 
     # ma "No!"
-    ma "No!" with cumflash
+    ma "Ні!" with cumflash
 
 # game/game/mayu_events.rpy:2654
 translate ukrainian mayu_pussy_ff0b1647:
 
     # ma "I must finish {w}GHnm~{image=corazon}{image=corazon} {w}those walls!{image=corazon}"
-    ma "I must finish {w}GHnm~{image=corazon}{image=corazon} {w}those walls!{image=corazon}" with vpunch
+    ma "Я мушу закінчити {w}{i}ГХнм~{/i}{image=corazon}{image=corazon} {w}ті стіни!{image=corazon}" with vpunch
 
 # game/game/mayu_events.rpy:2655
 translate ukrainian mayu_pussy_84547363:
 
     # mc "Your passion for construction is bothering my pride."
-    mc "Your passion for construction is bothering my pride."
+    mc "Твоя пристрасть до будівництва зачіпає мою гордість."
 
 # game/game/mayu_events.rpy:2656
 translate ukrainian mayu_pussy_028e77ca:
 
     # ma "I-It just got bigger!"
-    ma "I-It just got bigger!" with vpunch
+    ma "В-Він щойно збільшився!" with vpunch
 
 # game/game/mayu_events.rpy:2657
 translate ukrainian mayu_pussy_e216856f:
 
     # ma "Wait, we {w}Ahmn~~{image=corazon}{image=corazon} {w}can talk about it!"
-    ma "Wait, we {w}Ahmn~~{image=corazon}{image=corazon} {w}can talk about it!" with cumflash
+    ma "Стій, ми {w}{i}Ахмн~~{/i}{image=corazon}{image=corazon} {w}можемо поговорити про це!" with cumflash
 
 # game/game/mayu_events.rpy:2658
 translate ukrainian mayu_pussy_bc4fd44d:
 
     # mc "Oh, okay."
-    mc "Oh, okay."
+    mc "О, добре."
 
 # game/game/mayu_events.rpy:2659
 translate ukrainian mayu_pussy_ac4e8a38:
 
     # ma "I'm glad you are so understand-"
-    ma "I'm glad you are so understand-"
+    ma "Я рада, що ти розумі-"
 
 # game/game/mayu_events.rpy:2661
 translate ukrainian mayu_pussy_31c76ff0:
 
     # ma "W-Wait, what are you doing?"
-    ma "W-Wait, what are you doing?" with vpunch
+    ma "С-Стривай, що ти робиш?" with vpunch
 
 # game/game/mayu_events.rpy:2662
 translate ukrainian mayu_pussy_d39e7022:
 
     # ma "My clothes!"
-    ma "My clothes!" with hpunch
+    ma "Мій одяг!" with hpunch
 
 # game/game/mayu_events.rpy:2665
 translate ukrainian mayu_pussy_55843d91:
 
     # ma "Ghnm~~{image=corazon}{image=corazon} {w}[mc]!~{image=corazon}"
-    ma "Ghnm~~{image=corazon}{image=corazon} {w}[mc]!~{image=corazon}"
+    ma "Гхнм~~{image=corazon}{image=corazon} {w}[name_form('voc')]!~{image=corazon}"
 
 # game/game/mayu_events.rpy:2666
 translate ukrainian mayu_pussy_48837c40:
 
     # ma "W-Wait... {w}r-really... {w}I-I'm feeling really weird!{image=corazon}{image=corazon}{image=corazon}"
-    ma "W-Wait... {w}r-really... {w}I-I'm feeling really weird!{image=corazon}{image=corazon}{image=corazon}" with cumflash
+    ma "З-Зажди... {w}с-справді... {w}у м-мене дуже дивні відчуття!{image=corazon}{image=corazon}{image=corazon}" with cumflash
 
 # game/game/mayu_events.rpy:2667
 translate ukrainian mayu_pussy_23564c80:
 
     # mc "The walls can wait!"
-    mc "The walls can wait!"
+    mc "Стіни можуть зачекати!"
 
 # game/game/mayu_events.rpy:2668
 translate ukrainian mayu_pussy_1257c01c:
 
     # ma "UuGHIMM~{image=corazon}{image=corazon} {w}AAHHhnm~~{image=corazon} {w}[mc]{image=corazon}{image=corazon}"
-    ma "UuGHIMM~{image=corazon}{image=corazon} {w}AAHHhnm~~{image=corazon} {w}[mc]{image=corazon}{image=corazon}"
+    ma "{i}УуГХІММ~{/i}{image=corazon}{image=corazon} {w}{i}ААХХхнм~~{/i}{image=corazon} {w}[name_form('voc')]{image=corazon}{image=corazon}"
 
 # game/game/mayu_events.rpy:2669
 translate ukrainian mayu_pussy_60834fa3:
 
     # t "Her pussy is so perfect... {w}every time I bump against her insides, it gets tighter..."
-    t "Her pussy is so perfect... {w}every time I bump against her insides, it gets tighter..."
+    t "Її кицька ідеальна... {w}щоразу як я впираюся її всередині, вона стає все тугішою..."
 
 # game/game/mayu_events.rpy:2670
 translate ukrainian mayu_pussy_0eea7573:
 
     # mc "S-Say it, {w}you like this better than building."
-    mc "S-Say it, {w}you like this better than building."
+    mc "С-Скажи, що {w}тобі подобається це більше, ніж будівництво."
 
 # game/game/mayu_events.rpy:2671
 translate ukrainian mayu_pussy_66ef9337:
 
     # ma "I-I like...{image=corazon}{image=corazon} {w}N-No... {w}I can't...{image=corazon}{image=corazon}"
-    ma "I-I like...{image=corazon}{image=corazon} {w}N-No... {w}I can't...{image=corazon}{image=corazon}"
+    ma "М-Мені подобається...{image=corazon}{image=corazon} {w}Н-Ні... {w}Я не можу...{image=corazon}{image=corazon}"
 
 # game/game/mayu_events.rpy:2672
 translate ukrainian mayu_pussy_7b7d7b6c:
 
     # ma "I-I like both!{image=corazon}{image=corazon} {w}Ahhnm~~{image=corazon} {w}Gnhmnm~~{image=corazon}{image=corazon}"
-    ma "I-I like both!{image=corazon}{image=corazon} {w}Ahhnm~~{image=corazon} {w}Gnhmnm~~{image=corazon}{image=corazon}"
+    ma "М-Мені подобаються обидва!{image=corazon}{image=corazon} {w}{i}Аххнм~~{/i}{image=corazon} {w}{i}Гнхмнм~~{/i}{image=corazon}{image=corazon}"
 
 # game/game/mayu_events.rpy:2673
 translate ukrainian mayu_pussy_381c08b5:
 
     # mc "What a stubborn girl, but I admit you have conviction.."
-    mc "What a stubborn girl, but I admit you have conviction.."
+    mc "Яка ж ти вперта дівчина, але мушу визнати, що маєш тверді переконання."
 
 # game/game/mayu_events.rpy:2674
 translate ukrainian mayu_pussy_d659a4b6:
 
     # t "I'm about to cum!"
-    t "I'm about to cum!"
+    t "Я зараз кінчу!"
 
 # game/game/mayu_events.rpy:2675
 translate ukrainian mayu_pussy_04382ad2:
 
     # mc "N-Not for nothing are you my official builder."
-    mc "N-Not for nothing are you my official builder."
+    mc "Н-Не дарма ти моя офіційна майстриня."
 
 # game/game/mayu_events.rpy:2676
 translate ukrainian mayu_pussy_6cd1747b:
 
     # ma "Yeees!!{image=corazon}{image=corazon} {w}You said it! {w}It came out of your mouth!{image=corazon}{image=corazon}"
-    ma "Yeees!!{image=corazon}{image=corazon} {w}You said it! {w}It came out of your mouth!{image=corazon}{image=corazon}"
+    ma "Тааак!!{image=corazon}{image=corazon} {w}Ти це сказав! {w}Я почула це з твоїх вуст!{image=corazon}{image=corazon}"
 
 # game/game/mayu_events.rpy:2677
 translate ukrainian mayu_pussy_1e2c3899:
 
     # t "It got even tighter!"
-    t "It got even tighter!"
+    t "Вона стала ще тугішою!"
 
 # game/game/mayu_events.rpy:2678
 translate ukrainian mayu_pussy_70dbd0a4:
 
     # ma "I'm losing my mind!"
-    ma "I'm losing my mind!" with cumflash
+    ma "Я втрачаю голову!" with cumflash
 
 # game/game/mayu_events.rpy:2680
 translate ukrainian mayu_pussy_46f40ea1:
 
     # mc "Mayu! I can't take it anymore!"
-    mc "Mayu! I can't take it anymore!"
+    mc "Маю! Я більше не витримаю!"
 
 # game/game/mayu_events.rpy:2681
 translate ukrainian mayu_pussy_ea24bb2c:
 
     # ma "W-What? {w}Gnmhn~{image=corazon}{image=corazon} {w}You can't.. {w}I can't! {w}If you do it right now!"
-    ma "W-What? {w}Gnmhn~{image=corazon}{image=corazon} {w}You can't.. {w}I can't! {w}If you do it right now!"
+    ma "Щ-Що? {w}{i}Гнмхн~{/i}{image=corazon}{image=corazon} {w}Ти не можеш... {w}Я не зможу! {w}Якщо ти це зробиш прямо зараз!"
 
 # game/game/mayu_events.rpy:2684
 translate ukrainian mayu_pussy_60fa7e52:
 
     # ma "NoooOOooO!{image=corazon}{image=corazon}{image=corazon}"
-    ma "NoooOOooO!{image=corazon}{image=corazon}{image=corazon}" with vpunch
+    ma "НіііІІііІ!{image=corazon}{image=corazon}{image=corazon}" with vpunch
 
 # game/game/mayu_events.rpy:2687
 translate ukrainian mayu_pussy_497cd150:
 
     # ma "Guhhhnhmn~~{image=corazon}{image=corazon}{image=corazon}"
-    ma "Guhhhnhmn~~{image=corazon}{image=corazon}{image=corazon}" with cumflash
+    ma "{i}Гухххнхмн~~{/i}{image=corazon}{image=corazon}{image=corazon}" with cumflash
 
 # game/game/mayu_events.rpy:2690
 translate ukrainian mayu_pussy_d8e971fc:
 
     # ma "Nnmnhhnm~{image=corazon}{image=corazon}"
-    ma "Nnmnhhnm~{image=corazon}{image=corazon}" with vpunch
+    ma "{i}Ннмнххнм~{/i}{image=corazon}{image=corazon}" with vpunch
 
 # game/game/mayu_events.rpy:2692
 translate ukrainian mayu_pussy_4d7cb823:
 
     # ma "{size=-10}It feels very full inside me..."
-    ma "{size=-10}It feels very full inside me..."
+    ma "{size=-10}Усередині мене всі заповнене..."
 
 # game/game/mayu_events.rpy:2693
 translate ukrainian mayu_pussy_17c41cc3:
 
     # mc "It just keeps on coming out..."
-    mc "It just keeps on coming out..."
+    mc "Воно не перестає витікати..."
 
 # game/game/mayu_events.rpy:2694
 translate ukrainian mayu_pussy_af9c3c1a:
 
     # ma "Don't move yet... {w}I-I'm very sensitive..."
-    ma "Don't move yet... {w}I-I'm very sensitive..."
+    ma "Не рухайся поки... {w}Я-Я дуже чутлива..."
 
 # game/game/mayu_events.rpy:2696
 translate ukrainian mayu_pussy_74bbf24f:
 
     # mc "Don't worry, this time I won't move."
-    mc "Don't worry, this time I won't move."
+    mc "Не переймайся, цього разу я не рухатимуся."
 
 # game/game/mayu_events.rpy:2697
 translate ukrainian mayu_pussy_42b827c3:
 
     # ma "{size=-10}Thanks..."
-    ma "{size=-10}Thanks..."
+    ma "{size=-10}Дякую..."
 
 # game/game/mayu_events.rpy:2714
 translate ukrainian mayu_postsex_1cc8a755:
 
     # ma "That was... {w}interesting."
-    ma "That was... {w}interesting."
+    ma "Це було... {w}цікаво."
 
 # game/game/mayu_events.rpy:2715
 translate ukrainian mayu_postsex_7e38a34d:
 
     # mc "Of all the words, you chose interesting?"
-    mc "Of all the words, you chose interesting?"
+    mc "З усіх слів, ти обрала «цікаво»?"
 
 # game/game/mayu_events.rpy:2717
 translate ukrainian mayu_postsex_a4afcb55:
 
     # ma "And warm."
-    ma "And warm."
+    ma "І тепло."
 
 # game/game/mayu_events.rpy:2718
 translate ukrainian mayu_postsex_1f5b224d:
 
     # mc "Hahaha."
-    mc "Hahaha."
+    mc "Хахаха."
 
 # game/game/mayu_events.rpy:2720
 translate ukrainian mayu_postsex_dcf789b4:
 
     # ma "Because of you I won't be able to do anything today."
-    ma "Because of you I won't be able to do anything today."
+    ma "Через тебе сьогодні я більше не зможу нічим зайнятися."
 
 # game/game/mayu_events.rpy:2721
 translate ukrainian mayu_postsex_813cad84:
 
     # mc "You were the one who started it."
-    mc "You were the one who started it."
+    mc "Ти сама почала це все."
 
 # game/game/mayu_events.rpy:2723
 translate ukrainian mayu_postsex_4e3da6e2:
 
     # mc "Don't do something like that without expecting something like this to happen."
-    mc "Don't do something like that without expecting something like this to happen."
+    mc "Не роби нічого такого, якщо не очікуєш чогось подібного."
 
 # game/game/mayu_events.rpy:2725
 translate ukrainian mayu_postsex_2b3d1b70:
 
     # ma "I see, it's that easy to provoke a man."
-    ma "I see, it's that easy to provoke a man."
+    ma "Ясно, ось як легко спровокувати чоловіка."
 
 # game/game/mayu_events.rpy:2726
 translate ukrainian mayu_postsex_f2eba451:
 
     # ma "{size=-10}My mother was right."
-    ma "{size=-10}My mother was right."
+    ma "{size=-10}Мама мала рацію."
 
 # game/game/mayu_events.rpy:2727
 translate ukrainian mayu_postsex_b2b45a9d:
 
     # mc "What are you mumbling?"
-    mc "What are you mumbling?"
+    mc "Що ти там бурмочеш?"
 
 # game/game/mayu_events.rpy:2729
 translate ukrainian mayu_postsex_f8838422:
 
     # ma "Well, now all your projects are mine!"
-    ma "Well, now all your projects are mine!" with vpunch
+    ma "Ну, відтепер усі твої проєкти мої!" with vpunch
 
 # game/game/mayu_events.rpy:2730
 translate ukrainian mayu_postsex_753fa76c:
 
     # mc "Yes, yes."
-    mc "Yes, yes."
+    mc "Так, так."
 
 # game/game/mayu_events.rpy:2732
 translate ukrainian mayu_postsex_08fe096d:
 
     # ma "And thank you for saving me from that wolf..."
-    ma "And thank you for saving me from that wolf..."
+    ma "І дякую, що врятував мене від того вовка..."
 
 # game/game/mayu_events.rpy:2734
 translate ukrainian mayu_postsex_a416f74f:
 
     # ma "I know I may be distracted... but I know what you did was something incredible..."
-    ma "I know I may be distracted... but I know what you did was something incredible..."
+    ma "Я знаю, якою неуважною я буваю... але розумію, що твій вчинок, — це щось неймовірне..."
 
 # game/game/mayu_events.rpy:2736
 translate ukrainian mayu_postsex_ca8212c7:
 
     # ma "So thank you! {w}I will give you a discount on any future projects you may have!"
-    ma "So thank you! {w}I will give you a discount on any future projects you may have!"
+    ma "Тож дякую тобі! {w}Я подарую тобі знижку на будь-який майбутній проєкт, що в тебе виникне!"
 
 # game/game/mayu_events.rpy:2737
 translate ukrainian mayu_postsex_19e2346c:
 
     # mc "You're welcome Mayu, {w}anytime."
-    mc "You're welcome Mayu, {w}anytime."
+    mc "Будь ласка, Маю, {w}звертайся."
 
 # game/game/mayu_events.rpy:2739
 translate ukrainian mayu_postsex_a223a468:
 
     # ma "Hm~!"
-    ma "Hm~!" with vpunch
+    ma "{i}Хм~!{/i}" with vpunch
 
 # game/game/mayu_events.rpy:2740
 translate ukrainian mayu_postsex_e1cc2bd0:
 
     # ma "Let's have more adventures!"
-    ma "Let's have more adventures!" with vpunch
+    ma "Нумо влаштуємо ще більше пригод!" with vpunch
 
 # game/game/mayu_events.rpy:2745
 translate ukrainian mayu_postsex_a0c826f8:
@@ -13999,11 +13999,11 @@ translate ukrainian strings:
 
     # game/mayu_events.rpy:2551
     old "Anal"
-    new "Anal"
+    new "У дупу"
 
     # game/mayu_events.rpy:2551
     old "Pussy"
-    new "Pussy"
+    new "У кицьку"
 
     # game/mayu_events.rpy:2789
     old "I already have them"
@@ -14025,7 +14025,7 @@ translate ukrainian strings:
     new "{image=corazon_wing}Додано знайомство з {color=#7a847d}Маю{/color}!"
 
     old "You and Mayu head into the forest."
-    new "Разом з Маю ви вирушили до лісу."
+    new "Разом із Маю ви вирушили до лісу."
 
     old "-250 Gold"
     new "-250 золотих монет"
@@ -14057,6 +14057,12 @@ translate ukrainian strings:
     old "You've unlocked the second floor and a new room!"
     new "Доступні другий поверх та нова кімната!"
 
+    old "You take Mayu home."
+    new "Ти відводиш Маю додому."
+
+    old "You spend the morning cutting down trees with Mayu."
+    new "Ти проводиш ранок, вирубуючи дерева разом з Маю."
+
     old "You and Mayu take the firewood home."
     new "You and Mayu take the firewood home."
 
@@ -14065,9 +14071,6 @@ translate ukrainian strings:
 
     old "{image=corazon}[mc]'s affection has increased to 5{image=corazon}"
     new "{image=corazon}[mc]'s affection has increased to 5{image=corazon}"
-
-    old "You spend the morning cutting down trees with Mayu."
-    new "You spend the morning cutting down trees with Mayu."
 
     old "You have unlocked {color=#21c3de}Karyn's{/color} room!"
     new "You have unlocked {color=#21c3de}Karyn's{/color} room!"
@@ -14080,9 +14083,6 @@ translate ukrainian strings:
 
     old "30 gold and 10 wood have been removed from your inventory."
     new "30 gold and 10 wood have been removed from your inventory."
-
-    old "You take Mayu home."
-    new "You take Mayu home."
 
     old "-80 of wood."
     new "-80 of wood."
